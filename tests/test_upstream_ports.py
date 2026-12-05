@@ -136,3 +136,44 @@ def test_publish_env_files_and_templates(tmp_path, filename, expected):
     if expected == 0:
         (tmp_path / filename).write_text('github_pat_' + 'x' * 65, encoding='utf-8')
         assert publish.check(str(tmp_path)) == 1
+
+
+def test_klei_engine_route(tmp_path):
+    # Don't Starve Together: the exe only hosts the Lua, so the scripts.zip plus the exe is the signature
+    (tmp_path / 'data/databundles').mkdir(parents=True)
+    (tmp_path / 'data/databundles/scripts.zip').write_bytes(b'PK')
+    (tmp_path / 'bin64').mkdir()
+    (tmp_path / 'bin64/dontstarve_dedicated_server_nullrenderer_x64.exe').write_bytes(b'MZ')
+    hits, _ = scan.detect(scan.Index(tmp_path))
+    assert hits[0][0] == 'klei' and any('scripts.zip' in e for e in hits[0][2])
+
+
+def test_white_knuckle_route_names_the_game_api(tmp_path, monkeypatch):
+    game = tmp_path / 'install'; game.mkdir()
+    monkeypatch.setattr(scan, 'all_games', lambda: [{'name': 'White Knuckle', 'path': str(game)}])
+    monkeypatch.setattr(scan, 'save_hints', lambda *_: [])
+    route = scan.scan(str(game))['routes'][0]
+    assert route['why'] == 'known game' and 'AddNewDatabase' in route['route']
+
+
+def test_bepinex_without_core_warns(tmp_path):
+    # a mod manager keeps the real BepInEx in a profile, so an install's BepInEx/ with no core/ loads nothing
+    (tmp_path / 'BepInEx/plugins').mkdir(parents=True)
+    (tmp_path / 'BepInEx/plugins/SomeMod-1.8.5.zip').write_bytes(b'PK')
+    _, facts = scan.detect(scan.Index(tmp_path))
+    assert any('no core/' in w for w in facts.get('warnings', []))
+    (tmp_path / 'BepInEx/core').mkdir()
+    (tmp_path / 'BepInEx/core/BepInEx.dll').write_bytes(b'MZ')
+    _, facts = scan.detect(scan.Index(tmp_path))
+    assert not facts.get('warnings')
+
+
+def test_call_of_duty_2003_install_is_not_online_only(tmp_path, monkeypatch):
+    game = tmp_path / 'Call of Duty'; game.mkdir()
+    (game / 'CoDSP.exe').write_bytes(b'MZ')
+    monkeypatch.setattr(scan, 'all_games', lambda: [{'name': 'Call of Duty', 'path': str(game)}])
+    monkeypatch.setattr(scan, 'save_hints', lambda *_: [])
+    report = scan.scan(str(game))
+    assert not any('online competitive game' in w for w in report['warnings'])
+    assert scan.online_only('Call of Duty') == 'call of duty'
+
