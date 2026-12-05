@@ -385,6 +385,10 @@ _AUX_DIRS = {"redist", "commonredist", "vcredist", "directx", "installer", "inst
 _AUX_NAME = re.compile(r"construction.?set|\bfcs\b|mod.?tool|mod.?manager|\bkmm\b|launcher|editor|setup|installer|^unins")
 MAX_PE_PROBES = 12
 BANNERLORD_ROUTE = "official Modules/<id>/SubModule.xml + ModuleData XML and C# MBSubModuleBase; match the installed TaleWorlds assemblies before building"
+# Don't Starve Together, matched by name (KNOWN) or by its files (the klei engine key)
+DST_ROUTE = ("official Lua mod API: mods/<name>/ (modinfo.lua + modmain.lua + prefabs/, api_version=10), with the game's own Lua "
+             "in data/databundles/scripts.zip as the reference; Don't Starve Mod Tools (free Steam app 245850): autocompiler "
+             "builds .tex/.xml and anim .zip files, ModUploader publishes to the Workshop")
 
 
 def _auxiliary_binary(path: str) -> bool:
@@ -408,6 +412,14 @@ KNOWN = {
     "mount & blade ii: bannerlord": (BANNERLORD_ROUTE, "bannerlord.md"),
     "mount & blade ii bannerlord": (BANNERLORD_ROUTE, "bannerlord.md"),
     "kenshi": ("FCS data mods and asset overrides; inspect native game versus managed editor separately; RE_Kenshi only for code changes", "native.md"),
+    "don't starve together": (DST_ROUTE, "misc-engines.md"),
+    "white knuckle": ("BepInEx 5 plugin (netstandard2.1) that registers content through the game's own API: build a "
+                      "WKAssetDatabase with ScriptableObject.CreateInstance and pass it to CL_AssetManager.AddNewDatabase "
+                      "(items, perks, trinkets, gamemodes, levels, regions, cosmetics) - no Harmony needed; HarmonyX on "
+                      "Assembly-CSharp only for behaviour changes, BepInEx/patchers (Mono.Cecil) for pre-chainloader fixes. "
+                      "No compiler: WKMapLoader loads tag-named Blender .glb levels, ResourcefulHands does texture packs. "
+                      "WKLib is the community library. With r2modman, mods load from the profile it launches, not "
+                      "<install>/BepInEx. Single-player: keep runs with modded content off the leaderboards", "unity.md"),
     "mindustry": ("built-in mod loader: mod.hjson/mod.json, content/, sprites/ and scripts/main.js; match the game build", "misc-engines.md"),
     "dwarf fortress": ("version-specific raw mods with info.txt, objects/ and graphics/; verify world creation and save compatibility before loading", "misc-engines.md"),
     "the binding of isaac: rebirth": ("version-specific Lua main.lua, content XML and resources overrides; confirm DLC and optional REPENTOGON requirements", "misc-engines.md"),
@@ -459,6 +471,11 @@ ONLINE_ONLY = ["valorant", "league of legends", "fortnite", "apex legends", "pub
                "battlefield 6", "overwatch", "overwatch 2", "counter strike 2", "dota 2", "marvel rivals", "the finals", "rust",
                "dead by daylight", "naraka bladepoint", "warframe", "deadlock"]
 
+# an ONLINE_ONLY name that an older game's install folder has too, and the files that tell that game apart: Call of Duty
+# (2003) installs to "Call of Duty" (the retail default and Steam's installdir), the live-service launcher's name. Its
+# multiplayer is left to the anti-cheat scan: PunkBuster's pb/ folder still gets its warning
+NOT_ONLINE_FILES = {"call of duty": ("codsp.exe", "codmp.exe", "coduosp.exe", "coduomp.exe")}
+
 
 def _plain(name: str) -> str:
     """'Tom Clancy's Rainbow Six® Siege' -> 'tom clancy s rainbow six siege'."""
@@ -496,6 +513,7 @@ ENGINES = {
     "rage": ("Rockstar RAGE", "big-frameworks.md", "story mode: ScriptHookV + ASI loader, OpenIV/CodeWalker for assets; never online"),
     "redengine": ("CD Projekt REDengine", "big-frameworks.md", "REDmod, Cyber Engine Tweaks, RED4ext, WolvenKit (Cyberpunk); REDkit (Witcher 3)"),
     "idtech": ("id Tech / Doom family", "misc-engines.md", "WAD/PK3/PK4 mods, source ports"),
+    "klei": ("Klei Lua engine (Don't Starve family)", "misc-engines.md", DST_ROUTE),
     "cryengine": ("CryEngine", "native.md", "pak (zip) overrides, Lua/XML where exposed; native hooks otherwise"),
     "frostbite": ("Frostbite", "native.md", "Frosty Tool Suite for supported titles, offline only; most titles have kernel anti-cheat"),
     "electron": ("Electron / NW.js / HTML5", "misc-engines.md", "extract resources/app.asar (or package.nw), patch JS, open devtools"),
@@ -725,6 +743,21 @@ def detect(ix: Index) -> tuple[list[tuple[str, int, list[str], dict]], dict]:
     if ix.has("lime.ndll", "*lime.hdll"):
         add("haxe", 80, ix.find("lime.ndll", "*lime.hdll")[:1])
 
+    # Klei's engine (Don't Starve Together): the game logic is Lua in data/databundles/scripts.zip, and the exe in bin/
+    # or bin64/ only hosts it, so mods are Lua rather than proxy DLLs. The Linux builds have no .exe, and the dedicated
+    # server's exe is dontstarve_dedicated_server_nullrenderer*. Single-player keeps its Lua loose in data/scripts/.
+    klei = ix.find("bin/dontstarve_*", "bin64/dontstarve_*") if "data/databundles/scripts.zip" in ix.files else []
+    if klei:
+        add("klei", 100, klei[:1] + ["data/databundles/scripts.zip"])
+
+    # A mod manager (r2modman / Thunderstore) keeps the real BepInEx in a profile folder, so an install's BepInEx/ with
+    # no core/ loads nothing: a DLL dropped there is silently ignored.
+    if ix.has("bepinex/*") and not ix.has("bepinex/core/*"):
+        facts.setdefault("warnings", []).append(
+            "there is a BepInEx folder in the install but it has no core/, so nothing in it can load: a mod manager "
+            "(r2modman / Thunderstore Mod Manager) most likely keeps the real BepInEx in a profile folder elsewhere. "
+            "Find the profile that actually launches and install there - a DLL dropped in this folder will be silently ignored")
+
     if not hits:
         add("native", 10, ["no known engine signature"])
     hits.sort(key=lambda h: -h[1])
@@ -780,6 +813,8 @@ def scan(query: str) -> dict:
     lname = name.lower()
     known = next((v for k, v in sorted(KNOWN.items(), key=lambda kv: -len(kv[0])) if k == lname or (k in lname and len(k) > 5)), None)
     online = online_only(name)
+    if online and ix.has(*NOT_ONLINE_FILES.get(online, ())):
+        online = None
     routes = []
     if known:
         routes.append(dict(route=known[0], playbook=known[1], why="known game"))
