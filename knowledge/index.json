@@ -9801,12 +9801,12 @@
   "kind": "game",
   "title": "\u7fa4\u661f\u840c\u5316 MOD\uff1a\u65b0\u5efa\u4e8c\u6b21\u5143\u7269\u79cd\u7acb\u7ed8\u5305\uff0c\u6216\u66ff\u6362\u539f\u7248\u5916\u89c2",
   "game": "Stellaris",
-  "game_version": "3.12 \u7acb\u7ed8\u6ce8\u518c\u6539\u7248\uff0c4.2.4 \u9759\u6001\u6837\u4f8b\uff0c4.3 \u7cfb\u5217\u5916\u89c2\u66ff\u6362\u7cfb\u7edf\uff1b\u76ee\u6807 4.6 \u5f85\u6e38\u620f\u9a8c\u8bc1",
+  "game_version": "3.12 \u7acb\u7ed8\u6ce8\u518c\u6539\u7248\uff1b3.14.159265 \u5b9e\u88c5\u9759\u6001\u6838\u5bf9\uff1b4.2.4 \u6a21\u677f\uff1b4.3 \u7cfb\u5217\u5916\u89c2\u66ff\u6362\u7cfb\u7edf\uff1b4.6 \u5f85\u6e38\u620f\u9a8c\u8bc1",
   "platform": "windows",
   "engine": "clausewitz",
   "route": "data",
   "status": "in-progress",
-  "date": "2026-11-23",
+  "date": "2026-11-24",
   "agents": [
    "Codex"
   ],
@@ -9819,6 +9819,8 @@
    "\u8096\u50cf",
    "\u9759\u6001\u7acb\u7ed8",
    "DDS",
+   "PNG",
+   "JSGME",
    "portrait_sets",
    "portrait_categories"
   ],
