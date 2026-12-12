@@ -7,6 +7,14 @@
         "Authorization": "Bearer ${FAL_KEY}"
       },
       "enabled": false
+    },
+    "kk-maker-me": {
+      "command": "python",
+      "args": ["-u", "third_party/OpenKK-AI-Port/mcp/kk-maker-me-mcp/kkchara_maker_me_mcp.py"],
+      "env": {
+        "KK_GAME_ROOT": "C:/Games/Koikatsu"
+      },
+      "enabled": false
     }
   }
 }
