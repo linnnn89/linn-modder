@@ -13,6 +13,7 @@ agent harness 复用同一套操作。Agent 负责规划和代码，工具负责
 | 技能与任务 | 让 Agent 按当前任务加载资料 | [统一技能入口](skills/linn-modder/SKILL.md)，再进入对应主题子文件夹 |
 | 技能与任务 | 做二次元策略游戏 Mod | [anime-strategy-mod](skills/linn-modder/anime-strategy-mod/GUIDE.md) · [工作流与支持范围](docs/anime-mods.md) |
 | 技能与任务 | 二次元立绘、表情、Live2D/3D 的制作注意事项 | [二次元素材抽屉](skills/linn-modder/asset-pipeline/references/anime-assets.md) |
+| 技能与任务 | 恋活（Koikatsu）服装/头模移植、Maker/ME 后台控制 | [恋活移植](skills/linn-modder/koikatsu-port/GUIDE.md) · [阶段表](skills/linn-modder/koikatsu-port/references/stage-map.md) |
 | 技能与任务 | 找官方素材参考、用 GPT Image 制作底图或准备 PSD | [素材流程](skills/linn-modder/asset-pipeline/references/sourcing-and-psd.md) |
 | 技能与任务 | UI MOD、HUD、菜单皮肤、字体或汉化 | [UI MOD](skills/linn-modder/ui-mod/GUIDE.md) |
 | 技能与任务 | 修改配置、数据、脚本、资源与打包文件 | [文件修改](skills/linn-modder/file-mod/GUIDE.md) |
@@ -78,7 +79,7 @@ um tool list --workspace $ModWorkspace
 
 ## 文档如何加载
 
-- **分层入口**：`AGENTS.md` 保留项目边界与导航；客户端只发现一个 `linn-modder` 技能。AI 读取统一 `SKILL.md` 后，按任务表进入主题子文件夹，先读 `GUIDE.md`，再读当前步骤需要的 `references/`。14 个主题共用一个技能入口，并附带一份 `agents/openai.yaml` 展示名称和示例提示。
+- **分层入口**：`AGENTS.md` 保留项目边界与导航；客户端只发现一个 `linn-modder` 技能。AI 读取统一 `SKILL.md` 后，按任务表进入主题子文件夹，先读 `GUIDE.md`，再读当前步骤需要的 `references/`。15 个主题共用一个技能入口，并附带一份 `agents/openai.yaml` 展示名称和示例提示。
 - **多端读取与导出**：Codex 使用 `$linn-modder`；MCP 的 `um://guide` 与 `um://workflow` 读取同一个统一入口，再用 `manual_read` 读取主题文件；JSON CLI 与 Python 复用相同读取操作。打包后的技能保持相同目录结构；需要本地技能目录时可用 `manuals_export` 导出真实文件，避免依赖 Windows 符号链接。目录设计与维护规则见[技能文档设计](docs/skill-design.md)。
 - **查证与内容边界**：英中日学习资料按引擎/文件、美术/UI 分抽屉；第一次选工具、遇到未知格式或版本变化要联网查正文，普通本地修改可复用已验证结论。这些属于技能和经验扩充，不代表工具包新增了 UI 注入器、通用回封器或游戏支持 profile。共享经验按设计问题组织，不依赖维护者的安装目录或某个成品包，运行时路径由使用者的配置与环境确定；案例只用于来源追溯，不作为通用技能的默认目标。
 
@@ -88,3 +89,8 @@ um tool list --workspace $ModWorkspace
 派生，保留 MIT 许可与上游版权；字体使用 SIL OFL。设计参考见[架构文档](docs/architecture.md)。
 上游的 [Terraria](examples/terraria-tmodloader)、[AoE2](examples/aoe2-de-civ) 和
 [Minecraft × GTA V](examples/minecraft-gta5-passthrough) 示例作为参考保留。
+
+`third_party/OpenKK-AI-Port/` 是 [OpenKK-AI-Port](https://github.com/zhenyan-ops/OpenKK-AI-Port)
+固定提交 `a26bb829` 的原样快照，按 GPL-3.0 单独授权（见其 `LICENSE` 与
+`THIRD_PARTY_NOTICES.md`），以独立目录聚合分发，不改变本仓库其余部分的 MIT 许可。
+升级或补全快照运行 `python scripts/sync_openkk_vendor.py`，只替换该目录。
