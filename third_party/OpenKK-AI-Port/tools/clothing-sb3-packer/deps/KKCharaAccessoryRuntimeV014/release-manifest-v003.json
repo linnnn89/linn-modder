@@ -1,0 +1,100 @@
+{
+  "schema": "kkchara.tool-release-manifest.v1",
+  "tool": "KKCharaAccessoryRuntimeV014",
+  "release": "R006",
+  "status": "READY_OFFLINE_ACCESSORY_RUNTIME_PARENT_V014_R006_AXIS_NEUTRAL_PREFLIGHT_PENDING_CLEAN_GAME",
+  "productionAuthority": false,
+  "cleanGameRuntimeAccepted": false,
+  "entry": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\runtime_parent_contract_v014_r006.py",
+    "bytes": 28375,
+    "sha256": "06A1FD1C06B65255C49C1B6FEBE54D807F2CAAAFCF132C55AE70C1D6887AE6CE",
+    "commands": [
+      "validate --job <v5-job.json>",
+      "build --job <v5-job.json>",
+      "audit-existing --job <v5-job.json>"
+    ]
+  },
+  "predecessor": {
+    "releaseManifest": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\release-manifest-v002.json",
+      "bytes": 3507,
+      "sha256": "9FA76634CD94E8A1BC8777E6D7BA72882384F6194E8C9DCD5DA954123AEF45CD"
+    },
+    "entry": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\runtime_parent_contract_v014_r005.py",
+      "bytes": 26273,
+      "sha256": "88343F4EAD84830F8184C84855FEF2D9C0F93A0877BFDFC71937232E7D349624"
+    },
+    "role": "IMMUTABLE_V014_R005_ATOMIC_ADAPTER"
+  },
+  "requiredP3Release": {
+    "release": "R006",
+    "releaseManifest": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v006.json",
+      "bytes": 3607,
+      "sha256": "DE2587DD49044B957BA74EC72DA524E517B13F227311CCBD0D1F3C4790786F60"
+    },
+    "ordinaryLocalRoutes": [
+      "ACCESSORY_STATIC",
+      "ACCESSORY_RIGID_DYNAMIC",
+      "ACCESSORY_SKINNED_DYNAMIC",
+      "ACCESSORY_HAIR"
+    ],
+    "orientationStatus": "PASS_P3_LOCAL_ACCESSORY_FBX_AXIS_NEUTRAL_ORIENTATION_V004_R006",
+    "postAxisDesiredRestStatus": "PASS_P3_LOCAL_ACCESSORY_POST_FBX_AXIS_DESIRED_REST_WORLD_V004_R006"
+  },
+  "jobSchema": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\p4-accessory-job.schema.v5.runtime-parent-delta.json",
+    "bytes": 4567,
+    "sha256": "4B4CC95E4B2DB04D83A2D4A87CDC33C7086CB6B7110985C45D3FFCA9CC74ED88"
+  },
+  "plugin": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\KKCharaAccessoryRuntimeV014R004.dll",
+    "bytes": 19968,
+    "sha256": "0620C0BA9F1B343A3412F543E2F316C4FA97F8036C11C3E8E2A2942516A424BE",
+    "changedByR006": false
+  },
+  "routePolicy": {
+    "ordinaryLocalAccessory": "P3_R006_AXIS_NEUTRAL_FBX_THEN_IMMUTABLE_R005_RUNTIME_PARENT_REBASE",
+    "accessoryClothes": "IMMUTABLE_R005_PREDECESSOR_UNCHANGED",
+    "runtimeParentAlgorithmChanged": false,
+    "sourceModelScaleChanged": false,
+    "weightsChanged": false,
+    "bindposesChanged": false,
+    "postP3RotationCompensationAllowed": false,
+    "nonIdentityTransformationWarningMayBeAllowed": false
+  },
+  "controllerAbi": {
+    "singlePublicCommand": "build --job <v5-job.json>",
+    "publicTerminalStatus": "PASS_OFFLINE_P4_ACCESSORY_RUNTIME_PARENT_AND_LIFECYCLE_V014_PENDING_CLEAN_GAME",
+    "predecessorAtomicReceiptName": "p4-accessory-runtime-parent-atomic-result-v014-r005.json",
+    "atomicReceiptName": "p4-accessory-runtime-parent-atomic-result-v014-r006.json",
+    "auditCommand": "audit-existing --job <v5-job.json>",
+    "partialOutputResumeAllowed": false
+  },
+  "test": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\test_runtime_parent_contract_v014_r006.py",
+    "bytes": 13289,
+    "sha256": "7EBC75C1013D7F8417525FBCFCF42D54E27038249C81A51BBD5B06F5EFA900FF",
+    "unitResult": "9 passed",
+    "combinedPredecessorResult": "13 passed, 1 skipped"
+  },
+  "verified": {
+    "p3R006OrientationAuthorityRequiredForOrdinaryLocalRoutes": true,
+    "contractedMinusZYAxisMatrixPinned": true,
+    "axisNeutralStagingInversePinned": true,
+    "postFbxMeshHostIdentityRequired": true,
+    "sb3RowVectorDesiredRestIdentityRequired": true,
+    "rendererIdentityAndCountClosureRequired": true,
+    "nonIdentityWarningPolicyRejected": true,
+    "accessoryClothesDelegatedUnchanged": true,
+    "legacyRuntimeParentPluginUnchanged": true,
+    "cleanGameRuntime": false
+  },
+  "stageBoundary": {
+    "p5Allowed": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  }
+}

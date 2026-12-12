@@ -1,0 +1,88 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006R006",
+  "compatibilityRelease": "KKCharaExactMaterialClosureV003R006R006",
+  "status": "READY_CLOSED_P5_AUTHORITY_V5_ACCESSORY_HYDRATION_NOT_PRODUCTION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r006.py",
+  "predecessorEntryUnchanged": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r005.py",
+  "jobSchemaExtension": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.r006r006-extension.json",
+  "authorityContract": {
+    "schema": "kkchara.unity.p5-native-component-output-authority.v5",
+    "status": "PASS_P5_NATIVE_COMPONENT_OUTPUT_AUTHORITY_V005",
+    "routeSource": "HASH_PINNED_P4_COMPLETION_TO_BRIDGE_TO_STRUCTURE_AND_P5_COMPONENT_CLOSURE",
+    "informationPoorP5AuthorityV4Accepted": false,
+    "clothingRoute": "CLOTHING_V008_TO_NONE",
+    "accessoryRoute": "ACCESSORY_V014_TO_HASH_PINNED_V011_PREHYDRATE_V004",
+    "jobSuppliedFreeFormRouteAccepted": false,
+    "directP4R006R005BehaviorUnchanged": true
+  },
+  "files": [
+    {
+      "role": "p5AuthorityV5Runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r006.py",
+      "bytes": 19048,
+      "sha256": "61A5E75CAB8782479640062A1AB7992D31D542BA2B89B6CDFF4B26C417CE61E8"
+    },
+    {
+      "role": "jobSchemaExtension",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.r006r006-extension.json",
+      "bytes": 1253,
+      "sha256": "9ADCC72A79803BE92CE7026E099F5A90E0AA7642A98A74760FE9541C6FACC00E"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006_r006.py",
+      "bytes": 9678,
+      "sha256": "6594E7495B85580C439BDCEFD627DB1D4CD1FF4796835AE772FAD5E6F791552D"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README_R006_R006.md",
+      "bytes": 1304,
+      "sha256": "0D98F77B17F7AB2900D463A3995DF550A8B2977C28F0F75719BCF09BFBC23848"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "previousReleaseManifestUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\release-manifest-v005.json",
+      "bytes": 5011,
+      "sha256": "B9CF8E0541420C0CDC814855D1C3A9DC224E2E3D9826D6939EE25CDADF8CC5F4"
+    },
+    {
+      "role": "pinnedR006R005PredecessorRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r005.py",
+      "bytes": 8383,
+      "sha256": "B28665780474F7EDAFBC41869538F8A4A5D401D4FE372700B4E77D38C530E904"
+    },
+    {
+      "role": "accessoryHydratorPlugin",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV011\\KKCharaAccessoryRuntimeV011.dll",
+      "bytes": 39424,
+      "sha256": "9319E28A63A73A896B4C46B1BC1B770F01BBB90561006DA316EE6988D0039A21"
+    }
+  ],
+  "verification": {
+    "pythonCompile": "PASS",
+    "focusedR006R005AndR006R006Tests": "9 passed",
+    "closedClothingRoute": "PASS_NONE",
+    "closedAccessoryRoute": "PASS_V011_PREHYDRATE",
+    "routeSpoofNegative": "PASS",
+    "bridgeFactTamperNegative": "PASS",
+    "p5AuthorityV4Negative": "PASS",
+    "realProjectOrSb3Executed": false,
+    "p5Executed": false,
+    "packageExecuted": false,
+    "deploymentExecuted": false
+  },
+  "boundaries": [
+    "R006R006 changes only hydration-route authority validation for P5 authority v5.",
+    "R006R005 scripts and material/shader/texture/fingerprint/Cull/renderer behavior are reused unchanged.",
+    "No P4/P5 model, geometry, scale, weight, bindpose or runtime-parent data is modified.",
+    "No SB3 diagnostic is ignored or downgraded."
+  ]
+}

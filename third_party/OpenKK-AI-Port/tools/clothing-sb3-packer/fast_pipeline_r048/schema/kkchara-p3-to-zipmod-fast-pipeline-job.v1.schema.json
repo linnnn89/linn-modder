@@ -1,0 +1,1207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kkchara.local/schema/kkchara-p3-to-zipmod-fast-pipeline-job.v1.schema.json",
+  "title": "KKChara P3/P3.5 to Zipmod Fast Pipeline Job V1",
+  "description": "Public fail-closed job contract for INDEX_INITIALIZE, PREFLIGHT, BUILD, and release-gated QUALIFY.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "execution",
+    "paths"
+  ],
+  "properties": {
+    "schema": {
+      "const": "kkchara.p3-to-zipmod-fast-pipeline-job.v1"
+    },
+    "execution": {
+      "$ref": "#/$defs/execution"
+    },
+    "paths": {
+      "$ref": "#/$defs/paths"
+    },
+    "tools": {
+      "$ref": "#/$defs/tools"
+    },
+    "identity": {
+      "$ref": "#/$defs/identity"
+    },
+    "slots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/slot"
+      }
+    },
+    "allocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minimumListId": {
+          "type": "integer",
+          "minimum": 0,
+          "default": 900000
+        }
+      }
+    },
+    "qualification": {
+      "$ref": "#/$defs/qualification"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "operation": {
+                "const": "INDEX_INITIALIZE"
+              }
+            },
+            "required": [
+              "operation"
+            ]
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "required": [
+            "qualification"
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "tools",
+          "identity",
+          "slots"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "operation": {
+                "const": "QUALIFY"
+              }
+            },
+            "required": [
+              "operation"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "qualification"
+        ],
+        "properties": {
+          "execution": {
+            "required": [
+              "releaseQualification",
+              "maxSeconds"
+            ],
+            "properties": {
+              "releaseQualification": {
+                "const": true
+              },
+              "maxSeconds": {
+                "const": 120
+              },
+              "deploy": {
+                "const": false
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "not": {
+          "required": [
+            "qualification"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "deploy": {
+                "const": true
+              }
+            },
+            "required": [
+              "deploy"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "execution": {
+            "required": [
+              "explicitDeployAuthorization"
+            ],
+            "properties": {
+              "explicitDeployAuthorization": {
+                "const": true
+              }
+            }
+          },
+          "paths": {
+            "required": [
+              "deploymentDirectory"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "releaseQualification": {
+                "const": true
+              }
+            },
+            "required": [
+              "releaseQualification"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "execution": {
+            "properties": {
+              "operation": {
+                "const": "QUALIFY"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "absolutePath": {
+      "type": "string",
+      "minLength": 3,
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z]:[\\\\/].+"
+        },
+        {
+          "pattern": "^(?:\\\\\\\\|//)[^\\\\/]+[\\\\/][^\\\\/]+(?:[\\\\/].*)?$"
+        }
+      ],
+      "description": "Absolute filesystem path. Filesystem existence and canonical authority are checked by the runtime."
+    },
+    "safeZipPath": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        {
+          "not": {
+            "pattern": "^(?:[A-Za-z]:|[\\\\/])"
+          }
+        },
+        {
+          "not": {
+            "pattern": "://"
+          }
+        },
+        {
+          "not": {
+            "pattern": "(?:^|[\\\\/])\\.{1,2}(?:[\\\\/]|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "[\\\\/]{2}"
+          }
+        }
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "pin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "operation"
+      ],
+      "properties": {
+        "operation": {
+          "enum": [
+            "INDEX_INITIALIZE",
+            "PREFLIGHT",
+            "BUILD",
+            "QUALIFY"
+          ],
+          "description": "QUALIFY runs the pinned route fixture and two real Exusiai nine-output builds before creating READY release authority."
+        },
+        "deploy": {
+          "type": "boolean",
+          "default": false
+        },
+        "explicitDeployAuthorization": {
+          "type": "boolean",
+          "default": false
+        },
+        "releaseQualification": {
+          "type": "boolean",
+          "default": false
+        },
+        "exactMaterialMode": {
+          "enum": [
+            "FULL_EXACT_V003_R006_R007",
+            "SKIP_USE_RAW_P5_V001"
+          ],
+          "default": "FULL_EXACT_V003_R006_R007",
+          "description": "FULL runs resident SB3 ExactMaterial and Unity post-Exact audit; SKIP packages the fresh-reopened raw P5 bundle without material substitution."
+        },
+        "slotSelection": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode"
+          ],
+          "properties": {
+            "mode": {
+              "enum": [
+                "ALL_SLOTS_FRESH",
+                "CHANGED_ONLY_REUSE_RECEIPT_V001"
+              ]
+            },
+            "changedSlots": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            },
+            "baseReceipt": {
+              "$ref": "#/$defs/pin"
+            },
+            "removedSlots": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            },
+            "basePackage": {
+              "$ref": "#/$defs/pin",
+              "description": "Optional relocated copy of the exact package recorded by baseReceipt."
+            }
+          }
+        },
+        "blockedProcesses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "maxSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 3600,
+          "default": 120
+        },
+        "unityAllowedDiagnostics": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "exact",
+              "reason"
+            ],
+            "properties": {
+              "exact": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "reason": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 1
+              }
+            }
+          }
+        },
+        "unityTimeoutSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3600,
+          "default": 900
+        },
+        "zipTimestamp": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "integer",
+              "minimum": 1980,
+              "maximum": 2107
+            },
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 12
+            },
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 31
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 23
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 59
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 59
+            }
+          ],
+          "items": false,
+          "default": [
+            2026,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "paths": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modsRoot",
+        "outputDirectory",
+        "cacheRoot",
+        "indexPath"
+      ],
+      "properties": {
+        "modsRoot": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "outputDirectory": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "cacheRoot": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "indexPath": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/absolutePath"
+            },
+            {
+              "pattern": "\\.([sS][qQ][lL][iI][tT][eE]3?|[dD][bB])$"
+            }
+          ]
+        },
+        "deploymentDirectory": {
+          "$ref": "#/$defs/absolutePath"
+        }
+      }
+    },
+    "tools": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "blenderExe",
+        "sb3UtilityScriptExe",
+        "unityExe",
+        "unityProject"
+      ],
+      "properties": {
+        "blenderExe": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "sb3UtilityScriptExe": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "unityExe": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "unityProject": {
+          "$ref": "#/$defs/absolutePath"
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "author",
+        "character",
+        "version"
+      ],
+      "properties": {
+        "author": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "character": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "version": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "description": {
+          "type": "string"
+        },
+        "website": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preview": {
+          "$ref": "#/$defs/pin"
+        },
+        "cv": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "increment": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Optional explicit display increment; omission allocates transactionally. Increment changes do not rotate the stable GUID owned by the case-folded author plus character identity."
+        },
+        "guid": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{2,127}$",
+          "description": "Optional initial stable-GUID override. The SQLite owner map keeps one GUID for the same case-folded author plus character across later increments."
+        },
+        "modName": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rootName",
+        "rigAuthority"
+      ],
+      "properties": {
+        "rootName": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "rigAuthority": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "fbx": {
+          "$ref": "#/$defs/absolutePath"
+        }
+      }
+    },
+    "p3Authority": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "receipt"
+          ],
+          "properties": {
+            "status": {
+              "const": "ACCEPTED_P3_5"
+            },
+            "receipt": {
+              "$ref": "#/$defs/pin"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "sourceBlend",
+            "sourceAuthority",
+            "jobSeed",
+            "slotId",
+            "objects"
+          ],
+          "properties": {
+            "status": {
+              "const": "REQUIRES_BATCH_EXPORT"
+            },
+            "sourceBlend": {
+              "$ref": "#/$defs/pin"
+            },
+            "sourceAuthority": {
+              "$ref": "#/$defs/pin"
+            },
+            "jobSeed": {
+              "$ref": "#/$defs/pin"
+            },
+            "slotId": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "objects": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "parent",
+        "rootPolicy",
+        "implantCount",
+        "dynamicBoneCount"
+      ],
+      "properties": {
+        "parent": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "rootPolicy": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Exact root policy declared by the SHA-pinned P5 seed."
+        },
+        "implantCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dynamicBoneCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dynamicBoneRequired": {
+          "type": "boolean",
+          "description": "Optional explicit project requirement, default false. When true, dynamicBoneCount must be positive. Independent accessories do not require dynamics by default."
+        }
+      }
+    },
+    "textureBinding": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": true
+    },
+    "exactMapping": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "rendererPath",
+        "submesh",
+        "semanticMaterialId",
+        "sourceBundle",
+        "sourceBundleSha256",
+        "sourceMaterialName",
+        "sourceMaterialPathId",
+        "targetMaterialName"
+      ],
+      "properties": {
+        "rendererPath": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "submesh": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "semanticMaterialId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceBundle": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "sourceBundleSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "sourceMaterialName": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceMaterialPathId": {
+          "type": "integer"
+        },
+        "targetMaterialName": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "shader": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            {
+              "type": "object",
+              "minProperties": 1
+            }
+          ]
+        },
+        "textures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/textureBinding"
+          }
+        },
+        "textureST": {
+          "type": "object"
+        },
+        "colors": {
+          "type": "object"
+        },
+        "floats": {
+          "type": "object"
+        },
+        "keywords": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "renderQueue": {
+          "type": "integer"
+        },
+        "cull": {
+          "type": "number",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "doubleSided": {
+          "type": "boolean"
+        },
+        "textureOverrides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "property",
+              "targetTextureName"
+            ],
+            "properties": {
+              "property": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "targetTextureName": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            }
+          }
+        },
+        "fingerprintAlgorithm": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "nonTextureAppearanceFingerprint": {
+          "$ref": "#/$defs/sha256"
+        },
+        "fullAppearanceFingerprint": {
+          "$ref": "#/$defs/sha256"
+        },
+        "surfaceIntent": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "cullAuthority": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "cullProperty": {
+          "type": "string"
+        },
+        "cullExpectedValue": {
+          "type": "number"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "doubleSided": {
+                "const": true
+              }
+            },
+            "required": [
+              "doubleSided"
+            ]
+          },
+          "then": {
+            "properties": {
+              "cull": {
+                "const": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "cull": {
+                "enum": [
+                  1,
+                  2
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "exactMaterial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "const": "FULL_EXACT_V003_R006_R007"
+        },
+        "jobSeed": {
+          "$ref": "#/$defs/pin"
+        },
+        "authority": {
+          "const": "P4_MATERIAL_CONTRACT_SOURCE_MAP"
+        },
+        "mappings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exactMapping"
+          },
+          "default": []
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "jobSeed"
+          ]
+        },
+        {
+          "required": [
+            "mappings"
+          ],
+          "properties": {
+            "mappings": {
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "required": [
+            "authority"
+          ]
+        }
+      ]
+    },
+    "p5Normalization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "mode",
+        "sourceRootPolicy",
+        "sourceImplantCount",
+        "sourceDynamicBoneCount",
+        "targetRootPolicy",
+        "targetImplantCount",
+        "targetDynamicBoneCount",
+        "authorized",
+        "reason"
+      ],
+      "properties": {
+        "schema": {
+          "const": "kkchara.p5-normalization-authority.v1"
+        },
+        "mode": {
+          "const": "LEGACY_IMPLANTS_TO_SELF_CONTAINED_NO_IMPLANTS_V001"
+        },
+        "sourceRootPolicy": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceImplantCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sourceDynamicBoneCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "targetRootPolicy": {
+          "const": "SELF_CONTAINED_NO_IMPLANTS"
+        },
+        "targetImplantCount": {
+          "const": 0
+        },
+        "targetDynamicBoneCount": {
+          "const": 0
+        },
+        "authorized": {
+          "const": true
+        },
+        "reason": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "maker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "category",
+        "kind",
+        "name",
+        "mainAB",
+        "mainData",
+        "listZipPath"
+      ],
+      "properties": {
+        "category": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kind": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "mainAB": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/safeZipPath"
+            },
+            {
+              "not": {
+                "pattern": "^[aA][bB][dD][aA][tT][aA][\\\\/]"
+              }
+            }
+          ],
+          "description": "Safe relative path beneath abdata; omit the abdata/ prefix."
+        },
+        "mainData": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "listZipPath": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/safeZipPath"
+            },
+            {
+              "pattern": "^[aA][bB][dD][aA][tT][aA][\\\\/][lL][iI][sS][tT][\\\\/].+"
+            }
+          ],
+          "description": "Safe archive path beneath abdata/list/."
+        },
+        "listId": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "possess": {
+          "type": "integer",
+          "minimum": 0,
+          "default": 1
+        },
+        "sex": {
+          "type": "integer",
+          "minimum": 0,
+          "default": 3
+        },
+        "distributionNo": {
+          "type": "integer",
+          "default": 0
+        },
+        "baseListPath": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "default": 0
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "extra": {
+          "type": "object"
+        }
+      }
+    },
+    "axisContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "p3",
+        "p4RendererHost",
+        "runtimeRotationCompensation"
+      ],
+      "properties": {
+        "p3": {
+          "const": "R006_AXIS_NEUTRAL"
+        },
+        "p4RendererHost": {
+          "const": "IDENTITY"
+        },
+        "runtimeRotationCompensation": {
+          "const": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "route",
+        "p3Authority",
+        "states",
+        "runtime",
+        "exactMaterial",
+        "maker",
+        "p4JobSeed",
+        "p5JobSeed"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,95}$",
+          "description": "Safe ASCII token used in owned filesystem paths and reports."
+        },
+        "route": {
+          "enum": [
+            "CLOTHING",
+            "LOCAL_ROOT_ACCESSORY",
+            "ACCESSORY_CLOTHES"
+          ]
+        },
+        "p3Authority": {
+          "$ref": "#/$defs/p3Authority"
+        },
+        "states": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "normal",
+            "half"
+          ],
+          "properties": {
+            "normal": {
+              "$ref": "#/$defs/state"
+            },
+            "half": {
+              "$ref": "#/$defs/state"
+            }
+          }
+        },
+        "axisContract": {
+          "$ref": "#/$defs/axisContract"
+        },
+        "runtime": {
+          "$ref": "#/$defs/runtime"
+        },
+        "exactMaterial": {
+          "$ref": "#/$defs/exactMaterial"
+        },
+        "maker": {
+          "$ref": "#/$defs/maker"
+        },
+        "p4JobSeed": {
+          "$ref": "#/$defs/pin"
+        },
+        "acceptedP4": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "bundle",
+            "r006AtomicSidecar"
+          ],
+          "properties": {
+            "bundle": {
+              "$ref": "#/$defs/pin"
+            },
+            "r006AtomicSidecar": {
+              "$ref": "#/$defs/pin"
+            }
+          }
+        },
+        "p5JobSeed": {
+          "$ref": "#/$defs/pin"
+        },
+        "p5Normalization": {
+          "$ref": "#/$defs/p5Normalization"
+        },
+        "p3Dynamics": {
+          "$ref": "#/$defs/pin"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "route": {
+                "const": "LOCAL_ROOT_ACCESSORY"
+              }
+            },
+            "required": [
+              "route"
+            ]
+          },
+          "then": {
+            "required": [
+              "axisContract"
+            ],
+            "properties": {
+              "runtime": {
+                "properties": {
+                  "rootPolicy": {
+                    "const": "SELF_CONTAINED_NO_IMPLANTS"
+                  },
+                  "implantCount": {
+                    "const": 0
+                  },
+                  "dynamicBoneCount": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Independent N_move-local dynamics are built and audited in P5; no implants does not mean no dynamics."
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "acceptedP4"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "p3Authority": {
+                "properties": {
+                  "status": {
+                    "const": "ACCEPTED_P3_5"
+                  }
+                },
+                "required": [
+                  "status"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "states": {
+                "properties": {
+                  "normal": {
+                    "required": [
+                      "fbx"
+                    ]
+                  },
+                  "half": {
+                    "required": [
+                      "fbx"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "qualification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fixtureSet",
+        "realBuildProfile",
+        "requiredRealBuilds",
+        "maxSecondsPerBuild",
+        "requireAccessoryClothesFixture",
+        "requireR005SubstitutionNegative"
+      ],
+      "properties": {
+        "fixtureSet": {
+          "$ref": "#/$defs/pin"
+        },
+        "realBuildProfile": {
+          "$ref": "#/$defs/pin"
+        },
+        "requiredRealBuilds": {
+          "const": 2
+        },
+        "maxSecondsPerBuild": {
+          "const": 120
+        },
+        "requireAccessoryClothesFixture": {
+          "const": true
+        },
+        "requireR005SubstitutionNegative": {
+          "const": true
+        }
+      }
+    }
+  }
+}

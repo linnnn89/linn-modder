@@ -1,0 +1,193 @@
+{
+  "schema": "kkchara.headmod.export-hierarchy-release.v1",
+  "timestamp": "2026-09-10T05:45:01.615652+08:00",
+  "scope": "Qualified H12 v001 to H13 v004 for YYB Miku with explicit motionPlan v005, texture-visible closure and bilateral intermediate checks. Not an unconfigured arbitrary-character fitter.",
+  "files": [
+    {
+      "role": "core-script",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h13_export_hierarchy_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "7419f5ce652c26f36bb178e73654f6866bc1b6ce75e34741b495645919fc7606"
+    },
+    {
+      "role": "core-script",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h13_pupil_companion_keys_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "8702104b0ae4a59685fdaa21c6f982b04736c9c4bf6be877e7a966168302d6d0"
+    },
+    {
+      "role": "core-script",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h13_export_hierarchy_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c362b588823d50faddf3a514dafa50cf3260d6c730116d73043003ec630e6b8f"
+    },
+    {
+      "role": "core-script",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h13_eye_occlusion_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "5ac5dedce1918b1eb966da2e620bb069f003196be35c695f84e79570bec0b732"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H13-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "abf86ed1e26800aff3706118a7b807a1fe0fcbe199ed3bc30a036bd4728a0340"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "98c934c8c35b09a6683be41eb2803c221d1328702a3ebeb5080413e7a287d12b"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "d91173609254c34e026a7fcfa2dca9c7455b260dc9a856e04ab579ce4427c1a3"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_four_uv_map_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "68b52541c0bd368c8a1c43cc96edc45ec4a18c7d3bcc4e74cd322acfc11bc4d5"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "4c8b2bb2ee1def01f205395202c82128daf73d1fb0f5501bdb066b27e86710bc"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h07_mapped_join_weld_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c75f63122013c427440711053ef36b3ef995372ffd3936917084f8b12750d1e8"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "828b9f47e2440a0aba910be7aaae52a1e6b376e77bc7227159cc4e093e5ba33e"
+    },
+    {
+      "role": "existing-readonly-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\h11_surface_sampling_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "33ac9e0af69435bc35fc6370f06e67937457d6f2bf17bd225bd04920b860d191"
+    }
+  ],
+  "qualifiedConfiguration": [
+    {
+      "role": "job",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\h13-job-v004.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "56c0ada11f5d6628a5ef8d521505d6fdc504c67f3b7ac8d8854914a59e7656db"
+    },
+    {
+      "role": "fixed-motion-plan",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\eye-motion-plan-v005.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "e8ab9809b6d9586493028b50ab0bd5a118dfed8d74a96f958a46e1dd6e28755c"
+    },
+    {
+      "role": "source-inspection",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\input-inspection-v001.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "5bbc9d075e2807fbb15d54c410c99e50c54b6c8761fcfdb69bad12a3cb6f4693"
+    }
+  ],
+  "projectTools": [
+    {
+      "role": "project-helper",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\scripts\\inspect_h13_input_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "5dc379de623a4c58c050c41936a5bb4732c70e07fb64854f10ffae2fd7f64bcf"
+    },
+    {
+      "role": "project-helper",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\scripts\\plan_h13_symmetric_closure_v005.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "b4987787ad7b98a550f1478e138473caff98586ab0f97800ec9921d6c5416799"
+    },
+    {
+      "role": "project-helper",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\scripts\\audit_h13_dense_alpha_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c4f1cf02f3ef403f68e66473b7e32cd35dcd5d894ff2db9a19b7deb1296b47b1"
+    },
+    {
+      "role": "project-helper",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\scripts\\render_h13_review_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "1e68be2f9736a43a380e6c35e72fb9c4f8049efa95ed5ab6a0a17d596b568ca7"
+    },
+    {
+      "role": "project-helper",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\scripts\\package_h13_review_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "b0780c63d4dcadf5a9688890f6500aa17a2155a9ea46cba9cf3a90b74a408919"
+    }
+  ],
+  "qualification": [
+    {
+      "role": "fresh-open-audit",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\fresh-open-audit-v004.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "fc1d9f458ac03006809789edc472f3060790702b5d011ceecca555803245f130"
+    },
+    {
+      "role": "eye-audit",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\eye-occlusion-audit-v004.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "64b6081ab0b2643a31928e7fe1f865991e89ca3ba3c15559fa1350617917a770"
+    },
+    {
+      "role": "dense-alpha-audit",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\dense-alpha-closure-audit-v004.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "6dc056b4c1de54f59f5d2409f5b063ac498d8c1302a00446e55c8e3f1be81974"
+    },
+    {
+      "role": "assistant-visual-review",
+      "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H13-export-hierarchy-v001\\assistant-visual-review-v004.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "db002e31b6ef136e1e179b89e186faaaa8799c5025e876cad7399bbcb3a188a4"
+    }
+  ],
+  "userAccepted": false,
+  "fbxExported": false,
+  "runtimeTested": false
+}

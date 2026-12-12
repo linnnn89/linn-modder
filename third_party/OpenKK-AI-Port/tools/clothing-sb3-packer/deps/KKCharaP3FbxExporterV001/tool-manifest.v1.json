@@ -1,0 +1,54 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-tool-manifest.v1",
+  "tool": "KKCharaP3FbxExporterV001",
+  "status": "ACCEPTED_GENERAL_BUILDER",
+  "root": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV001",
+  "authorityContract": {
+    "path": "<OPENKK_ROOT>/Standard_process/身体或其他模型制作方法/P3_后置部署模型FBX通用构建与P4交接合同_V003.md",
+    "sha256": "8F346DEA92086C712EE61D32B4BDA9702D562168AD1171B7A24B77C4A1196872"
+  },
+  "files": [
+    {
+      "role": "blender-exporter",
+      "path": "export_p3_fbx.py",
+      "sha256": "55138105A7C75BE2871DD14B57519A8214193AE5170F9B00E8C7E8A33ACC1244"
+    },
+    {
+      "role": "runner",
+      "path": "run_p3_fbx_export.py",
+      "sha256": "E28047A556688B9CC603D90F81DF93775A6962CEA781B7CDB9A08D03AF935C8F"
+    },
+    {
+      "role": "job-schema",
+      "path": "p3-fbx-export-job.schema.v1.json",
+      "sha256": "70F529397ABC6072D2E13E096F753F99665628D64A7DC4D1BC51E24E888A2BEF"
+    },
+    {
+      "role": "readme",
+      "path": "README.md",
+      "sha256": "D888B34A61BA652FF925AE6115663692B70BCA2D95E4B75206C0C02FB1E68AD6"
+    },
+    {
+      "role": "example-job",
+      "path": "job.example.json",
+      "sha256": "C8B999B6BB0EDEF19EF6473D6878BFD798930A9D521C0386F9F3589787683964"
+    }
+  ],
+  "terminalMarkers": {
+    "slot": "PASS_P3_TO_P4_DEPLOYMENT_FBX_HANDOFF_V003",
+    "batch": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V003"
+  },
+  "acceptedRegression": {
+    "scope": [
+      "11_SLOT_UNDERWEAR",
+      "13_SLOT_PANTYHOSE",
+      "14_SLOT_SHOES",
+      "15_SLOT_GLOVES",
+      "12_SLOT_SKIRT_CONTROL"
+    ],
+    "path": "regression/exusiai-matrix-offset-v005/batch-evidence/batch-stage-verdict.json",
+    "sha256": "53BD9D5C701FFD37930834BA4B7003A9E79571BDBE3D20DB9B1E07D4136829A0",
+    "status": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V003"
+  },
+  "ordinaryProjectMutationAllowed": false
+}

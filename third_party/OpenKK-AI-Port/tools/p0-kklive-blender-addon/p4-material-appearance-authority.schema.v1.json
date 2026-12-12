@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-material-appearance-authority.v1",
+  "title": "KKLive P4 target material appearance authority",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "mode",
+    "sourceBundle",
+    "sourceRootName",
+    "structuralTemplateAppearanceReuseAllowed",
+    "materials",
+    "status"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p4-material-appearance-authority.v1"},
+    "mode": {"const": "TARGET_APPEARANCE_ONLY"},
+    "sourceBundle": {"type": "string", "minLength": 1},
+    "sourceRootName": {"type": "string", "minLength": 1},
+    "structuralTemplateAppearanceReuseAllowed": {"const": false},
+    "materials": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["materialName", "mainTextureToken", "normalMapPolicy"],
+        "properties": {
+          "materialName": {"type": "string", "minLength": 1},
+          "mainTextureToken": {"type": "string", "minLength": 1},
+          "normalMapPolicy": {
+            "enum": ["TARGET_AUTHORITY_EXACT", "INTENTIONAL_EMPTY"]
+          }
+        }
+      }
+    },
+    "status": {"const": "PASS_P4_TARGET_APPEARANCE_AUTHORITY"}
+  }
+}

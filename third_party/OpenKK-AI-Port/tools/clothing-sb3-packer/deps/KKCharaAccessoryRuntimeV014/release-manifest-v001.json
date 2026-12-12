@@ -1,0 +1,81 @@
+{
+  "schema": "kkchara.tool-release-manifest.v1",
+  "tool": "KKCharaAccessoryRuntimeV014",
+  "release": "R004",
+  "status": "READY_OFFLINE_ACCESSORY_RUNTIME_PARENT_V014_PENDING_CLEAN_GAME",
+  "productionAuthority": false,
+  "cleanGameRuntimeAccepted": false,
+  "entry": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\runtime_parent_contract_v014.py",
+    "sha256": "213A85CBDB2D1D87A44E6CB7C0078BCDCEA973EA2822214E3C3B58BF85D89616",
+    "commands": [
+      "prepare --job <v5-job.json>",
+      "run --job <v5-job.json>"
+    ]
+  },
+  "jobSchema": {
+    "id": "kkchara.kklive.p4-accessory-job.v5",
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\p4-accessory-job.schema.v5.runtime-parent-delta.json",
+    "sha256": "4B4CC95E4B2DB04D83A2D4A87CDC33C7086CB6B7110985C45D3FFCA9CC74ED88"
+  },
+  "plugin": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\KKCharaAccessoryRuntimeV014R004.dll",
+    "sha256": "0620C0BA9F1B343A3412F543E2F316C4FA97F8036C11C3E8E2A2942516A424BE",
+    "sourcePath": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\KKCharaAccessoryRuntimeV014.cs",
+    "sourceSha256": "402F1520B1E4EF37011CD39C54020CC77DD2BED74C25F60790D4564E5188D9B2",
+    "buildScriptPath": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\build_runtime_v014_r004.ps1",
+    "buildScriptSha256": "59E17EB4B57C97BF8C0F5D7DACF7533CF2AB00A984B8659C07DB7A94C2613E32"
+  },
+  "documentation": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\README.md",
+    "sha256": "D2CD573B3BAE7C6D4950B2FA28F48D2B246C33C652DBB0155341F3722EE20134"
+  },
+  "runtime": {
+    "sb3UtilityVersion": "20.3.6",
+    "scriptExecutable": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+    "scriptExecutableSha256": "7733566778E3DF773F6A3A894BAD2B5C0EF38E9D6F0099F1A1B45A2BF5F887D1"
+  },
+  "acceptedP3Authority": {
+    "releaseManifestSha256": "117C042F1C13B0CFED867F882411A8DAA379489E731F8B29E106B27D62C76B5D",
+    "productionReceiptSha256": "8E455422BD605B0F3D44EBC05A54180695233C184BDB777B5442BAAADCBD466A",
+    "headAuthoritySha256": "9EE66669533AF0D03D387D46C4CBBCA76B366241E07CA2C7E71C9B38EBCC1C56",
+    "backAuthoritySha256": "D2B401632D52D686DC5CFD6BB74A1A8503F571A8593CCA038AAF39376DBB33CC"
+  },
+  "nativeMakerAnchorAuthority": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV013\\native-maker-anchor-authority-v013.json",
+    "sha256": "06A4C835D05FF34871A9738AA7C16031662C4E55DEB2C24158D0EB3A9F58EAE2"
+  },
+  "soleAcceptedRegressionAuthority": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014\\regression\\v014-r003-head-back-controlled-receipt-v001.json",
+    "sha256": "70D4CD6DF6833FCF6C38560D4012390D6F6DA8AAAA5C666DF36619DE4F181155",
+    "status": "PASS_OFFLINE_HEAD_AND_BACK_SB3_RUNTIME_PARENT_V014_PENDING_CLEAN_GAME"
+  },
+  "test": {
+    "path": "<OPENKK_ROOT>\\tests\\test_kkchara_accessory_runtime_v014.py",
+    "sha256": "60EBEFF216F1CB40B2C402BFD75318E39D0B60F605AB9BF7C21246C07A5DB5C3",
+    "result": "10 passed",
+    "nonCommutingRotationTranslationOrderLocked": true
+  },
+  "verified": {
+    "headFreshSb3RuntimeRestWorld": true,
+    "backFreshSb3RuntimeRestWorld": true,
+    "freshReopenRendererFullPath": true,
+    "sourceAndMakerAnchorIdentitiesSeparated": true,
+    "p42Lifecycle": true,
+    "freshBundleGeometryRecomputed": false,
+    "freshBundlePositiveWeightsRecomputed": false,
+    "finalMaterialClosure": false,
+    "makerListWritten": false,
+    "cleanGameRuntime": false
+  },
+  "prohibitedClaims": [
+    "Do not call the pinned P3 geometry or weight fingerprints fresh-bundle recomputation.",
+    "Do not call this a clean-game runtime acceptance.",
+    "Do not use V012 compatibility jobs or conflate cf_j_* source placement with a_n_* Maker parents."
+  ],
+  "stageBoundary": {
+    "p5Allowed": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  }
+}

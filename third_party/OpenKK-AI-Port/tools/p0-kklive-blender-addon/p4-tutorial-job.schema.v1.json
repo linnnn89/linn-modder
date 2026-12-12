@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-tutorial-job.schema.v1",
+  "title": "KKLive tutorial-faithful P4.1/P4.2 job",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema", "stage", "executionPolicy", "producer", "unityProducerAllowed",
+    "sb3UtilityScriptExe", "tutorialSourcePluginDll", "templateClonePluginDll", "lifecyclePluginDll",
+    "donorBundle", "emptyTemplate", "fbx", "lifecyclePlanTsv", "sha256",
+    "outputRoot", "outputStem", "slot", "textures", "submeshMaterials",
+    "normalApplication", "lifecycle", "expected", "allowedWarnings", "packageAllowed", "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p4-tutorial-job.v1"},
+    "stage": {"const": "P4.1/P4.2"},
+    "executionPolicy": {"const": "BUILD_NEW_VERSION"},
+    "producer": {"const": "SB3UtilityScript.exe"},
+    "unityProducerAllowed": {"const": false},
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false},
+    "outputStem": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+    "slot": {
+      "type": "object",
+      "required": [
+        "gameCategory", "categoryNo", "templateRootName", "donorRootComponentIndex",
+        "targetRootComponentIndex", "donorRigFrameName", "importedRigFrameIndex",
+        "importedMeshIndex", "targetFramePath", "targetRendererName", "donorRendererNames",
+        "templateMaterialName", "mainTexSlotIndex"
+      ],
+      "properties": {
+        "gameCategory": {"enum": ["co_top", "co_bot", "co_bra", "co_shorts", "co_gloves", "co_panst", "co_socks", "co_shoes"]},
+        "categoryNo": {"enum": [105, 106, 107, 108, 109, 110, 111, 112]},
+        "donorRigFrameName": {"const": "cf_j_root"},
+        "donorRendererNames": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "normalApplication": {
+      "type": "object",
+      "required": ["calculateNormals", "calculateTangents", "threshold"],
+      "properties": {
+        "calculateNormals": {"const": true},
+        "calculateTangents": {"const": true},
+        "threshold": {"const": -1}
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {"mode": {"enum": ["CLOTHES", "ACCESSORY", "HAIR_ACCESSORY", "NATIVE_HAIR"]}}
+    },
+    "textures": {"type": "array", "minItems": 1},
+    "submeshMaterials": {"type": "array", "minItems": 1},
+    "expected": {
+      "type": "object",
+      "required": ["submeshCount", "templateRendererCount"],
+      "properties": {
+        "submeshCount": {"type": "integer", "minimum": 1},
+        "templateRendererCount": {"type": "integer", "minimum": 1}
+      }
+    },
+    "allowedWarnings": {
+      "type": "object",
+      "propertyNames": {"enum": [
+        "01_clone_template.sb3.txt", "02_structure_mesh_textures.sb3.txt",
+        "03_fresh_reopen_texture_probe.sb3.txt", "04_fresh_reopen_materials.sb3.txt",
+        "05_fresh_reopen_bind_submeshes.sb3.txt", "06_fresh_reopen_normals.sb3.txt",
+        "07_fresh_reopen_p42_lifecycle.sb3.txt", "08_one_fresh_reopen_audit.sb3.txt"
+      ]},
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["exact", "count", "reason"],
+          "properties": {
+            "exact": {"type": "string", "pattern": "^[Ww]arning(?:!|:)\\s+.+$"},
+            "count": {"type": "integer", "minimum": 1},
+            "reason": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "sha256": {"type": "object"}
+  }
+}

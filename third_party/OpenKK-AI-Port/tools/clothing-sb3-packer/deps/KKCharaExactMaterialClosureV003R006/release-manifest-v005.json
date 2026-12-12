@@ -1,0 +1,102 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006R005",
+  "compatibilityRelease": "KKCharaExactMaterialClosureV003R006R005",
+  "status": "READY_ACCESSORY_MONOBEHAVIOUR_HYDRATION_R006R005_NOT_PRODUCTION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r005.py",
+  "predecessorEntryUnchanged": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r004.py",
+  "jobSchemaExtension": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.r006r005-extension.json",
+  "fixContract": {
+    "route": "ACCESSORY_V014_R005_ONLY",
+    "defect": "SB3Utility 20.3.6 fresh target processes can index a missing monoScriptRefs key before loading ChaAccessoryComponent",
+    "authoritySource": "INPUT_AUTHORITY_RESULT_SCHEMA_NOT_USER_ROUTE_TEXT",
+    "hydratorPlugin": "HASH_PINNED_KKCHARA_ACCESSORY_RUNTIME_V011",
+    "hydratorMethod": "PrehydrateAccessoryMonoBehavioursV004",
+    "hydrationFrequency": "EVERY_GENERATED_TARGET_FRESH_OPEN_PROCESS",
+    "expectedDiagnostics": "ALL_STAGE_ARRAYS_MUST_BE_EMPTY",
+    "diagnosticClassifier": "UNCHANGED_ALL_FAILED_WARNING_ERROR_LINES_FATAL",
+    "materialTextureFingerprintCullRendererAudits": "UNCHANGED_R006R004",
+    "clothingRoute": "UNCHANGED_WITH_MODE_NONE"
+  },
+  "files": [
+    {
+      "role": "accessoryHydrationRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r005.py",
+      "bytes": 8383,
+      "sha256": "B28665780474F7EDAFBC41869538F8A4A5D401D4FE372700B4E77D38C530E904"
+    },
+    {
+      "role": "jobSchemaExtension",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.r006r005-extension.json",
+      "bytes": 1561,
+      "sha256": "EA877AF3B6313524EAD70DDF3C12231A839BA20D55E4B5C631B775ED3CD5F5CE"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006_r005.py",
+      "bytes": 4462,
+      "sha256": "5BCD2B30A9DFDD4824CFCCE604C0EB9FA42172AB532D7C8D76FF7414537DAAC9"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README_R006_R005.md",
+      "bytes": 1382,
+      "sha256": "22804B463A94429935FBE1C42F862A4FE2579928B62C053DDDF436A4AA233F60"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "previousReleaseManifestUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\release-manifest-v004.json",
+      "bytes": 9426,
+      "sha256": "B023107E05BAB6DF8B16783BD26BF6C8CA71B148E4EB1BFAFB580910ABBB0828"
+    },
+    {
+      "role": "pinnedR006R004PredecessorRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r004.py",
+      "bytes": 6507,
+      "sha256": "954D13D472A505B44B6BE547C52C2D5E61C39E900390B296A4C2AD22538A4F3B"
+    },
+    {
+      "role": "accessoryHydratorManifest",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV011\\tool-manifest-v001.json",
+      "bytes": 1314,
+      "sha256": "8660CDD362F25C9217FAF786C974519C8D7DA1A71A23565C379F09DA51D4156B"
+    },
+    {
+      "role": "accessoryHydratorPlugin",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV011\\KKCharaAccessoryRuntimeV011.dll",
+      "bytes": 39424,
+      "sha256": "9319E28A63A73A896B4C46B1BC1B770F01BBB90561006DA316EE6988D0039A21"
+    },
+    {
+      "role": "sb3UtilityScript",
+      "path": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+      "sha256": "7733566778E3DF773F6A3A894BAD2B5C0EF38E9D6F0099F1A1B45A2BF5F887D1"
+    }
+  ],
+  "verification": {
+    "pythonCompile": "PASS",
+    "focusedTests": "4 passed",
+    "realHaloAuthorityPreflight": "PASS",
+    "allGeneratedHaloTargetStagesHydrated": "PASS",
+    "missingPluginNegative": "PASS",
+    "wrongHashNegative": "PASS",
+    "nonEmptyDiagnosticWhitelistNegative": "PASS",
+    "projectRealBuildExecuted": false,
+    "projectArtifactsModified": false,
+    "p5Executed": false,
+    "packageExecuted": false,
+    "deploymentExecuted": false
+  },
+  "boundaries": [
+    "R006R005 adds no material, shader, texture, geometry, weight, bindpose or runtime-parent transformation.",
+    "The existing R006R004 fingerprint, Cull, renderer, cleanup and independent fresh-reopen audits are unchanged.",
+    "No Failed, Warning or Error diagnostic is globally ignored or downgraded.",
+    "This release was not used to resume the partial integration-candidate-v006 Halo output."
+  ]
+}

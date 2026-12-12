@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p5-tutorial-job.schema.v2",
+  "title": "KKLive tutorial-faithful P5 implant and DynamicBone job V2",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema", "stage", "executionPolicy", "sb3UtilityScriptExe",
+    "tutorialSourcePluginDll", "templateClonePluginDll", "inputP42Bundle",
+    "templateRootName", "implantSchemaBundle", "implantMappingTsv",
+    "sha256", "rootComponentIndex", "implantSchemaTypeIndex",
+    "gameCategory", "outputRoot", "outputStem", "allowedWarnings",
+    "packageAllowed", "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p5-tutorial-job.v2"},
+    "stage": {"const": "P5"},
+    "executionPolicy": {"const": "BUILD_NEW_VERSION"},
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false},
+    "gameCategory": {"enum": ["co_top", "co_bot", "co_bra", "co_shorts", "co_gloves", "co_panst", "co_socks", "co_shoes"]},
+    "outputStem": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+    "templateRootName": {"type": "string", "pattern": "^[\\x20-\\x7E]+$"},
+    "rootComponentIndex": {"type": "integer", "minimum": 0},
+    "implantSchemaTypeIndex": {"type": "integer", "minimum": 0},
+    "dynamicSchemaTypeIndex": {"type": "integer", "minimum": 0},
+    "dynamicBuildMethod": {"const": "BuildTutorialDynamicBonesFromSchemaV012"},
+    "dynamicSubsetPluginDll": {"type": "string", "minLength": 1},
+    "dynamicSchemaBundle": {"type": "string", "minLength": 1},
+    "allowedWarnings": {
+      "type": "object",
+      "propertyNames": {"enum": [
+        "01_build_implant_only.sb3.txt",
+        "02_fresh_reopen_implant_audit.sb3.txt",
+        "03_build_dynamic.sb3.txt",
+        "04_one_fresh_reopen_final_audit.sb3.txt"
+      ]},
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["exact", "count", "reason"],
+          "properties": {
+            "exact": {"type": "string", "pattern": "^[Ww]arning(?:!|:)\\s+.+$"},
+            "count": {"type": "integer", "minimum": 1},
+            "reason": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "sha256": {"type": "object"}
+  },
+  "allOf": [
+    {
+      "if": {"required": ["dynamicPlanTsv"]},
+      "then": {
+        "required": [
+          "dynamicSchemaBundle", "dynamicSchemaTypeIndex",
+          "dynamicSubsetPluginDll", "dynamicBuildMethod"
+        ]
+      }
+    }
+  ]
+}

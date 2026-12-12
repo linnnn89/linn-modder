@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.kkchara/schemas/headmod-zipmod-deployment-authorization.v1.json",
+  "title": "Exact-hash Headmod zipmod deployment authorization",
+  "type": "object",
+  "required": ["schema", "status", "job", "packageEvidence", "package", "targetDirectory", "guid", "headTypeListId"],
+  "properties": {
+    "schema": {"const": "kkchara.headmod-zipmod-deployment-authorization.v1"},
+    "status": {"const": "AUTHORIZED_EXACT_HASH_HEADMOD_ZIPMOD_DEPLOYMENT"},
+    "job": {"type": "object", "required": ["path", "sha256"]},
+    "packageEvidence": {"type": "object", "required": ["path", "sha256"]},
+    "package": {"type": "object", "required": ["path", "sha256"]},
+    "targetDirectory": {"type": "string"},
+    "guid": {"type": "string"},
+    "headTypeListId": {"type": "integer"},
+    "authorizedBy": {"type": "string"},
+    "authorizedUtc": {"type": "string"}
+  },
+  "additionalProperties": false
+}

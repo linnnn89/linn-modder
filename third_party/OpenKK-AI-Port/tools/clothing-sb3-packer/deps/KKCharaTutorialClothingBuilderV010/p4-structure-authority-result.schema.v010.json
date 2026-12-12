@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-structure-authority-result.schema.v010",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "status", "resultMarker", "structureVariant", "statePolicy",
+    "category", "rendererCount", "fbxInputCount", "submeshCount",
+    "uniqueMaterialCount", "textureCount", "templateRendererCount",
+    "allowedWarningCount", "templateCloneRequired", "replaceMeshMerge",
+    "targetFullMesh", "lifecycleMode", "animatorPolicy",
+    "virtualAnimatorUsedForSerializedEvidence", "halfOffRendererCount",
+    "singleRigForAllStates", "independentStateAuthorityAudit",
+    "defaultReuseStateAuthorityAudit", "p3R005AuthorityClosure",
+    "materialSemanticBindingCount", "p3MaterialHandoffAudit",
+    "targetFramePathAuthority", "exactAppearanceClosureRequired",
+    "templateMaterialAppearanceAcceptedAsFinal", "paths", "finalBundle",
+    "finalBundleSha256", "finalBundleBytes", "finalMaterialClosureVerified",
+    "p5Allowed", "requiresExactMaterialClosure", "stages", "packageAllowed",
+    "deployAllowed", "p4JobAuthority", "toolReleaseManifest", "toolEntry",
+    "sourceInputClosure"
+  ],
+  "properties": {
+    "schema": {"type": "string"}, "status": {"type": "string"},
+    "resultMarker": {"type": "string"},
+    "structureVariant": {"enum": ["DEFAULT_REUSE", "EXPLICIT_INDEPENDENT"]},
+    "statePolicy": {"enum": ["DEFAULT_REUSE_FULL_STATE_UNMODIFIED", "EXPLICIT_INDEPENDENT_ACCEPTED_P3"]},
+    "category": {"type": "string"},
+    "rendererCount": {"type": "integer", "minimum": 1},
+    "fbxInputCount": {"type": "integer", "minimum": 1},
+    "submeshCount": {"type": "integer", "minimum": 1},
+    "uniqueMaterialCount": {"type": "integer", "minimum": 1},
+    "textureCount": {"type": "integer", "minimum": 1},
+    "templateRendererCount": {"type": "integer", "minimum": 1},
+    "allowedWarningCount": {"type": "integer", "minimum": 0},
+    "templateCloneRequired": {"const": true}, "replaceMeshMerge": {"const": true},
+    "targetFullMesh": {"const": false}, "lifecycleMode": {"type": "string"},
+    "animatorPolicy": {"type": "string"},
+    "virtualAnimatorUsedForSerializedEvidence": {"const": false},
+    "halfOffRendererCount": {"type": "integer", "minimum": 0},
+    "singleRigForAllStates": {"const": true},
+    "independentStateAuthorityAudit": {"type": ["object", "null"]},
+    "defaultReuseStateAuthorityAudit": {"type": ["object", "null"]},
+    "p3R005AuthorityClosure": {"type": "object"},
+    "materialSemanticBindingCount": {"type": "integer", "minimum": 1},
+    "p3MaterialHandoffAudit": {"type": "object"},
+    "targetFramePathAuthority": {"type": "string"},
+    "exactAppearanceClosureRequired": {"const": true},
+    "templateMaterialAppearanceAcceptedAsFinal": {"const": false},
+    "paths": {"type": "object"}, "finalBundle": {"type": "string", "minLength": 1},
+    "finalBundleSha256": {"$ref": "#/$defs/sha256"},
+    "finalBundleBytes": {"type": "integer", "minimum": 1},
+    "finalMaterialClosureVerified": {"const": false}, "p5Allowed": {"const": false},
+    "requiresExactMaterialClosure": {"const": true}, "stages": {"type": "array", "minItems": 1},
+    "packageAllowed": {"const": false}, "deployAllowed": {"const": false},
+    "p4JobAuthority": {"$ref": "#/$defs/fileDescriptor"},
+    "toolReleaseManifest": {"$ref": "#/$defs/fileDescriptor"},
+    "toolEntry": {"$ref": "#/$defs/fileDescriptor"},
+    "sourceInputClosure": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sourceDescriptor"}}
+  },
+  "oneOf": [
+    {"properties": {
+      "schema": {"const": "kkchara.kklive.p4-structure-authority-result.v3.v010"},
+      "status": {"const": "READY_KKLIVE_P4_V3_CLOSED_STRUCTURE_AUTHORITY_V010"},
+      "resultMarker": {"const": "READY_KKLIVE_P4_V3_CLOSED_STRUCTURE_AUTHORITY_V010"},
+      "structureVariant": {"const": "DEFAULT_REUSE"},
+      "statePolicy": {"const": "DEFAULT_REUSE_FULL_STATE_UNMODIFIED"},
+      "independentStateAuthorityAudit": {"type": "null"},
+      "defaultReuseStateAuthorityAudit": {"type": "object"}
+    }},
+    {"properties": {
+      "schema": {"const": "kkchara.kklive.p4-structure-authority-result.v4.v010"},
+      "status": {"const": "READY_KKLIVE_P4_V4_CLOSED_STRUCTURE_AUTHORITY_V010"},
+      "resultMarker": {"const": "READY_KKLIVE_P4_V4_CLOSED_STRUCTURE_AUTHORITY_V010"},
+      "structureVariant": {"const": "EXPLICIT_INDEPENDENT"},
+      "statePolicy": {"const": "EXPLICIT_INDEPENDENT_ACCEPTED_P3"},
+      "independentStateAuthorityAudit": {"type": "object"},
+      "defaultReuseStateAuthorityAudit": {"type": "null"}
+    }}
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[A-F0-9]{64}$"},
+    "fileDescriptor": {"type": "object", "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"], "properties": {
+        "path": {"type": "string", "minLength": 1}, "sha256": {"$ref": "#/$defs/sha256"},
+        "bytes": {"type": "integer", "minimum": 0}
+      }},
+    "sourceDescriptor": {"type": "object", "additionalProperties": false,
+      "required": ["role", "path", "sha256", "bytes"], "properties": {
+        "role": {"type": "string", "minLength": 1}, "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}, "bytes": {"type": "integer", "minimum": 0}
+      }}
+  }
+}

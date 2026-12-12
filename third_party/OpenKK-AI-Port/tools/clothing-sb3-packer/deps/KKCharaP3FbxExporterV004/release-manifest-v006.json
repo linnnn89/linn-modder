@@ -1,0 +1,38 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-manifest.v1",
+  "tool": "KKCharaP3FbxExporterV004",
+  "release": "R006",
+  "status": "READY_P3_FBX_EXPORTER_V004_R006",
+  "productionAuthority": true,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r006.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+  "files": [
+    {"role":"runner","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r006.py","sha256":"5628DE8766031EF9CCEA297ACB4DEA3E86F6966DDD02930538E5770B852CCD47"},
+    {"role":"blenderExporter","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r006.py","sha256":"6E1CE934E52D01E68996AE2BE9107132700C9B53E2A3ED1CDBECDBDF47BCE4F0"},
+    {"role":"contractModule","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r006.py","sha256":"23511DD1C082F85ABEC15924BCCA75A2EFD61A281F3BE97572E429F75D0D0F49"},
+    {"role":"targetedTests","path":"<OPENKK_ROOT>\\tests\\test_kklive_p3_fbx_exporter_v004_r006.py","sha256":"4D6E1BCD746041E120347F89590709BAF5250ABFE17CA26CCB99BC203A5417C4"},
+    {"role":"realHaloRegressionJob","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\p3-halo-r006-regression-job-v004.json","sha256":"FFFD83FB8929F0D663896B4EF49E3997D4CA48613F600120C97B9930DB2D0A03"},
+    {"role":"realHaloRegressionReceipt","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\output\\batch-evidence\\batch-delivery-receipt-v004-r006.json","sha256":"3C70BAB63C6B50AD215C560F87B2CDC2C40B10CCA16A0ED2F8B1795B5079F862"},
+    {"role":"realSb3FbxNodeAuditScript","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\inspect-r006-fbx-node.sb3.txt","sha256":"C5F9A6A64BA66182B0B6263C870E7F7A348A5E4B375791D5F6E43A6933337D4E"},
+    {"role":"realSb3FbxNodeAuditLog","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\inspect-r006-fbx-node.sb3.log","sha256":"662D0EC55705FF7CAE04BE5A2DB39AC324C27A6EEA453FE6AECF305E12924937"}
+  ],
+  "dependencies": [
+    {"role":"immutableR003JobSchema","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json","sha256":"B1EF4AFED200C8FD4804AFE5911E018623E9A4B667C852EA26DE390145D5F28B"},
+    {"role":"immutableR005Runner","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r005.py","sha256":"C1A4320E754656607696FEFD76DA91591F1432674AEF6437CDBEB4F0EFBE780E"},
+    {"role":"immutableR005Contract","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r005.py","sha256":"C172E9B9350AC95E1A9F604DA5C545659A7E11EABBEE87EF79CAA67A8C03D74C"},
+    {"role":"immutableR003BlenderExporter","path":"tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r003.py","sha256":"D226C02912EA3F8E92A4DEF9AF02E1B6E2051D338ACBCDA43D5FAE710A2873E0"},
+    {"role":"blender","path":"C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe","sha256":"E27FBFEA8564AA645D4463CB0949695FD85562B9DE6DF9561B06859A1074ADF7"}
+  ],
+  "supportedRoutes": [
+    "CLOTHES",
+    "ACCESSORY_CLOTHES",
+    "ACCESSORY_STATIC",
+    "ACCESSORY_RIGID_DYNAMIC",
+    "ACCESSORY_SKINNED_DYNAMIC",
+    "ACCESSORY_HAIR"
+  ],
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

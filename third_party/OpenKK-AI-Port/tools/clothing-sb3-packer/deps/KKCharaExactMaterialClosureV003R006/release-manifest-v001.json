@@ -1,0 +1,189 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006",
+  "pluginRevision": "R004",
+  "status": "READY_FOR_VERSIONED_PROJECT_REGRESSION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006.py",
+  "onlySupportedRecoveryEntry": true,
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+  "fingerprintAlgorithms": {
+    "material": "KKLIVE_MATERIAL_CANONICAL_V003_SHA256",
+    "shaderClosure": "SHA256_OVER_R006_FULL_SERIALIZED_SHADER_CLOSURE"
+  },
+  "files": [
+    {
+      "role": "runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006.py",
+      "sha256": "3C43FE81C0E6CA4D009B5AFABC8ACFF5DEC84BE4394B1CE763836CFBE8ADE7E2"
+    },
+    {
+      "role": "pluginSource",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006.cs",
+      "sha256": "84C8B1176FF722623539CFC583A0A5419106AE3F8AC05F8EDEE20651E9886163"
+    },
+    {
+      "role": "releasedPlugin",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R004.dll",
+      "sha256": "93BE7C795E0265425154E5D245E68412219C782746E05B894F51CB9680F6918B"
+    },
+    {
+      "role": "jobSchema",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+      "sha256": "9EA3F41C48A4E3A4EC54A416E7EA9755EFD0BBD22B30934A717869C36EB001A5"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README.md",
+      "sha256": "852E86AC7C2C07A782C8D849F0474B33FBB0E18A94C516C0324866BFB7CADBEF"
+    },
+    {
+      "role": "buildScript",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\build_plugin_v003_r006_r004.ps1",
+      "sha256": "83DFFE4D3C17299CE06ADB410432166513487135A333F1FE128181B47DAA4E0D"
+    },
+    {
+      "role": "loadProbe",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\load-probe-v003-r006-r004.sb3.txt",
+      "sha256": "46DE34EE1F89DFA80C9A370FBE5509B0AFBA316B1A751C0928ECB87F5129E4A3"
+    },
+    {
+      "role": "realRegressionPreparer",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\prepare_real_top_bot_positive_regression_v001.py",
+      "sha256": "5DD98BAE300A98F93E591159AE3965EE0D3CE178C19AB3D702677080392CDDB3"
+    },
+    {
+      "role": "realRegressionV006Entry",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\prepare_real_top_bot_positive_regression_v006.py",
+      "sha256": "EEC7DD330DB64E023C7512ED9C53208965905BF93C370ECCEE743A2D7664B0DC"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006.py",
+      "sha256": "4019D7FBC0E57931DAA1D43862C90853111FF007D083BA878C840DC07D26C45F"
+    },
+    {
+      "role": "realRegressionReceipt",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-sb3-positive-regression-v006\\regression-receipt-v001.json",
+      "sha256": "4608B5363D3D70E5E2732FBAB4DA2C8FE57BF6701990A9A78A9A9FCF3D128AAB"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "sb3UtilityScript",
+      "path": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+      "sha256": "7733566778E3DF773F6A3A894BAD2B5C0EF38E9D6F0099F1A1B45A2BF5F887D1"
+    },
+    {
+      "role": "tutorialCompatibleExactCopyPrimitive",
+      "path": "tools/p0-kklive-blender-addon\\sb3_plugins\\KKLiveP4MaterialPasteV002.dll",
+      "sha256": "86079D77015B07FBB6FFAEB9F1BC8B4B9E2676524B97983FAE70CAA781AC4D2E"
+    },
+    {
+      "role": "materialSourceAuthorityRelease",
+      "path": "<OPENKK_ROOT>\\toolchain\\KKCharaMaterialSourceAuthorityV003\\release-manifest-v001.json",
+      "sha256": "A5F5FD7520DCEDAB0FC83176C99252783A4309CBFF911EB60FE4866BD0C726B1"
+    }
+  ],
+  "gates": {
+    "p3JobRendererSemanticSetEquality": "EXACT_ONE_TO_ONE",
+    "p3SurfaceIntentAndCullAuthorityPerSemantic": "EXACT_MATCH",
+    "twoSidedToSingleSidedDowngrade": "FORBIDDEN",
+    "zeroTwoSidedMaterialVerifiedClaim": "FORBIDDEN",
+    "shaderPassCullAudit": "EVERY_SOURCE_AND_TARGET_PASS_FIXED_CULL_0_OR_REFERENCED_CULL_PROPERTY_0",
+    "shaderClosureReuse": "FULL_SERIALIZED_CLOSURE_FINGERPRINT_ONLY",
+    "freshAuditExecution": "ONE_INDEPENDENT_SB3_PROCESS_PER_UNIQUE_SOURCE_BUNDLE_PLUS_ONE_TARGET_PROCESS",
+    "diagnostics": "EXACT_MULTISET_PER_STAGE_NO_BROAD_WARNING_ALLOWANCE"
+  },
+  "verification": {
+    "pythonCompile": "PASS",
+    "jsonParse": "PASS",
+    "ruff": "PASS",
+    "aggregateRegression": "37 passed",
+    "parentIndependentFocusedRegression": "20 passed",
+    "sb3UtilityScriptLoadProbe": "PASS",
+    "loadReadyMarker": "READY_KKLIVE_MATERIAL_APPEARANCE_CLOSURE_V003_R006_R004",
+    "loadPassMarker": "PASS_KKCHARA_EXACT_MATERIAL_CLOSURE_PLUGIN_LOAD_V003_R006_R004",
+    "realPositiveRegression": {
+      "receipt": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-sb3-positive-regression-v006\\regression-receipt-v001.json",
+      "receiptSha256": "4608B5363D3D70E5E2732FBAB4DA2C8FE57BF6701990A9A78A9A9FCF3D128AAB",
+      "status": "PASS_KKCHARA_EXACT_MATERIAL_R006_REAL_POSITIVE_REGRESSION_V006",
+      "top": {
+        "result": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-sb3-positive-regression-v006\\top\\evidence\\material-appearance-closure-result-v003.json",
+        "resultSha256": "CD4347336921C7E27FAB5098C6DD30CDA96EB0E59632551A212BCD4BA032DF46",
+        "twoSidedSemanticCount": 12,
+        "allSourceAndTargetPassesCullZero": true,
+        "uniqueLocalShaderClosureCount": 1,
+        "localShaderClosureFingerprints": [
+          "7A16C6F8D04247FC09C3F8414F4F065172F940EAEFAF797365A77F5A0E5990D3"
+        ],
+        "sourceBundleFreshAuditProcessCount": 2,
+        "targetFreshAuditProcessCount": 1,
+        "independentFreshAuditProcessCount": 3,
+        "exactTargetDiagnosticCount": 27
+      },
+      "bot": {
+        "result": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-sb3-positive-regression-v006\\bot\\evidence\\material-appearance-closure-result-v003.json",
+        "resultSha256": "C825014C2CA86C87CDD250838E19530DD9EE2D5FDFFC54C16AA9830273AA9B3C",
+        "twoSidedSemanticCount": 4,
+        "allSourceAndTargetPassesCullZero": true,
+        "uniqueLocalShaderClosureCount": 1,
+        "localShaderClosureFingerprints": [
+          "7A16C6F8D04247FC09C3F8414F4F065172F940EAEFAF797365A77F5A0E5990D3"
+        ],
+        "sourceBundleFreshAuditProcessCount": 3,
+        "targetFreshAuditProcessCount": 1,
+        "independentFreshAuditProcessCount": 4,
+        "exactTargetDiagnosticCount": 1
+      }
+    },
+    "realNegativeRegression": {
+      "root": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-sb3-negative-regression-v001",
+      "report": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-sb3-negative-regression-v001\\bot\\evidence\\15-audit-source-semantic_source_000-v003.tsv",
+      "reportSha256": "EE56D6C4DB1FA430B5C0A6D36642CD41862415A7AC233BC6B7437472B1E9E6DB",
+      "assertion": "MATERIAL_PROPERTY_ZERO_DOES_NOT_OVERRIDE_FIXED_PASS_CULL_BACK",
+      "cullPass": false
+    }
+  },
+  "historicalRegressionDisposition": {
+    "realPositiveV001ThroughV004": "QUARANTINED_FAILED_OR_PARTIAL",
+    "realPositiveV005": "SUPERSEDED_CONSOLIDATED_FRESH_AUDIT_PROCESS",
+    "realPositiveV006": "SOLE_RELEASE_REGRESSION_AUTHORITY"
+  },
+  "resultContract": {
+    "successStatus": "PASS_KKCHARA_MATERIAL_APPEARANCE_CLOSURE_BUILT_V003",
+    "requiredResultFields": [
+      "p3TwoSidedMaterialCount",
+      "twoSidedMaterialCount",
+      "twoSidedCullEvidenceVerified",
+      "freshReopenCount",
+      "independentFreshAuditProcessCount",
+      "sourceBundleFreshAuditProcessCount",
+      "targetFreshAuditProcessCount",
+      "allSemanticMaterialFreshAuditsExecuted",
+      "uniqueLocalShaderClosureCount",
+      "localShaderClosureFingerprints",
+      "shaderClosureFingerprintDedupVerified"
+    ],
+    "twoSidedCullEvidenceVerifiedWhenCountZero": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  },
+  "releaseTruth": {
+    "reasonProductionAuthorityFalse": "Real tool regressions pass, but no versioned project candidate or clean-game validation has consumed this release.",
+    "projectCandidateBuilt": false,
+    "gameValidationPerformed": false,
+    "p5Authorized": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  },
+  "boundaries": [
+    "No R005 file was modified.",
+    "No project artifact, model, geometry, UV, skeleton, bindpose, weight, card, headmod, package, deployment, or game directory was modified.",
+    "The real regression fixture and output bundles are tool evidence only and are not project candidates.",
+    "A new versioned project regression remains required before production authority can be considered."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "kkchara.tutorial-clothing-builder-tool-release-manifest.v5",
+  "tool": "KKCharaTutorialClothingBuilderV010",
+  "release": "R001",
+  "status": "READY_P4_CLOTHING_CLOSED_AUTHORITY_V010_R001",
+  "productionAuthority": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\run_p4_tutorial_v010.py",
+  "entrySha256": "AF02C1E8539BE3E1E88C0CA88D3BDBAF5B9F671DC6C21D9629320E0D2C00ECCF",
+  "entryBytes": 2265,
+  "files": [
+    {"role": "isolatedP4Builder", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\tutorial_clothing_v010.py", "sha256": "91FEBA28B6A74D117235376938FEF401C3D4110F97442A172DFF4144F7B53F4E", "bytes": 116637},
+    {"role": "stateAuthorityConsumer", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\state_authority_v010.py", "sha256": "D9DF4B101DCDCF10B9646B67C97702D07146E40782E88D31E4A3B2EC0A8B57AB", "bytes": 43287},
+    {"role": "releaseIdentityValidator", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\release_identity_v010.py", "sha256": "22F0CF90A4689BE9ECBCAAAA8A707A7E25612E7795BD87D960A5991B4932BC62", "bytes": 8396},
+    {"role": "commandEntry", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\run_p4_tutorial_v010.py", "sha256": "AF02C1E8539BE3E1E88C0CA88D3BDBAF5B9F671DC6C21D9629320E0D2C00ECCF", "bytes": 2265},
+    {"role": "p4JobSchemaV3", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\p4-tutorial-job.schema.v3.json", "sha256": "0B6CA91BF1DA1C1C8554A3C6B0C9F895A18CFFF75DE3E31BCA0409BCF413B0E4", "bytes": 11424},
+    {"role": "p4JobSchemaV4", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\p4-tutorial-job.schema.v4.json", "sha256": "3D928E6DFAEF3DD911B3D4C7A99011C29B35B3D50D0561124A4BA3C29D4EAEFE", "bytes": 11956},
+    {"role": "p4StructureAuthorityResultSchema", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\p4-structure-authority-result.schema.v010.json", "sha256": "DB122CAD74592999FFE809DA6DB0AFD29BDA5B29BD53A085E8E8C0B1F71F80C7", "bytes": 5321},
+    {"role": "mappedRuntimeRigAuditSource", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\KKCharaP4MappedStateAuditV001.cs", "sha256": "005D93E586F98BD181D1D1FB1B250A7665A90E637FBB5343B4670264D51F4081", "bytes": 7490},
+    {"role": "mappedRuntimeRigAuditPlugin", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\KKCharaP4MappedStateAuditV001.dll", "sha256": "8251EACC62039A1BD4665740C0246AF5953BF711A6867F7E90686E75BA56120A", "bytes": 9728},
+    {"role": "mappedRuntimeRigAuditBuild", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\build_mapped_state_audit_v001.ps1", "sha256": "79980C7DB6F99F64AD203BC6F13E829BD7106412B640ED15BB2B8BE894C2402B", "bytes": 1393},
+    {"role": "readme", "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\README.md", "sha256": "DECF5180BC9E1365719C5357CA53342CE05C11507341204E71362CDFE3F36864", "bytes": 1662},
+    {"role": "closedAuthorityTests", "path": "<OPENKK_ROOT>\\tests\\test_kklive_tutorial_clothing_v010_closed_authority.py", "sha256": "45E79A91F692A0BA00D6FC3A3DEA5C223D320AE27132266E38BA609153EB8E37", "bytes": 12357}
+  ],
+  "upstreamAuthorities": [
+    {"role": "p3R005ReleaseManifest", "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v005.json", "sha256": "392ECE4960918DB71055AD12DA19347FABC0FFB65D48FE5F3EFFE7AF13D2170A", "bytes": 4307},
+    {"role": "p3R005ReleaseAttestation", "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-attestation-v005.json", "sha256": "D3BCD078B9D5689501C9CB0F3BACDD44162AFC0D5ECF2C8603C84DE32B4DB42C", "bytes": 3255}
+  ],
+  "verification": {
+    "pythonCompile": "PASS",
+    "jsonParse": "PASS",
+    "closedAuthorityTests": "19 passed",
+    "v007ThroughV010BaselineAndFocused": "41 passed",
+    "projectBuildExecuted": false
+  },
+  "capabilities": [
+    "closed release identity with fixed role, canonical path, uppercase SHA256, and byte-count verification",
+    "file-backed V3 DEFAULT_REUSE proof for paired and single-state routes",
+    "file-backed V4 R005 compact-palette mapping proof",
+    "closed result receipt with job, tool, source-input, P3, and final-bundle reopening"
+  ],
+  "remainingBoundaries": [
+    "no project P4 build or user SB3 acceptance was performed",
+    "ExactMaterial, P5, packaging, and deployment remain separate stages"
+  ],
+  "p4Allowed": true,
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

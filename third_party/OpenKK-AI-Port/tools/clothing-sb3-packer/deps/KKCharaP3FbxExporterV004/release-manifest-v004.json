@@ -1,0 +1,111 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-manifest.v1",
+  "tool": "KKCharaP3FbxExporterV004",
+  "release": "R004",
+  "status": "READY_P3_FBX_EXPORTER_V004_R004",
+  "productionAuthority": true,
+  "defaultForNewP3ToP4Tasks": true,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r004.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+  "supportedRoutes": [
+    "CLOTHES",
+    "ACCESSORY_CLOTHES",
+    "ACCESSORY_STATIC",
+    "ACCESSORY_RIGID_DYNAMIC",
+    "ACCESSORY_SKINNED_DYNAMIC",
+    "ACCESSORY_HAIR"
+  ],
+  "files": [
+    {
+      "role": "runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r004.py",
+      "sha256": "098A44B9CBD6948F1FBB334F00E6F24D78C37EB9B749C3C618576DC8729ADFE4"
+    },
+    {
+      "role": "contractModule",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r004.py",
+      "sha256": "34C2BC2BCE3585E2B3F51699B8AB06CF579654C34E94C2F842F0CFCBCC946FFD"
+    },
+    {
+      "role": "targetedTests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_p3_fbx_exporter_v004_r004.py",
+      "sha256": "6614C6A7EEB46B1270426197C3DA3E4B975E374ED51531BECF90CE76C09CF4C3"
+    },
+    {
+      "role": "finalizeExistingStateCandidates",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\finalize_existing_p3_state_group_r004.py",
+      "sha256": "D35D643E35C82B720BF42F66EFD41CDC1BFB7A5C2A0AEECE33E2E8E5570C7578"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "blender",
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+      "sha256": "E27FBFEA8564AA645D4463CB0949695FD85562B9DE6DF9561B06859A1074ADF7"
+    },
+    {
+      "role": "immutableR003JobSchema",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+      "sha256": "B1EF4AFED200C8FD4804AFE5911E018623E9A4B667C852EA26DE390145D5F28B"
+    },
+    {
+      "role": "immutableR003BlenderExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r003.py",
+      "sha256": "D226C02912EA3F8E92A4DEF9AF02E1B6E2051D338ACBCDA43D5FAE710A2873E0"
+    },
+    {
+      "role": "immutableR003Runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r003.py",
+      "sha256": "3F9591052C1E35B31EA8EED470ED429EE4747ABFC637D8E0FB5F3072B828C42F"
+    }
+  ],
+  "supersedes": {
+    "release": "R003",
+    "manifest": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v003.json",
+    "sha256": "117C042F1C13B0CFED867F882411A8DAA379489E731F8B29E106B27D62C76B5D"
+  },
+  "stateGroupSemantics": {
+    "defaultReuse": "EXACT_RIG_PALETTE_TOPOLOGY_POSITIVE_WEIGHTS",
+    "explicitIndependent": "NORMAL_ONLY_RUNTIME_RIG_HALF_RENDERER_FULL_PATH_PALETTE_SUBSET",
+    "runtimeRigAuthority": "rendNormal01",
+    "halfOffRigImportAllowed": false,
+    "secondSkeletonImported": false,
+    "weightsModified": false
+  },
+  "verification": {
+    "pythonCompile": "PASS",
+    "targetedAndLegacyTests": "49 passed",
+    "realV043StateGroupRegression": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004",
+    "realV043FinalizeMode": "EXISTING_COMPLETE_SLOT_CANDIDATES_NO_REEXPORT_R004",
+    "realV043BatchAuthority": {
+      "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\batch-stage-verdict.json",
+      "sha256": "7F6287C685AC67A868D54FEB748207022E16DAAB78218833AC3E4BAD473F9A44"
+    },
+    "realV043TopStateAuthority": {
+      "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\state-rig-authority-top_states_v043.json",
+      "sha256": "3FEA9E9F37A23A5A192FC3E8143D00BD66D05AA3A7805407D6F7EAEDAC13F84F"
+    },
+    "realV043BotStateAuthority": {
+      "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\state-rig-authority-bot_states_v043.json",
+      "sha256": "38577E574CB4F7B644B6F2ED77F3AD2364D01B09F60F70317990479E89E55994"
+    },
+    "normalTopPaletteCount": 253,
+    "halfOffTopPaletteCount": 104,
+    "normalBotPaletteCount": 15,
+    "halfOffBotPaletteCount": 12,
+    "blenderReexportPerformedDuringFinalize": false,
+    "freshImportRepeatedDuringFinalize": false
+  },
+  "boundaries": [
+    "R003 hidden-source and LOCAL_ROOT exporter behavior is reused unchanged",
+    "DEFAULT_REUSE_FULL_STATE_UNMODIFIED retains exact equality gates",
+    "EXPLICIT_INDEPENDENT_ACCEPTED_P3 requires a hash-pinned user receipt",
+    "half palettes map by full bone path to the sole normal runtime rig",
+    "source rest and bindposes must match exactly; two fresh imports use the existing 0.0005 physical tolerance",
+    "no weights topology bindposes source Blend P4 P5 package deployment or cards are modified"
+  ],
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "kkchara.headmod-zipmod-controller-release.v1",
+  "version": "V001",
+  "status": "READY_HEADMOD_PACKAGE_BUILD_AND_EXACT_HASH_DEPLOYMENT_CONTROLLER_V001",
+  "architecture": {
+    "mode": "COMPOSE_VALIDATED_PUBLIC_ENTRY_NO_FORK",
+    "delegateRoot": "tools/clothing-sb3-packer/deps/KKCharaZipmodAuthoringV001",
+    "delegateReleaseManifestSha256": "B39D047A38CD8AC0B8DB822D8F8153048D99DAAC891C54228D22DFDDE8370593",
+    "headmodBuilderModified": false,
+    "zipmodAuthoringModified": false
+  },
+  "files": [
+    {
+      "role": "headmod-package-contract-and-delegate-build",
+      "path": "build_headmod_zipmod.py",
+      "bytes": 20245,
+      "sha256": "BB4A9587CADB57F04DEF86C246177925325EBE79E8E0EE2425436BB7E4FA91BD"
+    },
+    {
+      "role": "exact-hash-user-gated-atomic-deployment",
+      "path": "deploy_headmod_zipmod.py",
+      "bytes": 6691,
+      "sha256": "6B4E9990FD3AEA4A6FF3AD303C8B46EC500E8A05E8B213D63D57DD3380BEE571"
+    },
+    {
+      "role": "headmod-package-job-schema",
+      "path": "headmod-package-job.schema.v1.json",
+      "bytes": 1785,
+      "sha256": "2B7E03473D428CA793E3E3D9FE7D1F60BEDF94C33C0F1A47F06A8ABB9A29FC3F"
+    },
+    {
+      "role": "deployment-authorization-schema",
+      "path": "headmod-deployment-authorization.schema.v1.json",
+      "bytes": 971,
+      "sha256": "E6401404BD1E82E078A2701399E7BA35552BB81664EC7F695B56674B44BAA720"
+    },
+    {
+      "role": "usage-boundaries-and-safety-documentation",
+      "path": "README.md",
+      "bytes": 2178,
+      "sha256": "02323E36292518B69A210A555656B4962D48D013D5C78BE75F5186B482A699F1"
+    },
+    {
+      "role": "controller-contract-tests",
+      "path": "tests/test_controller.py",
+      "bytes": 6202,
+      "sha256": "53DEB051A274C637A19830523C121D5559B1AF17F33EBE3ECABC800E79CFD483"
+    }
+  ],
+  "validation": {
+    "pythonCompile": true,
+    "unitTestsPassed": 5,
+    "unitTestsFailed": 0,
+    "forbiddenTokenPreflight": true,
+    "realRegressionJob": {
+      "path": "<OPENKK_ROOT>\\projects\\exusiai-new-covenant-koikatu-port\\30-headmod-rebuild-v001\\50-integration\\headmod-v004-package-v002\\package-job.v002.json",
+      "bytes": 5530,
+      "sha256": "AAEEC3C9A7B98CA0025A93F931B591B378674F2E883C43DD0A4CF85D1B0C5F53"
+    },
+    "realRegressionStatus": "PASS_HEADMOD_ZIPMOD_PACKAGE_FRESH_AUDIT_NOT_DEPLOYED",
+    "realRegressionPackage": {
+      "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\30-headmod-rebuild-v001\\50-integration\\headmod-v004-package-v002\\[POWER_KKChara][KK] Exusiai the New Covenant Headmod v0.4.0 package-v002.zipmod",
+      "bytes": 5844011,
+      "sha256": "FBD95364E067FB58473628A5A3ADDFFFC7B5C97DBCCC401DCBE7E1998ECAE988"
+    },
+    "realRegressionEvidence": {
+      "path": "<OPENKK_ROOT>\\projects\\exusiai-new-covenant-koikatu-port\\30-headmod-rebuild-v001\\90-evidence\\HEADMOD_PACKAGE_V004_V002\\package-controller-audit.v002.json",
+      "bytes": 22623,
+      "sha256": "A9E7C37E825000ED832F00D133A5804F0947ED59F179F11CD5DE536958B88CDC"
+    },
+    "headTypeCategory": 100,
+    "headTypeListId": 987404,
+    "archiveEntryCount": 4,
+    "headmodPayloadCount": 1,
+    "sb3FreshOpenProbeCount": 6,
+    "unityThumbnailVersion": "5.6.2f1",
+    "installedZipmodsScanned": 19615,
+    "eligibleHeadTypeSamples": 523,
+    "guidCollisionCount": 0,
+    "categoryListIdCollisionCount": 0,
+    "archivePathCollisionCount": 0,
+    "unreadableInstalledZipmodCount": 0,
+    "deploymentPerformed": false,
+    "characterCardFilesModified": 0,
+    "headmodSourceFilesModified": 0
+  },
+  "nextGate": "SEPARATE_EXACT_HASH_USER_DEPLOYMENT_AUTHORIZATION"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-attestation.v1",
+  "status": "READY_P3_FBX_EXPORTER_V004_R005",
+  "release": "R005",
+  "releaseManifest": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v005.json",
+    "sha256": "392ECE4960918DB71055AD12DA19347FABC0FFB65D48FE5F3EFFE7AF13D2170A"
+  },
+  "realV043ExistingEvidenceValidation": {
+    "mode": "VALIDATE_ONLY_READ_EXISTING_EVIDENCE_NO_BLENDER_NO_REEXPORT",
+    "status": "PASS_P3_R005_EXISTING_EVIDENCE_VALIDATION",
+    "job": {
+      "path": "<OPENKK_ROOT>\\projects\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\p3-normal-half-state-job-v043-v004-r003.json",
+      "sha256": "2123E9009F38DDCA6E04B2D3DE5ABC55633EB4FB76FF9203575CB018C60C6866",
+      "contractSha256": "1D74CEA5C6C33407AC4510054A8491A3FB61C968F5DDCF5A94F18B436B3DE7B6"
+    },
+    "existingEvidencePinSet": {
+      "algorithm": "KKCHARA_CANONICAL_SHA256_OF_CASEFOLD_PATH_SORTED_ARRAY_PATH_SHA256",
+      "uniqueFileCount": 48,
+      "sha256": "338D117CF6CD2345F2CE6443720BEFF20B3816E6B8C012A89A48AD2F3269914F"
+    },
+    "inMemoryR005BatchAuthorityContractSha256": "7F12BEF250A952741E0268455461F8B7A1BD2348F286C5087148912B7D6FF539",
+    "stateAuthorities": [
+      {
+        "stateGroupId": "top_states_v043",
+        "contractSha256": "12D3BFC810F4D1AC49613F74CE3923CDCDDB1D4F835C1C72F3616D8AEE8F3014",
+        "normalPaletteCount": 253,
+        "halfOffPaletteCount": 104,
+        "halfToNormalPaletteIndexMapCount": 104,
+        "halfToNormalPaletteIndexMapSha256": "4D95DE755D7D424D637EF83ADA3EA668777E3FEFC0D5927BF25219E1ADE5B2AA",
+        "freshSharedRestMatrixMaxDelta": 0.0000019669532775878906,
+        "freshSharedBindposeMatrixMaxDelta": 0.0000022649765014648438
+      },
+      {
+        "stateGroupId": "bot_states_v043",
+        "contractSha256": "1DDE3C60F7DF621935CBF712A3D0E0E665A28FD4AB8F608434CAF8470B75D308",
+        "normalPaletteCount": 15,
+        "halfOffPaletteCount": 12,
+        "halfToNormalPaletteIndexMapCount": 12,
+        "halfToNormalPaletteIndexMapSha256": "7693E8DBAA3F9DA13DA59DBC0C90007A7C878247FC6316881EC57B5F08E52389",
+        "freshSharedRestMatrixMaxDelta": 0.0000002616814249734034,
+        "freshSharedBindposeMatrixMaxDelta": 0.0000002384185791015625
+      }
+    ]
+  },
+  "execution": {
+    "slotCount": 4,
+    "stateGroupCount": 2,
+    "allCandidatesReadAndValidated": true,
+    "allLegacyAndV004FreshImportsReadAndValidated": true,
+    "allSourceEvaluationScaleSkinMaterialJobSchemaAndSourcePinsValidated": true,
+    "blenderExecuted": false,
+    "fbxReexportPerformed": false,
+    "freshImportRepeated": false,
+    "sourceBlendModified": false,
+    "weightsModified": false,
+    "bindposesRecomputed": false,
+    "secondSkeletonImported": false,
+    "runnerModuleIdentityMutated": false
+  },
+  "tests": {
+    "result": "55 passed",
+    "focusedR005": "6 passed",
+    "realV043TopAndBotCovered": true,
+    "missingFreshImportFailsClosed": true,
+    "defaultReuseOrderedBindposeDriftFailsClosed": true,
+    "runnerManifestTamperFailsClosed": true,
+    "validateOnlyNoWriteCovered": true
+  },
+  "p4Allowed": true,
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

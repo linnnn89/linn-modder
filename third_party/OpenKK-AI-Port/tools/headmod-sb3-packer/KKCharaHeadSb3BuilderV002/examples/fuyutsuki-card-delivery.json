@@ -1,0 +1,19 @@
+{
+  "schema": "kkchara.head-runtime-profile.v1",
+  "name": "Fuyutsuki final card delivery",
+  "templateCard": "<KK_GAME_ROOT>/UserData/chara/female/Fuyutsuki_v1.png",
+  "outputDirectory": "<OPENKK_ROOT>/artifacts/fuyutsuki-koikatu-port/50-integration/card-delivery-v001/build",
+  "parameters": [],
+  "accessoryGuards": [],
+  "appearance": [],
+  "cardCover": {"mode": "preserve"},
+  "delivery": {
+    "characterName": "Fuyutsuki",
+    "iteration": 1,
+    "gameRoot": "<KK_GAME_ROOT>",
+    "zipmods": [
+      "<KK_GAME_ROOT>/mods/openkk/fuyutsuki/[openkk] Fuyutsuki Headmod v1.0.2.zipmod",
+      "<KK_GAME_ROOT>/mods/openkk/fuyutsuki/[openkk] Fuyutsuki Set1 Clothes v027 Full+Half.zipmod"
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "kkchara.p3-to-zipmod-fast-pipeline-release-manifest.v1",
+  "release": "V001",
+  "status": "NOT_RELEASED_PENDING_QUALIFICATION",
+  "productionAuthority": false,
+  "releaseQualified": false,
+  "authorityRoot": "<ABSOLUTE_TOOL_ROOT_AFTER_QUALIFICATION>",
+  "publicEntry": {
+    "path": "kkchara_p3_to_zipmod_fast_v001.py",
+    "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+    "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+  },
+  "jobContract": {
+    "schema": "kkchara.p3-to-zipmod-fast-pipeline-job.v1",
+    "path": "schema/kkchara-p3-to-zipmod-fast-pipeline-job.v1.schema.json",
+    "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+    "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+  },
+  "dependencyManifest": {
+    "path": "dependency-manifest-v001.json",
+    "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+    "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>",
+    "status": "PASS_FAST_PIPELINE_DEPENDENCY_CLOSURE_V001",
+    "entryCount": 48
+  },
+  "documentation": {
+    "path": "README.md",
+    "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+    "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+  },
+  "implementation": [
+    {
+      "path": "fast_pipeline_v001",
+      "treeSha256": "<TREE_SHA256_AFTER_QUALIFICATION>",
+      "fileCount": "<FILE_COUNT_AFTER_QUALIFICATION>"
+    },
+    {
+      "path": "zipmod_index",
+      "treeSha256": "<TREE_SHA256_AFTER_QUALIFICATION>",
+      "fileCount": "<FILE_COUNT_AFTER_QUALIFICATION>"
+    },
+    {
+      "path": "blender_batch_entry_v001.py",
+      "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+      "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+    },
+    {
+      "path": "sb3_plugin/KKCharaFastPipelineProcessV001.dll",
+      "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+      "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+    },
+    {
+      "path": "unity-project/Assets/FastPipeline/Editor/KKCharaFastUnityBatchV001.cs",
+      "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+      "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+    },
+    {
+      "path": "unity-project/Assets/FastPipeline/Editor/KKCharaSb3P4UnityPrefabBridgeV008.cs",
+      "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+      "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+    },
+    {
+      "path": "unity-project/Assets/FastPipeline/Editor/KKCharaUnityP5ComponentsBuilderV002.cs",
+      "sha256": "<64_HEX_SHA256_AFTER_QUALIFICATION>",
+      "bytes": "<BYTE_COUNT_AFTER_QUALIFICATION>"
+    }
+  ],
+  "files": [],
+  "processBudget": {
+    "maxBlenderProcessesPerBuild": 1,
+    "maxSb3UtilityScriptProcessesPerBuild": 1,
+    "maxUnityProcessesPerBuild": 1,
+    "maxSecondsPerRealBuildAfterEstablishedIndex": 120,
+    "initialFullIndexExcluded": true
+  },
+  "fixedContracts": {
+    "normalHalfOneRig": true,
+    "normalHalfOneMakerEntry": true,
+    "runtimeSummaryShape": ["parent", "rootPolicy", "implantCount", "dynamicBoneCount"],
+    "filesystemPathsAbsolute": true,
+    "slotIdsSafeAsciiTokens": true,
+    "mainABSafeRelativeWithoutAbdataPrefix": true,
+    "listZipPathBeneathAbdataList": true,
+    "stableGuidOwner": "CASEFOLDED_AUTHOR_PLUS_CHARACTER_ACROSS_INCREMENTS",
+    "localRootP3": "R006_AXIS_NEUTRAL",
+    "localRootRendererHost": "IDENTITY",
+    "runtimeRotationCompensation": [0, 0, 0],
+    "localRootP5": "SELF_CONTAINED_NO_IMPLANTS",
+    "bridge": "V008_PLACEHOLDER_ONLY_CLEANUP_PRESERVE_DYNAMICBONECOLLIDER",
+    "p5DerivedRendererBounds": {
+      "policy": "FIXED_ABSOLUTE_PER_COMPONENT_LE_1E-3",
+      "absoluteTolerance": 0.001,
+      "canonicalSnapshotBeforeMeshRead": true,
+      "allGatesRequired": true
+    },
+    "exactMaterial": "FULL_EXACT_V003_R006_R007",
+    "residentProcessHandshake": "ONE_SB3_ONE_UNITY_START_RAW_P5_READY_EXACT_FINISH_POST_EXACT_V4_AUDIT",
+    "residentUnityUntilPostExactAudit": true,
+    "postExactAudit": {
+      "schema": "kkchara.unity.p5-post-exact-components-audit-report.v4",
+      "status": "PASS_P5_COMPONENTS_AND_P4_PAYLOAD_AFTER_EXACT_FRESH_REOPEN_V004"
+    },
+    "finalBundleFreshReopenPerSlot": 1,
+    "finalZipmodFreshReopen": 1,
+    "retainedEvidence": {
+      "schema": "kkchara.fast-pipeline.retained-evidence-manifest.v1",
+      "status": "PASS_FAST_PIPELINE_RETAINED_EVIDENCE_V001",
+      "includes": ["reports", "p4-jobs", "unity-jobs", "logs", "resident-sb3-script"]
+    },
+    "failureDiagnostics": {
+      "schema": "kkchara.fast-pipeline.failure-diagnostics-manifest.v1",
+      "uniqueNonOverwritingDirectory": true,
+      "excludesLargeIntermediateBundles": true
+    },
+    "cardsIncluded": false,
+    "headmodIncluded": false
+  },
+  "terminalMarkers": {
+    "pipeline": "PASS_KKCHARA_P3_TO_ZIPMOD_FAST_PIPELINE_V001",
+    "residentSb3": "PASS_KKCHARA_P3_TO_ZIPMOD_FAST_PIPELINE_SB3_V001",
+    "unityBatch": "PASS_FAST_PIPELINE_UNITY_BATCH_V001",
+    "qualification": "PASS_KKCHARA_P3_TO_ZIPMOD_FAST_PIPELINE_QUALIFICATION_V001"
+  },
+  "qualification": {
+    "status": "IMPLEMENTED_NOT_RUN_NOT_RELEASE_READY",
+    "implemented": true,
+    "passed": false,
+    "fixtureSetShape": "ONE_SHA256_PIN_OBJECT",
+    "realBuildProfileShape": "ONE_TOOL_OWNED_SHA256_PIN_OBJECT",
+    "requiredRealBuilds": 2,
+    "maxSecondsPerBuild": 120,
+    "requireEquivalentStructureStateMaterialSemantics": true,
+    "requireAccessoryClothesFixture": true,
+    "requireR005SubstitutionNegative": true,
+    "requireFreshOutputs": true,
+    "requireNoFatalOrUnclassifiedWarnings": true,
+    "requireNoGameDeployment": true,
+    "unitTestReceipt": null,
+    "negativeTestReceipt": null,
+    "accessoryClothesFixtureReceipt": null,
+    "realBuildReceipts": [],
+    "semanticComparisonReceipt": null,
+    "benchmarkReceipt": null,
+    "qualificationReceipt": null
+  },
+  "permissions": {
+    "package": false,
+    "deploy": false,
+    "claimProduction": false
+  },
+  "promotionRule": "Replace every placeholder, pin all hashes, attach every required qualification receipt, and create a new immutable READY manifest; never overwrite this pending template."
+}

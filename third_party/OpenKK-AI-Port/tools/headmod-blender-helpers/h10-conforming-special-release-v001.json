@@ -1,0 +1,72 @@
+{
+  "schema": "kkchara.headmod.conforming-special-release.v1",
+  "timestamp": "2026-09-10T03:51:25.581882+08:00",
+  "scope": "Qualified on accepted YYB Miku H09 v001 with explicit eye loops and RC skin material. Numeric data/state/visibility pass; user visual acceptance and runtime not claimed.",
+  "files": [
+    {
+      "role": "builder",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h10_conforming_special_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "45af3d770371a49b7f3412045bc13a4b22e854868c7b030356b2624c03df47ce"
+    },
+    {
+      "role": "audit",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h10_conforming_special_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "967242aa1c0b00dab8d00b1f982218975b7f1e5f4afb39d6c1709e91e8b45fdd"
+    },
+    {
+      "role": "capture-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h07_mapped_join_weld_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c75f63122013c427440711053ef36b3ef995372ffd3936917084f8b12750d1e8"
+    },
+    {
+      "role": "snapshot-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "material-audit-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "d91173609254c34e026a7fcfa2dca9c7455b260dc9a856e04ab579ce4427c1a3"
+    },
+    {
+      "role": "evaluation-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "4c8b2bb2ee1def01f205395202c82128daf73d1fb0f5501bdb066b27e86710bc"
+    },
+    {
+      "role": "evaluation-audit-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "98c934c8c35b09a6683be41eb2803c221d1328702a3ebeb5080413e7a287d12b"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H10-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "509c39da9e7d37573ae36c6117cd13d432607dc9113ad9db7bfe8600c8b00246"
+    }
+  ],
+  "qualification": {
+    "role": "fresh-open-audit",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H10-special-foundation-v003\\fresh-open-audit-v003.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "ab603fab109c3b055947605e0a6eceb86185b51757817a26d255a068763dec80"
+  },
+  "userAccepted": false,
+  "runtimeTested": false
+}

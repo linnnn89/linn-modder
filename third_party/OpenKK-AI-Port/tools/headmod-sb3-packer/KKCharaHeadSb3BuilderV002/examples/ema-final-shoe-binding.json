@@ -1,0 +1,15 @@
+{
+  "schema": "kkchara.head-runtime-profile.v1",
+  "name": "Ema final card shoe binding and student portrait cover",
+  "templateCard": "../../../artifacts/sakuraba-ema-koikatu-port/49-shoes-card-binding-20260907-v001/source-card.png",
+  "outputDirectory": "../../../artifacts/sakuraba-ema-koikatu-port/49-shoes-card-binding-20260907-v001/example-replay-v001",
+  "cardName": "[openkk] Sakuraba Ema Headmod v1.0.6 Final Shoes.png",
+  "parameters": [],
+  "accessoryGuards": [],
+  "appearance": [],
+  "shoeBinding": {
+    "mode": "same-as-indoor",
+    "coordinates": "all"
+  },
+  "notes": "Final card binding example. Change template/output paths for another character. Model and material packages are reused."
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006R002",
+  "pluginRevision": "R004_UNCHANGED",
+  "status": "READY_FOR_VERSIONED_PROJECT_REGRESSION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r002.py",
+  "onlySupportedRecoveryEntry": true,
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+  "compatibility": {
+    "legacyScalarAuthorityBundleIdentity": {
+      "pathField": "finalBundle",
+      "sha256Field": "finalBundleSha256",
+      "supported": true
+    },
+    "v014NestedAuthorityBundleIdentity": {
+      "pathField": "finalBundle.path",
+      "sha256Field": "finalBundle.sha256",
+      "optionalBytesField": "finalBundle.bytes",
+      "supported": true
+    },
+    "nestedAndTopLevelHashConflict": "FAIL_CLOSED",
+    "schemaAndPluginAlgorithm": "UNCHANGED_FROM_R006_R004"
+  },
+  "files": [
+    {
+      "role": "compatibilityRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r002.py",
+      "sha256": "7D5AF28F9269A6218486E743A8C5FB1E8B0795C5DD154B51183CF03758DEAD6C"
+    },
+    {
+      "role": "pinnedBaseRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006.py",
+      "sha256": "3C43FE81C0E6CA4D009B5AFABC8ACFF5DEC84BE4394B1CE763836CFBE8ADE7E2"
+    },
+    {
+      "role": "pluginSourceUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006.cs",
+      "sha256": "84C8B1176FF722623539CFC583A0A5419106AE3F8AC05F8EDEE20651E9886163"
+    },
+    {
+      "role": "releasedPluginUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R004.dll",
+      "sha256": "93BE7C795E0265425154E5D245E68412219C782746E05B894F51CB9680F6918B"
+    },
+    {
+      "role": "jobSchemaUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+      "sha256": "9EA3F41C48A4E3A4EC54A416E7EA9755EFD0BBD22B30934A717869C36EB001A5"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README_R006_R002.md",
+      "sha256": "3C40ABF979335D3161193FFA20000123144AD3CDF3963F87F926B8F402C5420C"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006_r002.py",
+      "sha256": "815DD76F0FC96E33ED1DFD3F25342EA8225AF12B668C297E11AD7A7B1C8F07FC"
+    },
+    {
+      "role": "receiptCompatibilityRegression",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\receipt-compatibility-regression-r002-v001\\regression-receipt-v001.json",
+      "sha256": "4C5285E7E576970215EC5386F75744440DC28D76CD55F6A8ECF0074698B044CD"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "previousReleaseManifestUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\release-manifest-v001.json",
+      "sha256": "4A5E65F3F4ECA28D51B08B405A13A5505F710306624925FF591D1449087906EF"
+    },
+    {
+      "role": "sb3UtilityScript",
+      "path": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+      "sha256": "7733566778E3DF773F6A3A894BAD2B5C0EF38E9D6F0099F1A1B45A2BF5F887D1"
+    },
+    {
+      "role": "tutorialCompatibleExactCopyPrimitive",
+      "path": "tools/p0-kklive-blender-addon\\sb3_plugins\\KKLiveP4MaterialPasteV002.dll",
+      "sha256": "86079D77015B07FBB6FFAEB9F1BC8B4B9E2676524B97983FAE70CAA781AC4D2E"
+    }
+  ],
+  "verification": {
+    "pythonCompile": "PASS",
+    "ruff": "PASS",
+    "jsonParse": "PASS",
+    "focusedReceiptCompatibilityRegression": "8 passed",
+    "existingR006PlusReceiptCompatibilityRegression": "20 passed",
+    "realV014NestedReceiptValidateOnly": "PASS",
+    "legacyScalarReceiptValidateOnly": "PASS",
+    "projectBuildExecuted": false,
+    "projectReceiptModified": false
+  },
+  "resultContract": {
+    "successStatus": "PASS_KKCHARA_MATERIAL_APPEARANCE_CLOSURE_BUILT_V003",
+    "p5Allowed": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  },
+  "releaseTruth": {
+    "reasonProductionAuthorityFalse": "Receipt ABI compatibility is proven in validate-only mode; no project ExactMaterial build or clean-game validation has consumed R006R002.",
+    "projectCandidateBuilt": false,
+    "gameValidationPerformed": false,
+    "p5Authorized": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  },
+  "boundaries": [
+    "The existing R006 runner, schema, plugin source, released DLL, V014 receipt, project model, weights, and project outputs were not modified.",
+    "The unchanged hair job was consumed only through validate-only preflight; no project build, P5, packaging, or deployment was run.",
+    "A versioned project regression and clean-game visual acceptance remain required before production authority can be considered."
+  ]
+}

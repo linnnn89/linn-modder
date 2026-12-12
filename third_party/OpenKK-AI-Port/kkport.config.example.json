@@ -1,0 +1,17 @@
+{
+  "$comment": "Copy this file to kkport.config.json and adjust paths for your local machine. Never commit kkport.config.json.",
+  "openkkRoot": ".",
+  "authorTag": "openkk",
+  "kkGameRoot": "C:/Games/Koikatsu",
+  "blenderExe": "C:/Program Files/Blender Foundation/Blender 4.2/blender.exe",
+  "sb3ugsDir": "C:/Tools/SB3UGS",
+  "unity56Exe": "C:/Program Files/Unity562f1/Editor/Unity.exe",
+  "unity56ProjectDir": "C:/Tools/KMT_Unity56_Project",
+  "assets": {
+    "kkBaseBodyFbx": "C:/KKAssets/KK_body_female.fbx",
+    "stockHeadBundle": "C:/KKAssets/bo_head_00.unity3d",
+    "kkShadersBundle": "C:/KKAssets/kk_shaders.unity3d",
+    "rampBundle": "C:/KKAssets/ramp.unity3d",
+    "psToKkLutCube": "C:/KKAssets/PS_to_KK_Color.cube"
+  }
+}

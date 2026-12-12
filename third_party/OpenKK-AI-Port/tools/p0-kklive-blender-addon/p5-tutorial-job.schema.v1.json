@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p5-tutorial-job.schema.v1",
+  "title": "KKLive tutorial-faithful P5 implant and DynamicBone job",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema", "stage", "executionPolicy", "sb3UtilityScriptExe",
+    "tutorialSourcePluginDll", "inputP42Bundle", "schemaBundle",
+    "implantMappingTsv", "sha256", "rootComponentIndex",
+    "implantSchemaTypeIndex", "dynamicSchemaTypeIndex", "gameCategory",
+    "outputRoot", "outputStem", "packageAllowed", "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p5-tutorial-job.v1"},
+    "stage": {"const": "P5"},
+    "executionPolicy": {"const": "BUILD_NEW_VERSION"},
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false},
+    "gameCategory": {"enum": ["co_top", "co_bot", "co_bra", "co_shorts", "co_gloves", "co_panst", "co_socks", "co_shoes"]},
+    "outputStem": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+    "rootComponentIndex": {"type": "integer", "minimum": 0},
+    "implantSchemaTypeIndex": {"type": "integer", "minimum": 0},
+    "dynamicSchemaTypeIndex": {"type": "integer", "minimum": 0},
+    "dynamicBuildMethod": {"type": "string"},
+    "dynamicSubsetPluginDll": {"type": "string"},
+    "sha256": {"type": "object"}
+  }
+}

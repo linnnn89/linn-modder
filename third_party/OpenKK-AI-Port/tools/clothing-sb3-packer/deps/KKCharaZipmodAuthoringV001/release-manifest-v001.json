@@ -1,0 +1,62 @@
+{
+  "schema": "kkchara.zipmod-authoring-tool-release.v1",
+  "version": "V001",
+  "status": "PASS_BUILD_AND_DEPLOY_VALIDATED_WITH_EXUSIAI_P5_R010_V004",
+  "validatedPython": "<OPENKK_ROOT>\\.venv\\Scripts\\python.exe",
+  "validatedUnity": "<UNITY56_DIR>",
+  "validatedSB3UtilityScript": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+  "files": [
+    {
+      "role": "configuration-driven-build-and-audit",
+      "path": "build_zipmod.py",
+      "bytes": 26523,
+      "sha256": "678C3A61BCBEFE153A6EE93E1F45BF68D3C40DF23ABA53555FD345D84843E6FC"
+    },
+    {
+      "role": "process-gated-atomic-deployment",
+      "path": "deploy_zipmod.py",
+      "bytes": 7749,
+      "sha256": "1262ACB44F3C6B6C32BAFB6CC39AC6BC39A8F148C10EEF23739AD62E2A4441BC"
+    },
+    {
+      "role": "config-json-schema",
+      "path": "zipmod-config.schema.v1.json",
+      "bytes": 3092,
+      "sha256": "B2754680EAD5CE2791934E9C35032A3207FE21F521C82C91F620362B55049805"
+    },
+    {
+      "role": "usage-and-safety-documentation",
+      "path": "README.md",
+      "bytes": 3460,
+      "sha256": "5848C3380F89C1F11324F1BC74FEEFBAD6DAAC3A061A2D955734B2B0C83B8EFD"
+    },
+    {
+      "role": "unity-5.6.2f1-thumbnail-bundle-builder",
+      "path": "unity-thumbnail-project/Assets/Editor/KKCharaZipmodThumbnailBuilderV001.cs",
+      "bytes": 8931,
+      "sha256": "2F58F05818CC52753C07924C3FBBB03D875674CC092DD0C181E3131CCBF165DC"
+    },
+    {
+      "role": "validated-exusiai-top-example-config",
+      "path": "examples/exusiai-ncv-p5-tutorial-r010-top-package-v004.json",
+      "bytes": 7559,
+      "sha256": "ACF38FAE876236CC4FF42D5EC3811CA047E66605C99DA407A236EECE8EE4C7A5"
+    }
+  ],
+  "validation": {
+    "installedZipmodsScanned": 19605,
+    "normalTopEligibleSamples": 2339,
+    "normalTopSamplesRecorded": 3,
+    "guidCollisionCount": 0,
+    "categoryListIdCollisionCount": 0,
+    "archivePathCollisionCount": 0,
+    "unreadableInstalledZipmodCount": 0,
+    "unityThumbnailFreshReopen": true,
+    "sb3MainAnimatorFreshReopen": true,
+    "sb3ThumbnailTextureFreshReopen": true,
+    "archiveFreshReopen": true,
+    "atomicDeploymentHashMatch": true,
+    "cardFilesModified": 0,
+    "headmodFilesModified": 0
+  }
+}

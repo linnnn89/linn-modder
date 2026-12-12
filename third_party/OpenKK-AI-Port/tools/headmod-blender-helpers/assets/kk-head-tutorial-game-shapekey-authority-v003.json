@@ -1,0 +1,2286 @@
+{
+  "schema": "kkchara.headmod.tutorial-game-shapekey-authority.v3",
+  "version": "2026-09-02",
+  "authorityRule": "Use exact Shape Key names and three group prefixes from 工程文件.blend. Use bo_head_00 FaceBlendShape expression slots only to confirm game use; do not copy all distributed stock renderer channels into the custom head model.",
+  "sources": {
+    "tutorialBlend": "<OPENKK_ROOT>\\Standard_process\\headmod标准制作教程\\工程文件.blend",
+    "tutorialBlendSha256": "5489f4346622e15bf7b4c9bd9353b081895fb79e23e73667be30a397783f8a7a",
+    "stockBundle": "tools/headmod-sb3-packer/KKCharaheadmod/bo_head_00.unity3d",
+    "stockBundleSha256": "6fd5c9f9953952b14ba19aa2462fdbb1b6f20e14fdc8dae902ba4616a664888a",
+    "expressionTemplate": "<OPENKK_ROOT>/Standard_process/headmod标准制作教程/空表情-变形对照表模板.xlsx"
+  },
+  "gameControllers": {
+    "EyebrowCtrl": {
+      "expressionSlots": 17,
+      "targetGroup": "mayuge"
+    },
+    "EyesCtrl": {
+      "expressionSlots": 28,
+      "targetGroup": "eye_face"
+    },
+    "MouthCtrl": {
+      "expressionSlots": 43,
+      "targetGroup": "kuti_face"
+    }
+  },
+  "requiredGroups": [
+    {
+      "name": "eye_face",
+      "tutorialObject": "Face",
+      "shapeKeys": 24
+    },
+    {
+      "name": "kuti_face",
+      "tutorialObject": "Face",
+      "shapeKeys": 51
+    },
+    {
+      "name": "mayuge",
+      "tutorialObject": "Face.002",
+      "shapeKeys": 17
+    }
+  ],
+  "values": {
+    "savedValue": 0,
+    "previewValue": 1,
+    "sliderMin": 0,
+    "sliderMax": 1,
+    "eyeOpenTargetGain": 1.1904761904761905,
+    "eyeCloseSubtract": -0.19047619047619047,
+    "tutorialRoundedCloseSubtract": -0.2
+  },
+  "shapeKeys": [
+    {
+      "order": 1,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 27,
+      "name": "eye_face.f00_def_cl_0",
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "闭上双眼"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": -0.1899999976158142,
+      "sliderMax": 1,
+      "changedVertices": 726,
+      "maxDelta": 0.053645759389736036,
+      "rmsChangedDelta": 0.011970971684251668,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 2,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 28,
+      "name": "eye_face.f00_def_op_0",
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 726,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0022744845523817955,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 3,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 29,
+      "name": "eye_face.f02_smile_cl_0",
+      "expressionSlots": [
+        3
+      ],
+      "expressionDescriptions": [
+        "笑脸_闭上双眼"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 700,
+      "maxDelta": 0.008664899777785885,
+      "rmsChangedDelta": 0.00453358191810185,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 4,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 30,
+      "name": "eye_face.f02_smile_op_0",
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "笑脸"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 712,
+      "maxDelta": 0.002141881273506617,
+      "rmsChangedDelta": 0.001093659264031833,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 5,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 31,
+      "name": "eye_face.f04_smile_op_0",
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "微笑"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 742,
+      "maxDelta": 0.006383845444946802,
+      "rmsChangedDelta": 0.001363472267338767,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 6,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 32,
+      "name": "eye_face.f05_winkL_0",
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "眼色左"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 580,
+      "maxDelta": 0.008664899777785885,
+      "rmsChangedDelta": 0.003526274092287889,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 7,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 33,
+      "name": "eye_face.f06_winkR_0",
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "眼色右"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 580,
+      "maxDelta": 0.008664899777785885,
+      "rmsChangedDelta": 0.003526273552038116,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 8,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 34,
+      "name": "eye_face.f07_sad_op_0",
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "难过"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.002154574289168855,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 9,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 35,
+      "name": "eye_face.f08_shy_op_0",
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "害羞"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 726,
+      "maxDelta": 0.003808846763133866,
+      "rmsChangedDelta": 0.0008499387829222545,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 10,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 36,
+      "name": "eye_face.f09_angry_op_0",
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 742,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0021658429096517496,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 11,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 37,
+      "name": "eye_face.f10_serious_op_0",
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 730,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.002104834179497132,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 12,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 38,
+      "name": "eye_face.f11_bored_op_0",
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "无聊"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.003808846763133866,
+      "rmsChangedDelta": 0.0008527479028896324,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 13,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 39,
+      "name": "eye_face.f12_pain_op_0",
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "痛苦"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 730,
+      "maxDelta": 0.006653570014329613,
+      "rmsChangedDelta": 0.0019582669139820777,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 14,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 40,
+      "name": "eye_face.f13_disgust_op_0",
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "厌恶"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.002222293855242438,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 15,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 41,
+      "name": "eye_face.f14_consider_op_0",
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "思虑"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 730,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0020673438360259474,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 16,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 42,
+      "name": "eye_face.f15_sorrow_op_0",
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "悲伤"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0020851294795669745,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 17,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 43,
+      "name": "eye_face.f16_cry_op_0",
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "哭泣"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0023261244258327755,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 18,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 44,
+      "name": "eye_face.f17_anxious_op_0",
+      "expressionSlots": [
+        17
+      ],
+      "expressionDescriptions": [
+        "焦躁"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0023972115443513142,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 19,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 45,
+      "name": "eye_face.f18_depressed_op_0",
+      "expressionSlots": [
+        18
+      ],
+      "expressionDescriptions": [
+        "沮丧"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.0025749972492654055,
+      "rmsChangedDelta": 0.0007180607319267833,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 20,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 46,
+      "name": "eye_face.f19_embarrassed_op_0",
+      "expressionSlots": [
+        19
+      ],
+      "expressionDescriptions": [
+        "为难"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 740,
+      "maxDelta": 0.010192692420457608,
+      "rmsChangedDelta": 0.0021676136273948905,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 21,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 47,
+      "name": "eye_face.f20_doya_op_0",
+      "expressionSlots": [
+        20
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 730,
+      "maxDelta": 0.005364575455263015,
+      "rmsChangedDelta": 0.0014358874654702332,
+      "constructionRule": "按工程文件目标形态；睁眼基础使用 1.190476×Target−0.190476×Close（教程近似 -0.2）"
+    },
+    {
+      "order": 22,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 48,
+      "name": "eye_face.f21_special_0",
+      "expressionSlots": [
+        21
+      ],
+      "expressionDescriptions": [
+        "gag（特殊表情）"
+      ],
+      "state": "单一/共享形态",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 0,
+      "maxDelta": 0,
+      "rmsChangedDelta": 0,
+      "constructionRule": "特殊眼表情占位；工程文件为零位移，保持组名和键名"
+    },
+    {
+      "order": 23,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 49,
+      "name": "eye_face.f33_0",
+      "expressionSlots": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "expressionDescriptions": [
+        "gyul_op_0",
+        "gyur_op_0",
+        "gyu_cl_0",
+        "gyul02_op_0",
+        "gyur02_op_0",
+        "gyu02_cl_0"
+      ],
+      "state": "单一/共享形态",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 350,
+      "maxDelta": 0.008664899777785885,
+      "rmsChangedDelta": 0.004533581915723735,
+      "constructionRule": "按工程文件几何作为 gyu 系列特殊眼型共享基础，不新增猜测键"
+    },
+    {
+      "order": 24,
+      "group": "eye_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 50,
+      "name": "eye_face.f34_0",
+      "expressionSlots": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "expressionDescriptions": [
+        "gyul_op_0",
+        "gyur_op_0",
+        "gyu_cl_0",
+        "gyul02_op_0",
+        "gyur02_op_0",
+        "gyu02_cl_0"
+      ],
+      "state": "单一/共享形态",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 350,
+      "maxDelta": 0.008664899777785885,
+      "rmsChangedDelta": 0.004533581920479963,
+      "constructionRule": "按工程文件几何作为 gyu 系列特殊眼型共享基础，不新增猜测键"
+    },
+    {
+      "order": 25,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 51,
+      "name": "kuti_face.f00_def_cl_0",
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 354,
+      "maxDelta": 0.0016696470414972098,
+      "rmsChangedDelta": 0.0005221798100955535,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 26,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 52,
+      "name": "kuti_face.f00_def_op_0",
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.0066907320512568265,
+      "rmsChangedDelta": 0.0030168179524797376,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 27,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 53,
+      "name": "kuti_face.f01_smile_cl_0",
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "笑脸"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 115,
+      "maxDelta": 0.0027436104567567484,
+      "rmsChangedDelta": 0.001793045021804359,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 28,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 54,
+      "name": "kuti_face.f01_smile_op_0",
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "笑脸"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.008605997348836379,
+      "rmsChangedDelta": 0.0038987788684779717,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 29,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 55,
+      "name": "kuti_face.f02_happy_cl_0",
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "开心"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 125,
+      "maxDelta": 0.002021937145579875,
+      "rmsChangedDelta": 0.0010490079353477012,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 30,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 56,
+      "name": "kuti_face.f02_happy_op_0",
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "开心"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.011627251629314338,
+      "rmsChangedDelta": 0.005266434031774091,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 31,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 57,
+      "name": "kuti_face.f03_happys_op_0",
+      "expressionSlots": [
+        3
+      ],
+      "expressionDescriptions": [
+        "开心s"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.00939598312128555,
+      "rmsChangedDelta": 0.0040847136558082005,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 32,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 58,
+      "name": "kuti_face.f04_happyss_op_0",
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "开心ss"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.0078655035501613,
+      "rmsChangedDelta": 0.003284143285746326,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 33,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 59,
+      "name": "kuti_face.f05_doki_cl_0",
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "心动"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 127,
+      "maxDelta": 0.002355218033212068,
+      "rmsChangedDelta": 0.001622470026385516,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 34,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 60,
+      "name": "kuti_face.f05_doki_op_0",
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "心动"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 352,
+      "maxDelta": 0.011494537512285371,
+      "rmsChangedDelta": 0.004958432179338045,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 35,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 61,
+      "name": "kuti_face.f06_dokis_cl_0",
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "心动s"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 127,
+      "maxDelta": 0.0035612509018641486,
+      "rmsChangedDelta": 0.0023327156699456237,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 36,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 62,
+      "name": "kuti_face.f07_dokiss_cl_0",
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "心动ss"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 127,
+      "maxDelta": 0.005170183382398558,
+      "rmsChangedDelta": 0.003348115410119591,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 37,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 63,
+      "name": "kuti_face.f07_dokiss_op_0",
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "心动ss"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 356,
+      "maxDelta": 0.009838541000111502,
+      "rmsChangedDelta": 0.004238705472660622,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 38,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 64,
+      "name": "kuti_face.f08_angry_cl_0",
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 115,
+      "maxDelta": 0.006035941266019671,
+      "rmsChangedDelta": 0.003944698989255347,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 39,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 65,
+      "name": "kuti_face.f08_angry_op_0",
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.007238632632761454,
+      "rmsChangedDelta": 0.0030407522819289228,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 40,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 66,
+      "name": "kuti_face.f09_angry2_op_0",
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒2"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.010717297431568233,
+      "rmsChangedDelta": 0.00457691327930849,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 41,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 67,
+      "name": "kuti_face.f10_serious_cl_0",
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真1"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 354,
+      "maxDelta": 0.003339294900078421,
+      "rmsChangedDelta": 0.0010443591688005522,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 42,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 68,
+      "name": "kuti_face.f10_serious_op_0",
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真1"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.0067852834865647,
+      "rmsChangedDelta": 0.0033701986609620525,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 43,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 69,
+      "name": "kuti_face.f11_serious2_op_0",
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "认真2"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.013183653699442759,
+      "rmsChangedDelta": 0.005971298120619494,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 44,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 70,
+      "name": "kuti_face.f12_disgust_op_0",
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "厌恶"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 319,
+      "maxDelta": 0.0036993306393216553,
+      "rmsChangedDelta": 0.0013064772289787228,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 45,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 71,
+      "name": "kuti_face.f13_lonely_op_0",
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "寂寞"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 352,
+      "maxDelta": 0.010812656023921237,
+      "rmsChangedDelta": 0.00479927819375256,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 46,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 72,
+      "name": "kuti_face.f14_anxious_op_0",
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "焦躁"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.013480564317241692,
+      "rmsChangedDelta": 0.005660837353026975,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 47,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 73,
+      "name": "kuti_face.f15_unsatisfied_cl_0",
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "不满"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 115,
+      "maxDelta": 0.005487219131724539,
+      "rmsChangedDelta": 0.0035860899996521074,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 48,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 74,
+      "name": "kuti_face.f15_unsatisfied_op_0",
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "不满"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.00998363258198977,
+      "rmsChangedDelta": 0.0046035791382459034,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 49,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 75,
+      "name": "kuti_face.f16_amaze_0",
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "吃惊"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 296,
+      "maxDelta": 0.006413035680086146,
+      "rmsChangedDelta": 0.003567249679632411,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 50,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 76,
+      "name": "kuti_face.f17_surprise_op_0",
+      "expressionSlots": [
+        17
+      ],
+      "expressionDescriptions": [
+        "惊讶"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.015038148198883541,
+      "rmsChangedDelta": 0.006774852125444362,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 51,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 77,
+      "name": "kuti_face.f18_surprises_op_0",
+      "expressionSlots": [
+        18
+      ],
+      "expressionDescriptions": [
+        "惊讶s"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.015103323498607296,
+      "rmsChangedDelta": 0.0067032435919493075,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 52,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 78,
+      "name": "kuti_face.f19_doya_cl_0",
+      "expressionSlots": [
+        19
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 125,
+      "maxDelta": 0.002632731179395704,
+      "rmsChangedDelta": 0.001365895595007557,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 53,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 79,
+      "name": "kuti_face.f19_doya_op_0",
+      "expressionSlots": [
+        19
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ],
+      "state": "张开/Open",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.009181374011870126,
+      "rmsChangedDelta": 0.003983345616794233,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 54,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 80,
+      "name": "kuti_face.f20_0",
+      "expressionSlots": [
+        20
+      ],
+      "expressionDescriptions": [
+        "吐舌"
+      ],
+      "state": "单一/共享形态",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.020741553584603115,
+      "rmsChangedDelta": 0.005981936089586753,
+      "constructionRule": "按工程文件外观；将原模型舌头区域单独选择并向口外移动，再修整嘴唇包裹"
+    },
+    {
+      "order": 55,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 81,
+      "name": "kuti_face.f21_lick_op_0",
+      "expressionSlots": [
+        21
+      ],
+      "expressionDescriptions": [
+        "舔舐"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.0103344947109307,
+      "rmsChangedDelta": 0.004625275363575762,
+      "constructionRule": "按工程文件外观；舌尖外露并与张口形态联合调整"
+    },
+    {
+      "order": 56,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 82,
+      "name": "kuti_face.f2122_licksuck_cl_0",
+      "expressionSlots": [
+        21,
+        22
+      ],
+      "expressionDescriptions": [
+        "舔舐",
+        "吸吮"
+      ],
+      "state": "闭合/Close",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 127,
+      "maxDelta": 0.0023717512723894284,
+      "rmsChangedDelta": 0.0016347819202585383,
+      "constructionRule": "21/22 共用闭口基础；按工程文件直接临摹唇形与舌头收纳"
+    },
+    {
+      "order": 57,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 83,
+      "name": "kuti_face.f22_suck_op_0",
+      "expressionSlots": [
+        22
+      ],
+      "expressionDescriptions": [
+        "吸吮"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.01777893201064574,
+      "rmsChangedDelta": 0.008038574796702792,
+      "constructionRule": "按工程文件外观制作吸吮唇形；舌头保持口内，避免猜测"
+    },
+    {
+      "order": 58,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 84,
+      "name": "kuti_face.f23_kiss_0",
+      "expressionSlots": [
+        23
+      ],
+      "expressionDescriptions": [
+        "亲吻"
+      ],
+      "state": "单一/共享形态",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 361,
+      "maxDelta": 0.012506709039358691,
+      "rmsChangedDelta": 0.005562216405735711,
+      "constructionRule": "按工程文件外观制作收拢亲吻唇形"
+    },
+    {
+      "order": 59,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 85,
+      "name": "kuti_face.f24_optongue_op_0",
+      "expressionSlots": [
+        24
+      ],
+      "expressionDescriptions": [
+        "张嘴吐舌"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.02045224098634473,
+      "rmsChangedDelta": 0.008927400878867505,
+      "constructionRule": "按工程文件外观；张口与舌头外露分别调整后合成"
+    },
+    {
+      "order": 60,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 86,
+      "name": "kuti_face.f37_neko_cl_0",
+      "expressionSlots": [
+        37
+      ],
+      "expressionDescriptions": [
+        "猫口"
+      ],
+      "state": "闭合/Close",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 354,
+      "maxDelta": 0.0009728107818412698,
+      "rmsChangedDelta": 0.00042601789684681654,
+      "constructionRule": "按工程文件猫口外观制作闭口/开口对应键"
+    },
+    {
+      "order": 61,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 87,
+      "name": "kuti_face.f37_neko_op_0",
+      "expressionSlots": [
+        37
+      ],
+      "expressionDescriptions": [
+        "猫口"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.007077308215207754,
+      "rmsChangedDelta": 0.0031832898588473528,
+      "constructionRule": "按工程文件猫口外观制作闭口/开口对应键"
+    },
+    {
+      "order": 62,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 88,
+      "name": "kuti_face.f38_triangle_op_0",
+      "expressionSlots": [
+        38
+      ],
+      "expressionDescriptions": [
+        "倒三角"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.010474720829052287,
+      "rmsChangedDelta": 0.005185977195352405,
+      "constructionRule": "按工程文件倒三角口型直接临摹"
+    },
+    {
+      "order": 63,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 89,
+      "name": "kuti_face.f39_transform_op_0",
+      "expressionSlots": [
+        39
+      ],
+      "expressionDescriptions": [
+        "变形微笑"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.009484905071531626,
+      "rmsChangedDelta": 0.004409104230087183,
+      "constructionRule": "按工程文件变形微笑外观直接临摹"
+    },
+    {
+      "order": 64,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 90,
+      "name": "kuti_face.f42_tabe_op_0",
+      "expressionSlots": [
+        42
+      ],
+      "expressionDescriptions": [
+        "tabe_op"
+      ],
+      "state": "张开/Open",
+      "special": true,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 354,
+      "maxDelta": 0.004785801455291525,
+      "rmsChangedDelta": 0.0017155520725672252,
+      "constructionRule": "按工程文件进食口型直接临摹"
+    },
+    {
+      "order": 65,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 91,
+      "name": "kuti_face.faiueo_cl_0",
+      "expressionSlots": [
+        35,
+        36
+      ],
+      "expressionDescriptions": [
+        "ん小",
+        "ん大"
+      ],
+      "state": "闭合/Close",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 0,
+      "maxDelta": 0,
+      "rmsChangedDelta": 0,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 66,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 92,
+      "name": "kuti_face.fahalf_0",
+      "expressionSlots": [
+        25
+      ],
+      "expressionDescriptions": [
+        "あ小"
+      ],
+      "state": "小幅/Small",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.013772062875155132,
+      "rmsChangedDelta": 0.006218339359806965,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 67,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 93,
+      "name": "kuti_face.fihalf_0",
+      "expressionSlots": [
+        27
+      ],
+      "expressionDescriptions": [
+        "い小"
+      ],
+      "state": "小幅/Small",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 117,
+      "maxDelta": 0.003160033413634062,
+      "rmsChangedDelta": 0.0016606114658518755,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 68,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 94,
+      "name": "kuti_face.fuhalf_0",
+      "expressionSlots": [
+        29
+      ],
+      "expressionDescriptions": [
+        "う小"
+      ],
+      "state": "小幅/Small",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 296,
+      "maxDelta": 0.013772064460093554,
+      "rmsChangedDelta": 0.007387628186799957,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 69,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 95,
+      "name": "kuti_face.fe_0",
+      "expressionSlots": [
+        32
+      ],
+      "expressionDescriptions": [
+        "え大"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 352,
+      "maxDelta": 0.014027230390723821,
+      "rmsChangedDelta": 0.005959852267380827,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 70,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 96,
+      "name": "kuti_face.fohalf_0",
+      "expressionSlots": [
+        33
+      ],
+      "expressionDescriptions": [
+        "お小"
+      ],
+      "state": "小幅/Small",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.013570568581600996,
+      "rmsChangedDelta": 0.006363887530378133,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 71,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 97,
+      "name": "kuti_face.fa_0",
+      "expressionSlots": [
+        26
+      ],
+      "expressionDescriptions": [
+        "あ大"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.013183653699442759,
+      "rmsChangedDelta": 0.0059953625637477175,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 72,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 98,
+      "name": "kuti_face.fi_0",
+      "expressionSlots": [
+        28
+      ],
+      "expressionDescriptions": [
+        "い大"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 319,
+      "maxDelta": 0.004089335528668052,
+      "rmsChangedDelta": 0.0018404410389982822,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 73,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 99,
+      "name": "kuti_face.fu_0",
+      "expressionSlots": [
+        30
+      ],
+      "expressionDescriptions": [
+        "う大"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 328,
+      "maxDelta": 0.014027230390723821,
+      "rmsChangedDelta": 0.006385561682336667,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 74,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 100,
+      "name": "kuti_face.fehalf_0",
+      "expressionSlots": [
+        31
+      ],
+      "expressionDescriptions": [
+        "え小"
+      ],
+      "state": "小幅/Small",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 352,
+      "maxDelta": 0.014027230390723821,
+      "rmsChangedDelta": 0.005959852267380827,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 75,
+      "group": "kuti_face",
+      "tutorialObject": "Face",
+      "tutorialMesh": "Face",
+      "tutorialShapeKeyIndex": 101,
+      "name": "kuti_face.fo_0",
+      "expressionSlots": [
+        34
+      ],
+      "expressionDescriptions": [
+        "お大"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 363,
+      "maxDelta": 0.013375526840775784,
+      "rmsChangedDelta": 0.006574005768262392,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 76,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 27,
+      "name": "mayuge.mayu00_0",
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 0,
+      "maxDelta": 0,
+      "rmsChangedDelta": 0,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 77,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 28,
+      "name": "mayuge.mayu01_0",
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.008262582102476114,
+      "rmsChangedDelta": 0.005985228512654268,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 78,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 29,
+      "name": "mayuge.mayu02_0",
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "委屈"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.005611229555551457,
+      "rmsChangedDelta": 0.004470695563896236,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 79,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 30,
+      "name": "mayuge.mayu03_0",
+      "expressionSlots": [
+        3
+      ],
+      "expressionDescriptions": [
+        "无聊"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.003015043300275551,
+      "rmsChangedDelta": 0.001725287664195694,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 80,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 31,
+      "name": "mayuge.mayu04_0",
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "疑问L"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 18,
+      "maxDelta": 0.00467602471607141,
+      "rmsChangedDelta": 0.0037255798945984514,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 81,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 32,
+      "name": "mayuge.mayu05_0",
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "疑问R"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 18,
+      "maxDelta": 0.00467602471607141,
+      "rmsChangedDelta": 0.0037255798945984514,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 82,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 33,
+      "name": "mayuge.mayu06_0",
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "思虑L"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 18,
+      "maxDelta": 0.006610065082078065,
+      "rmsChangedDelta": 0.004788182676683498,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 83,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 34,
+      "name": "mayuge.mayu07_0",
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "思虑R"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 18,
+      "maxDelta": 0.006610065082078065,
+      "rmsChangedDelta": 0.004788182676683498,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 84,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 35,
+      "name": "mayuge.mayu08_0",
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "愤怒2L"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.008262582102476114,
+      "rmsChangedDelta": 0.005086466068474792,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 85,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 36,
+      "name": "mayuge.mayu09_0",
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒2R"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.008262582102476114,
+      "rmsChangedDelta": 0.005086466068474792,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 86,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 37,
+      "name": "mayuge.mayu10_0",
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.005508386609837936,
+      "rmsChangedDelta": 0.003990152100208863,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 87,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 38,
+      "name": "mayuge.mayu11_0",
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "不安"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.00467602471607141,
+      "rmsChangedDelta": 0.0037255798945984514,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 88,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 39,
+      "name": "mayuge.mayu12_0",
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "惊讶"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.0025178893642503215,
+      "rmsChangedDelta": 0.0018773212853884225,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 89,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 40,
+      "name": "mayuge.mayu13_0",
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "沮丧"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.005143626710707343,
+      "rmsChangedDelta": 0.004098138046631273,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 90,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 41,
+      "name": "mayuge.mayu14_0",
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 36,
+      "maxDelta": 0.003871355159400365,
+      "rmsChangedDelta": 0.0024718362304413442,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 91,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 42,
+      "name": "mayuge.mayu15_0",
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "眼色L"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 18,
+      "maxDelta": 0.004873121715470067,
+      "rmsChangedDelta": 0.004102651230929871,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    },
+    {
+      "order": 92,
+      "group": "mayuge",
+      "tutorialObject": "Face.002",
+      "tutorialMesh": "Face.002",
+      "tutorialShapeKeyIndex": 43,
+      "name": "mayuge.mayu16_0",
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "眼色R"
+      ],
+      "state": "单一/共享形态",
+      "special": false,
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "changedVertices": 18,
+      "maxDelta": 0.004873121715470067,
+      "rmsChangedDelta": 0.004102651230929871,
+      "constructionRule": "以工程文件该 Shape Key 的 1.0 外观为目标；按语义调整源模型"
+    }
+  ]
+}

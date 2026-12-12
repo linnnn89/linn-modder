@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.material-appearance-closure-job.v3.r006r006-extension",
+  "title": "ExactMaterial R006R006 closed P5 authority-v5 hydration extension",
+  "type": "object",
+  "required": ["schema", "monoBehaviourHydrationAuthority"],
+  "properties": {
+    "schema": {"const": "kkchara.material-appearance-closure-job.v3"},
+    "monoBehaviourHydrationAuthority": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode"],
+          "properties": {"mode": {"const": "NONE"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode", "pluginDll", "pluginDllSha256", "method"],
+          "properties": {
+            "mode": {"const": "ACCESSORY_V014_PREHYDRATE_V004"},
+            "pluginDll": {"const": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV011\\KKCharaAccessoryRuntimeV011.dll"},
+            "pluginDllSha256": {"const": "9319E28A63A73A896B4C46B1BC1B770F01BBB90561006DA316EE6988D0039A21"},
+            "method": {"const": "PrehydrateAccessoryMonoBehavioursV004"}
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": true
+}

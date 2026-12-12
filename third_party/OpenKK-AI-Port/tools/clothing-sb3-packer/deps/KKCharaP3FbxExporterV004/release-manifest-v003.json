@@ -1,0 +1,164 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-manifest.v1",
+  "tool": "KKCharaP3FbxExporterV004",
+  "release": "R003",
+  "status": "READY_P3_FBX_EXPORTER_V004_R003",
+  "productionAuthority": true,
+  "defaultForNewP3ToP4Tasks": true,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r003.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+  "supportedRoutes": [
+    "CLOTHES",
+    "ACCESSORY_CLOTHES",
+    "ACCESSORY_STATIC",
+    "ACCESSORY_RIGID_DYNAMIC",
+    "ACCESSORY_SKINNED_DYNAMIC",
+    "ACCESSORY_HAIR"
+  ],
+  "files": [
+    {
+      "role": "runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r003.py",
+      "sha256": "3F9591052C1E35B31EA8EED470ED429EE4747ABFC637D8E0FB5F3072B828C42F"
+    },
+    {
+      "role": "blenderExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r003.py",
+      "sha256": "D226C02912EA3F8E92A4DEF9AF02E1B6E2051D338ACBCDA43D5FAE710A2873E0"
+    },
+    {
+      "role": "contractModule",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r003.py",
+      "sha256": "ECD4B8841CDB9757327D9336D6DECE0CACCE3E80D1A7F2A7CE8C728CA349284B"
+    },
+    {
+      "role": "jobSchema",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+      "sha256": "B1EF4AFED200C8FD4804AFE5911E018623E9A4B667C852EA26DE390145D5F28B"
+    },
+    {
+      "role": "targetedTests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_p3_fbx_exporter_v004_r003.py",
+      "sha256": "2C4A770425D6E25651A8216778E9C8A1E22B4C90518CF80DFA529A69AC0E1793"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "blender",
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+      "sha256": "E27FBFEA8564AA645D4463CB0949695FD85562B9DE6DF9561B06859A1074ADF7"
+    },
+    {
+      "role": "immutableV001Exporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV001\\export_p3_fbx.py",
+      "sha256": "55138105A7C75BE2871DD14B57519A8214193AE5170F9B00E8C7E8A33ACC1244"
+    },
+    {
+      "role": "immutableV004R001EvidenceCore",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004.py",
+      "sha256": "E340FDE2EC00D1C8100988093B3A1674733A4A2179A2BC3A3C3087DA3E961070"
+    },
+    {
+      "role": "immutableR002HiddenSourceExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r002.py",
+      "sha256": "3CE14630501490128FA10377F73ADF13866136EFDE3D704ED8AF7588B9A326D5"
+    },
+    {
+      "role": "immutableR002Runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r002.py",
+      "sha256": "F2D027C73FFD18A10FF6B64BEFEFD815E88BE7E49DA63CAAD3B5BB372733F90F"
+    },
+    {
+      "role": "materialSourceAuthorityProducer",
+      "path": "<OPENKK_ROOT>\\toolchain\\KKCharaMaterialSourceAuthorityV003\\release-manifest-v001.json",
+      "sha256": "A5F5FD7520DCEDAB0FC83176C99252783A4309CBFF911EB60FE4866BD0C726B1"
+    }
+  ],
+  "supersedes": {
+    "release": "R002",
+    "manifest": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v002.json",
+    "sha256": "6C0C22DA9D21CC52E5C9108049E7665F10898C28EA7E33F6B6D61CF805399603"
+  },
+  "verification": {
+    "pythonCompile": "PASS",
+    "schemaJsonParse": "PASS",
+    "targetedAndLegacyTests": "43 passed",
+    "realAcceptedLocalRootRegression": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004",
+    "sourceObjectTransformMutation": false,
+    "sourceObjectScaleMutation": false,
+    "sourceMeshDataMutation": false,
+    "sourceFileMutation": false,
+    "singleFbxScaleBoundary": 0.01,
+    "postFbxScaleCompensation": false,
+    "freshImportCount": 4,
+    "sourcePlacementAndMakerParentIdentitySeparated": true,
+    "sourceAnchorInverseMayBeUsedAsP4Rebase": false,
+    "p4RebaseAuthority": "NATIVE_MAKER_ANCHOR_INVERSE_OWNED_BY_P4_V014",
+    "desiredRestRendererAuthorityEmbedded": true,
+    "desiredRestMatrixConvention": "SB3_UNITY_ROW_MAJOR_M41_M42_M43",
+    "desiredRestWorldGeometryAndPositiveWeightFingerprintsEmbedded": true
+  },
+  "localRootRegression": {
+    "sourceBlend": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-full-outfit-half-off-v003\\Exusiai_Clothing_P3_FullOutfit_HalfOff_v003.blend",
+    "sourceSha256BeforeAndAfter": "DA123D1A97829A1EE92FDEE37937E54E933508D14E0024A29A4027EECCD8B512",
+    "job": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression-jobs\\exusiai-local-root-hair-back-r003-release-v007.json",
+      "sha256": "52CCC58A5F26EF6A4A5664ACE1EE560229541B0EE999A24FE8CBA5E8C6EE7C6B"
+    },
+    "batchAuthority": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-local-root-hair-back-r003-release-v007\\batch-evidence\\batch-stage-verdict.json",
+      "sha256": "CEFDB4F72A14E6248578ABEC66499E66DF0852229792C4963E37E0479442D594",
+      "status": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004"
+    },
+    "deliveryReceipt": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-local-root-hair-back-r003-release-v007\\batch-evidence\\batch-delivery-receipt-v004.json",
+      "sha256": "7C47EE9B324B552D545984A8F274AA947AA6D95DCD8977F2386174B3E80FC0D3",
+      "release": "R003_RELEASE_REGRESSION"
+    },
+    "routes": [
+      {
+        "route": "ACCESSORY_HAIR",
+        "sourcePlacementAnchorName": "cf_j_head",
+        "makerParentAnchor": "a_n_headtop",
+        "fbx": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-local-root-hair-back-r003-release-v007\\exusiai_hair_local_r003\\fbx\\Exusiai_HairAccessory_LocalRoot_R003.fbx",
+        "fbxSha256": "9DFBF1CC9F868EBE4D25D94134F79D32709ECE2EE6A5C7ADD384347FE5A4EB08",
+        "stageVerdictSha256": "67EB9C9A71832DDD8F445E053FACFB04DFA332E2967A1770A71BDCF712DBAB11",
+        "runtimeParentAuthority": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-local-root-hair-back-r003-release-v007\\exusiai_hair_local_r003\\evidence\\runtime-parent-authority-v004.json",
+        "runtimeParentAuthoritySha256": "2CF15D9FC691C159AB62C3E63792A9CD1850A83E4A586CDC01DDE8DCCA966F33",
+        "desiredRestRendererCount": 1,
+        "freshImport01Sha256": "5490B20171F465E93F24D438F0BBEB3D0D4BB60A6015504868C41742E4008AFC",
+        "freshImport02Sha256": "7DCF0EE22FF097FF00B5499278287D2CFE4AE33616C23E1785FFDEC8072520BE",
+        "maximumPhysicalSkinClosureDelta": 0.00000011920928955078125
+      },
+      {
+        "route": "ACCESSORY_SKINNED_DYNAMIC",
+        "sourcePlacementAnchorName": "cf_j_spine03",
+        "makerParentAnchor": "a_n_back",
+        "fbx": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-local-root-hair-back-r003-release-v007\\exusiai_wing_white_local_r003\\fbx\\Exusiai_WingWhite_LocalRoot_R003.fbx",
+        "fbxSha256": "14722F44C87B0A8DDBBFD513E545D74DD1BEF83B44499F77BDCCFE17A1671259",
+        "stageVerdictSha256": "60C7AE4B070D005405B0CFD23F2E471FCD5E08758D40D950C2ABCE91648D0E65",
+        "runtimeParentAuthority": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-local-root-hair-back-r003-release-v007\\exusiai_wing_white_local_r003\\evidence\\runtime-parent-authority-v004.json",
+        "runtimeParentAuthoritySha256": "B357D42E95264E8D7606E0C082D870B204CB3C21598FA7E9EA4781F5B919B9F9",
+        "desiredRestRendererCount": 2,
+        "freshImport01Sha256": "CED8C069B9C85C20E6D2619A21EAEDC72C930B0417FEC0C8B9C772A38BF8EB60",
+        "freshImport02Sha256": "F9E0655168B4D3F54A3B8F73F63E6E0EA814D9557D051B079ADAB91C22ED8EDD",
+        "maximumPhysicalSkinClosureDelta": 0.00000023511525881758644
+      }
+    ]
+  },
+  "boundaries": [
+    "the accepted P3 Blend is opened read-only and never resaved",
+    "saved-hidden declared objects are evaluated visibly in memory before every source authority capture",
+    "source object transforms and scale are never mutated; FBX globalScale 0.01 remains the only scale boundary",
+    "LOCAL_ROOT records sourcePlacementAnchorName separately from the native Maker a_n_* Parent",
+    "a P3 source-anchor inverse is never serialized or accepted as a P4 payload-root rebase",
+    "P4 V014 owns inverse(native Maker anchor world) and must prove reconstructed runtime world against each embedded desired-rest renderer authority",
+    "every desired-rest renderer row closes matrix, accepted world geometry, topology, rig, palette and positive weights",
+    "two raw fresh-import authorities remain mandatory and must be equivalent",
+    "this result authorizes only recorded P4 inputs; it does not authorize P5 packaging deployment or cards"
+  ],
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

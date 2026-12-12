@@ -1,0 +1,97 @@
+{
+  "schema": "kkchara.tool.template-clone-manifest.v1",
+  "tool": "KKCharaTutorialTemplateCloneV002",
+  "status": "READY_FOR_CONTROLLED_P4_TEMPLATE_CLONE_REGRESSION",
+  "completedAt": "2026-08-29T21:00:00+08:00",
+  "policy": {
+    "donorAuthority": "ANY_VALIDATED_MOD_OF_THE_REQUIRED_SLOT_TYPE",
+    "officialDonorRequired": false,
+    "writePolicy": "NEW_VERSION_ONLY",
+    "freshReopenRequired": true,
+    "donorPrivatePayloadAllowedInFinalOutput": false
+  },
+  "runtime": {
+    "sb3UtilityScriptExe": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+    "sb3UtilityVersion": "20.3.6"
+  },
+  "artifact": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\KKCharaTutorialTemplateCloneV002.dll",
+    "length": 18944,
+    "sha256": "E40BCF8ADC16B7A8B7977631BE4FB5523E6F10A0375677BCD0509376555F8E58",
+    "exports": [
+      "CloneTutorialGameObjectClosureV002",
+      "PreloadTutorialGameObjectClosureV002",
+      "AuditTutorialTemplateCloneByRootNameV002"
+    ]
+  },
+  "source": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\KKCharaTutorialTemplateCloneV002.cs",
+    "length": 25197,
+    "sha256": "F056D76EAEA3C15C918A4A8BDF9FEF34312AE60853D086EE36D9144D62B939C3",
+    "buildScript": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\build_plugin_v002.ps1",
+      "length": 1513,
+      "sha256": "D2F18210BFE36B8D288698071379031C454FDBF98F74DC51BDDF798A5675DF25"
+    }
+  },
+  "validatedDonor": {
+    "path": "<OPENKK_ROOT>\\衣服模板\\hajime_ssr.unity3d",
+    "sha256": "B975F8B1363AFDFD3164FF60094A74248A8CA4D39C69A8A302D13AE6BA61A04A",
+    "rootName": "SSR4_TOP",
+    "rootComponentIndex": 1,
+    "requiredRootBehaviourClass": "ChaClothesComponent",
+    "unityVersion": "5.6.2f1",
+    "serializedFormat": 17
+  },
+  "emptyTemplate": {
+    "path": "<OPENKK_ROOT>\\衣服模板\\file_rename_me.unity3d",
+    "sha256": "0BACA57844148FF8DB751691B4D3A9470CDE7245F812F230B048D9721CCE98AB",
+    "unityVersion": "5.6.2f1",
+    "serializedFormat": 17
+  },
+  "smoke": {
+    "cloneScript": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\smoke-clone-hajime-top-v001.sb3.txt",
+      "sha256": "C335309A936CF34EB5960FA98D371FAB0C4B46D2F7CE158708F905534840C7BE"
+    },
+    "auditScript": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\smoke-audit-hajime-top-v001.sb3.txt",
+      "sha256": "360269FA51A18D394EC1177461F1008A655E2AAB19D76E88FF4F3E4739B5DF4C"
+    },
+    "output": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\smoke-output\\hajime-stable-v001\\abdata\\chara\\hajime_ssr4_top_clone_stable_v001.unity3d",
+      "length": 2880197,
+      "sha256": "FFAA426410DA5C8D42E8193BD51218C08A9ADC01489016D50EC7D1ABD63B068F"
+    },
+    "freshReopenReport": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialTemplateCloneV002\\smoke-output\\hajime-stable-v001\\hajime_ssr4_top_clone_fresh_reopen_stable_v001.tsv",
+      "sha256": "C962AC0BB6B3926B49579D2AB7446065CC6922A6305FE8E9EED90F073D97FCD1",
+      "status": "PASS_TUTORIAL_TEMPLATE_CLONE_FRESH_REOPEN_V002",
+      "rootPathID": 2,
+      "rootLinkedComponentCount": 28,
+      "rootMonoBehaviourCount": 27,
+      "requiredBehaviourPathID": 508,
+      "requiredMonoScriptPathID": 541
+    }
+  },
+  "builderIntegration": {
+    "python": {
+      "path": "tools/p0-kklive-blender-addon\\tutorial_clothing.py",
+      "sha256": "3444EB3BF0EC46EBC273D2B93E292973C37984E01E9D6914A6BACA503CEAD7DC"
+    },
+    "jobSchema": {
+      "path": "tools/p0-kklive-blender-addon\\p4-tutorial-job.schema.v1.json",
+      "sha256": "EE599E9064B4563AD89F7028D6B18728B550F91C3C0C10C5E9A2B9AD325D0906",
+      "newRequiredField": "templateClonePluginDll"
+    },
+    "tests": {
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_tutorial_clothing.py",
+      "sha256": "3BCB4ED001BEA3F130F72C5602A12A4E98696B99EE2B6D9BF7575E15595F068C",
+      "result": "5 passed"
+    }
+  },
+  "unchangedAuthority": {
+    "lifecycleDll": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002\\KKCharaTutorialP42LifecycleV002.dll",
+    "statement": "Lifecycle DLL was not rebuilt or modified."
+  }
+}

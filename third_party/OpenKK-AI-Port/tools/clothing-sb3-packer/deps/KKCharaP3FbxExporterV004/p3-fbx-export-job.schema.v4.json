@@ -1,0 +1,628 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.p3-fbx-export-job.v4",
+  "title": "KKChara P3 to P4 deployment FBX export job V004",
+  "description": "Closed, fail-closed input contract for the V004 multi-source P3 FBX producer. Cross-slot fingerprint and acceptance checks are additionally enforced by p3_fbx_v004_contract.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "executionMode",
+    "sourceAuthorities",
+    "outputRoot",
+    "export",
+    "slots",
+    "stateGroups",
+    "forbiddenNameTokens",
+    "excludedCollections",
+    "p5Allowed",
+    "packageAllowed",
+    "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.p3-fbx-export-job.v4"},
+    "executionMode": {
+      "enum": ["STRICT_PRODUCTION", "RAPID_RUNTIME_ITERATION"]
+    },
+    "sourceAuthorities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/sourceAuthority"}
+    },
+    "outputRoot": {"$ref": "#/$defs/nonEmptyString"},
+    "export": {"$ref": "#/$defs/exportSettings"},
+    "slots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/slot"}
+    },
+    "stateGroups": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/stateGroup"}
+    },
+    "forbiddenNameTokens": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    },
+    "excludedCollections": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/excludedCollection"}
+    },
+    "p5Allowed": {"const": false},
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false}
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "atom": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "sourceAuthority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sourceBlend",
+        "sourceSha256",
+        "referenceCollection",
+        "p3Acceptance"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/atom"},
+        "sourceBlend": {"$ref": "#/$defs/nonEmptyString"},
+        "sourceSha256": {"$ref": "#/$defs/sha256"},
+        "referenceCollection": {"$ref": "#/$defs/nonEmptyString"},
+        "p3Acceptance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "normalizedStatus",
+            "authorityStatus",
+            "sourceSha256JsonPointer"
+          ],
+          "properties": {
+            "path": {"$ref": "#/$defs/nonEmptyString"},
+            "sha256": {"$ref": "#/$defs/sha256"},
+            "normalizedStatus": {"const": "PASS_P3_MMD_VISUAL_ACCEPTED"},
+            "authorityStatus": {"$ref": "#/$defs/nonEmptyString"},
+            "sourceSha256JsonPointer": {
+              "type": "string",
+              "pattern": "^/"
+            }
+          }
+        }
+      }
+    },
+    "exportSettings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "globalScale",
+        "applyUnitScale",
+        "applyScaleOptions",
+        "axisForward",
+        "axisUp",
+        "bakeSpaceTransform",
+        "addLeafBones",
+        "bakeAnimation",
+        "useArmatureDeformOnly"
+      ],
+      "properties": {
+        "globalScale": {"const": 0.01},
+        "applyUnitScale": {"const": true},
+        "applyScaleOptions": {"const": "FBX_SCALE_NONE"},
+        "axisForward": {"const": "-Z"},
+        "axisUp": {"const": "Y"},
+        "bakeSpaceTransform": {"const": false},
+        "addLeafBones": {"const": false},
+        "bakeAnimation": {"const": false},
+        "useArmatureDeformOnly": {"type": "boolean"}
+      }
+    },
+    "textureRole": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["property", "state", "sourceImage", "path", "sha256"],
+          "properties": {
+            "property": {"$ref": "#/$defs/nonEmptyString"},
+            "state": {"const": "BOUND_SOURCE"},
+            "sourceImage": {"$ref": "#/$defs/nonEmptyString"},
+            "path": {"$ref": "#/$defs/nonEmptyString"},
+            "sha256": {"$ref": "#/$defs/sha256"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["property", "state", "rgba"],
+          "properties": {
+            "property": {"$ref": "#/$defs/nonEmptyString"},
+            "state": {"const": "FLAT_COLOR_SOURCE"},
+            "rgba": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {"type": "number"}
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["property", "state", "reason"],
+          "properties": {
+            "property": {"$ref": "#/$defs/nonEmptyString"},
+            "state": {"const": "INTENTIONAL_EMPTY_SOURCE"},
+            "reason": {"$ref": "#/$defs/nonEmptyString"}
+          }
+        }
+      ]
+    },
+    "textureOverride": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["property", "targetTextureName"],
+      "properties": {
+        "property": {"$ref": "#/$defs/nonEmptyString"},
+        "targetTextureName": {"$ref": "#/$defs/nonEmptyString"}
+      }
+    },
+    "appearanceSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceBundle",
+        "sourceBundleSha256",
+        "sourceMaterialName",
+        "sourceMaterialPathId",
+        "nonTextureAppearanceFingerprint",
+        "fullAppearanceFingerprint",
+        "fingerprintAuthorityId",
+        "fingerprintAuthorityFile",
+        "fingerprintAuthorityFileSha256",
+        "textureMode",
+        "textureOverrides"
+      ],
+      "properties": {
+        "sourceBundle": {"$ref": "#/$defs/nonEmptyString"},
+        "sourceBundleSha256": {"$ref": "#/$defs/sha256"},
+        "sourceMaterialName": {"$ref": "#/$defs/nonEmptyString"},
+        "sourceMaterialPathId": {
+          "type": "integer",
+          "not": {"const": 0}
+        },
+        "nonTextureAppearanceFingerprint": {"$ref": "#/$defs/sha256"},
+        "fullAppearanceFingerprint": {"$ref": "#/$defs/sha256"},
+        "fingerprintAuthorityId": {"$ref": "#/$defs/atom"},
+        "fingerprintAuthorityFile": {"$ref": "#/$defs/nonEmptyString"},
+        "fingerprintAuthorityFileSha256": {"$ref": "#/$defs/sha256"},
+        "textureMode": {
+          "enum": ["SOURCE_EXACT", "DECLARED_OVERRIDES"]
+        },
+        "textureOverrides": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/textureOverride"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"textureMode": {"const": "SOURCE_EXACT"}},
+            "required": ["textureMode"]
+          },
+          "then": {
+            "properties": {"textureOverrides": {"maxItems": 0}}
+          },
+          "else": {
+            "properties": {"textureOverrides": {"minItems": 1}}
+          }
+        }
+      ]
+    },
+    "materialBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "submesh",
+        "p3MaterialName",
+        "targetMaterialName",
+        "semanticMaterialId",
+        "surfaceIntent",
+        "cullAuthority",
+        "textureRoles",
+        "appearanceSource"
+      ],
+      "properties": {
+        "submesh": {"type": "integer", "minimum": 0},
+        "p3MaterialName": {"$ref": "#/$defs/nonEmptyString"},
+        "targetMaterialName": {"$ref": "#/$defs/nonEmptyString"},
+        "semanticMaterialId": {"$ref": "#/$defs/atom"},
+        "surfaceIntent": {
+          "enum": [
+            "OPAQUE_SINGLE_SIDED",
+            "OPAQUE_TWO_SIDED",
+            "CUTOUT_TWO_SIDED",
+            "TRANSPARENT_TWO_SIDED"
+          ]
+        },
+        "cullAuthority": {
+          "enum": ["SOURCE_EXACT", "OFF_OR_EXPLICIT_DOUBLE_SIDED"]
+        },
+        "textureRoles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/textureRole"}
+        },
+        "appearanceSource": {"$ref": "#/$defs/appearanceSource"},
+        "appearanceEquivalenceGroup": {"$ref": "#/$defs/atom"}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "surfaceIntent": {"not": {"const": "OPAQUE_SINGLE_SIDED"}}
+            },
+            "required": ["surfaceIntent"]
+          },
+          "then": {
+            "properties": {
+              "cullAuthority": {"const": "OFF_OR_EXPLICIT_DOUBLE_SIDED"}
+            }
+          }
+        }
+      ]
+    },
+    "renderer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rendererId",
+        "sourceObjects",
+        "importedMeshName",
+        "expectedPositiveBoneCount",
+        "expectedClosureBoneCount",
+        "materialBindings"
+      ],
+      "properties": {
+        "rendererId": {"$ref": "#/$defs/atom"},
+        "sourceObjects": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/nonEmptyString"}
+        },
+        "importedMeshName": {"$ref": "#/$defs/nonEmptyString"},
+        "expectedPositiveBoneCount": {"type": "integer", "minimum": 1},
+        "expectedClosureBoneCount": {"type": "integer", "minimum": 1},
+        "materialBindings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/materialBinding"}
+        }
+      }
+    },
+    "runtimeParent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "coordinateAuthority",
+        "parentAnchor",
+        "makerParentAnchor",
+        "sourceAnchorName",
+        "sourceAnchorFullPath",
+        "sourceAnchorKind",
+        "payloadRootName",
+        "matrixConvention"
+      ],
+      "properties": {
+        "mode": {"const": "SOURCE_ANCHOR_INVERSE_BELOW_N_MOVE"},
+        "coordinateAuthority": {"const": "P3_ACCEPTED_SOURCE_ANCHOR_WORLD_INVERSE"},
+        "parentAnchor": {"$ref": "#/$defs/nonEmptyString"},
+        "makerParentAnchor": {"$ref": "#/$defs/nonEmptyString"},
+        "sourceAnchorName": {"$ref": "#/$defs/nonEmptyString"},
+        "sourceAnchorFullPath": {"$ref": "#/$defs/nonEmptyString"},
+        "sourceAnchorKind": {"enum": ["OBJECT", "BONE", "EMPTY"]},
+        "payloadRootName": {"const": "__kk_runtime_parent_rebase"},
+        "matrixConvention": {"const": "SB3_UNITY_ROW_MAJOR_M41_M42_M43"}
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sourceAuthorityId",
+        "route",
+        "gameCategory",
+        "slotSemantic",
+        "stateKind",
+        "rootMode",
+        "rootBone",
+        "rendererHostMatrixMode",
+        "outputMode",
+        "renderers",
+        "collection",
+        "outputStem",
+        "expectedMeshCount",
+        "expectedPositiveBoneCount",
+        "expectedClosureBoneCount"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/atom"},
+        "sourceAuthorityId": {"$ref": "#/$defs/atom"},
+        "route": {
+          "enum": [
+            "CLOTHES",
+            "ACCESSORY_CLOTHES",
+            "ACCESSORY_STATIC",
+            "ACCESSORY_RIGID_DYNAMIC",
+            "ACCESSORY_SKINNED_DYNAMIC",
+            "ACCESSORY_HAIR"
+          ]
+        },
+        "gameCategory": {
+          "enum": [
+            "co_top",
+            "co_bot",
+            "co_bra",
+            "co_shorts",
+            "co_gloves",
+            "co_panst",
+            "co_socks",
+            "co_shoes",
+            "ao_hair",
+            "ao_head",
+            "ao_face",
+            "ao_neck",
+            "ao_body",
+            "ao_waist",
+            "ao_leg",
+            "ao_arm",
+            "ao_hand",
+            "ao_kokan"
+          ]
+        },
+        "slotSemantic": {
+          "enum": [
+            "FULL_UPPER_OUTFIT",
+            "TIGHT_PANTS",
+            "SKIRT_OR_BOTTOM",
+            "BRA",
+            "UNDERWEAR",
+            "GLOVES",
+            "PANTYHOSE",
+            "SOCKS",
+            "SHOES",
+            "ACCESSORY"
+          ]
+        },
+        "stateKind": {"enum": ["SINGLE", "NORMAL", "HALF_OFF"]},
+        "stateGroupId": {"$ref": "#/$defs/atom"},
+        "rootMode": {"enum": ["CF_J_ROOT", "LOCAL_ROOT"]},
+        "rootBone": {"$ref": "#/$defs/nonEmptyString"},
+        "renameRootTo": {"$ref": "#/$defs/nonEmptyString"},
+        "frameHierarchyRoot": {"$ref": "#/$defs/nonEmptyString"},
+        "rendererHostMatrixMode": {"enum": ["MATCH_ARMATURE_WORLD", "IDENTITY"]},
+        "outputMode": {"enum": ["JOINED_CLOTHES", "PER_SOURCE_RENDERER"]},
+        "includeLocalRootSubtree": {"type": "boolean"},
+        "includePositiveAuxiliarySubtrees": {"type": "boolean"},
+        "runtimeParent": {"$ref": "#/$defs/runtimeParent"},
+        "renderers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/renderer"}
+        },
+        "collection": {"$ref": "#/$defs/nonEmptyString"},
+        "outputStem": {"$ref": "#/$defs/nonEmptyString"},
+        "expectedMeshCount": {"type": "integer", "minimum": 1},
+        "expectedPositiveBoneCount": {"type": "integer", "minimum": 1},
+        "expectedClosureBoneCount": {"type": "integer", "minimum": 1}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"route": {"enum": ["CLOTHES", "ACCESSORY_CLOTHES"]}},
+            "required": ["route"]
+          },
+          "then": {
+            "properties": {
+              "rootMode": {"const": "CF_J_ROOT"},
+              "rootBone": {"const": "cf_j_root"},
+              "rendererHostMatrixMode": {"const": "MATCH_ARMATURE_WORLD"},
+              "outputMode": {"const": "JOINED_CLOTHES"},
+              "runtimeParent": false
+            }
+          },
+          "else": {
+            "required": ["runtimeParent"],
+            "properties": {
+              "rootMode": {"const": "LOCAL_ROOT"},
+              "rendererHostMatrixMode": {"const": "IDENTITY"},
+              "outputMode": {"const": "PER_SOURCE_RENDERER"}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"route": {"const": "CLOTHES"}},
+            "required": ["route"]
+          },
+          "then": {
+            "properties": {
+              "gameCategory": {
+                "enum": [
+                  "co_top",
+                  "co_bot",
+                  "co_bra",
+                  "co_shorts",
+                  "co_gloves",
+                  "co_panst",
+                  "co_socks",
+                  "co_shoes"
+                ]
+              },
+              "slotSemantic": {
+                "enum": [
+                  "FULL_UPPER_OUTFIT",
+                  "TIGHT_PANTS",
+                  "SKIRT_OR_BOTTOM",
+                  "BRA",
+                  "UNDERWEAR",
+                  "GLOVES",
+                  "PANTYHOSE",
+                  "SOCKS",
+                  "SHOES"
+                ]
+              },
+              "renderers": {
+                "minItems": 1,
+                "maxItems": 1,
+                "items": {
+                  "allOf": [
+                    {"$ref": "#/$defs/renderer"},
+                    {"properties": {"importedMeshName": {"const": "M_Body"}}}
+                  ]
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "gameCategory": {
+                "enum": [
+                  "ao_hair",
+                  "ao_head",
+                  "ao_face",
+                  "ao_neck",
+                  "ao_body",
+                  "ao_waist",
+                  "ao_leg",
+                  "ao_arm",
+                  "ao_hand",
+                  "ao_kokan"
+                ]
+              },
+              "slotSemantic": {"const": "ACCESSORY"}
+            }
+          }
+        }
+      ]
+    },
+    "rendererPair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["normalRendererId", "halfOffRendererId"],
+      "properties": {
+        "normalRendererId": {"$ref": "#/$defs/atom"},
+        "halfOffRendererId": {"$ref": "#/$defs/atom"}
+      }
+    },
+    "independentP3AcceptanceDescriptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "status"],
+      "properties": {
+        "path": {"$ref": "#/$defs/nonEmptyString"},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "status": {"const": "EXPLICIT_INDEPENDENT_ACCEPTED_P3"}
+      }
+    },
+    "stateGroup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "gameCategory",
+        "slotSemantic",
+        "mode",
+        "normalSlotId",
+        "halfOffSlotId",
+        "halfOffRigImportAllowed",
+        "halfOffWeightPolicy",
+        "rendererPairs"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/atom"},
+        "gameCategory": {
+          "enum": [
+            "co_top",
+            "co_bot",
+            "co_bra",
+            "co_shorts",
+            "co_gloves",
+            "co_panst",
+            "co_socks",
+            "co_shoes"
+          ]
+        },
+        "slotSemantic": {
+          "enum": [
+            "FULL_UPPER_OUTFIT",
+            "TIGHT_PANTS",
+            "SKIRT_OR_BOTTOM",
+            "BRA",
+            "UNDERWEAR",
+            "GLOVES",
+            "PANTYHOSE",
+            "SOCKS",
+            "SHOES"
+          ]
+        },
+        "mode": {"const": "ONE_RIG_FROM_REND_NORMAL01"},
+        "normalSlotId": {"$ref": "#/$defs/atom"},
+        "halfOffSlotId": {"$ref": "#/$defs/atom"},
+        "halfOffRigImportAllowed": {"const": false},
+        "halfOffWeightPolicy": {
+          "enum": [
+            "DEFAULT_REUSE_FULL_STATE_UNMODIFIED",
+            "EXPLICIT_INDEPENDENT_ACCEPTED_P3"
+          ]
+        },
+        "rendererPairs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/rendererPair"}
+        },
+        "independentP3Acceptance": {"$ref": "#/$defs/independentP3AcceptanceDescriptor"}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "halfOffWeightPolicy": {"const": "EXPLICIT_INDEPENDENT_ACCEPTED_P3"}
+            },
+            "required": ["halfOffWeightPolicy"]
+          },
+          "then": {"required": ["independentP3Acceptance"]},
+          "else": {
+            "properties": {"independentP3Acceptance": false}
+          }
+        }
+      ]
+    },
+    "excludedCollection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceAuthorityId", "collection", "reason"],
+      "properties": {
+        "sourceAuthorityId": {"$ref": "#/$defs/atom"},
+        "collection": {"$ref": "#/$defs/nonEmptyString"},
+        "reason": {"$ref": "#/$defs/nonEmptyString"}
+      }
+    }
+  }
+}

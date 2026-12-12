@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-tutorial-job.schema.v2",
+  "title": "KKLive tutorial-faithful multi-renderer P4.1/P4.2 job",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema", "stage", "executionPolicy", "producer", "unityProducerAllowed",
+    "sb3UtilityScriptExe", "tutorialSourcePluginDll", "templateClonePluginDll", "lifecyclePluginDll",
+    "donorBundle", "emptyTemplate", "fbxInputs", "lifecyclePlanTsv", "sha256",
+    "outputRoot", "outputStem", "slot", "textures", "normalApplication", "lifecycle",
+    "expected", "allowedWarnings", "packageAllowed", "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p4-tutorial-job.v2"},
+    "stage": {"const": "P4.1/P4.2"},
+    "executionPolicy": {"const": "BUILD_NEW_VERSION"},
+    "producer": {"const": "SB3UtilityScript.exe"},
+    "unityProducerAllowed": {"const": false},
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false},
+    "outputStem": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+    "fbxInputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "path", "sha256"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[A-Fa-f0-9]{64}$"}
+        }
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "gameCategory", "categoryNo", "templateRootName", "donorRootComponentIndex",
+        "targetRootComponentIndex", "donorRigFrameName", "importedRigFrameIndex",
+        "rigFbxInput", "rendererMappings", "donorRendererNames", "templateMaterialName",
+        "mainTexSlotIndex"
+      ],
+      "properties": {
+        "gameCategory": {"enum": ["co_top", "co_bot", "co_bra", "co_shorts", "co_gloves", "co_panst", "co_socks", "co_shoes"]},
+        "categoryNo": {"enum": [105, 106, 107, 108, 109, 110, 111, 112]},
+        "donorRigFrameName": {"const": "cf_j_root"},
+        "rigFbxInput": {"type": "string", "minLength": 1},
+        "donorRendererNames": {
+          "type": "array", "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "rendererMappings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "stateField", "fbxInput", "importedMeshIndex", "targetFramePath",
+              "targetRendererName", "expectedSubmeshCount", "submeshMaterials"
+            ],
+            "properties": {
+              "stateField": {"enum": ["rendNormal01", "rendNormal02", "rendAlpha01", "rendAlpha02"]},
+              "fbxInput": {"type": "string", "minLength": 1},
+              "importedMeshIndex": {"type": "integer", "minimum": 0},
+              "targetFramePath": {"type": "string", "minLength": 1},
+              "targetRendererName": {"type": "string", "minLength": 1},
+              "expectedSubmeshCount": {"type": "integer", "minimum": 1},
+              "submeshMaterials": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["submesh", "materialName", "textureAssetName"],
+                  "properties": {
+                    "submesh": {"type": "integer", "minimum": 0},
+                    "materialName": {"type": "string", "minLength": 1},
+                    "textureAssetName": {"type": "string", "minLength": 1}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "textures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["fbxInput", "importedTextureIndex", "fileName", "assetName"],
+        "properties": {
+          "fbxInput": {"type": "string", "minLength": 1},
+          "importedTextureIndex": {"type": "integer", "minimum": 0},
+          "fileName": {"type": "string", "minLength": 1},
+          "assetName": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "normalApplication": {
+      "type": "object",
+      "required": ["calculateNormals", "calculateTangents", "threshold"],
+      "properties": {
+        "calculateNormals": {"const": true},
+        "calculateTangents": {"const": true},
+        "threshold": {"const": -1}
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {"mode": {"const": "CLOTHES"}}
+    },
+    "expected": {
+      "type": "object",
+      "required": ["templateRendererCount", "rendererCount", "totalSubmeshCount"],
+      "properties": {
+        "templateRendererCount": {"type": "integer", "minimum": 1},
+        "rendererCount": {"type": "integer", "minimum": 1},
+        "totalSubmeshCount": {"type": "integer", "minimum": 1}
+      }
+    },
+    "allowedWarnings": {"type": "object"},
+    "sha256": {"type": "object"}
+  }
+}

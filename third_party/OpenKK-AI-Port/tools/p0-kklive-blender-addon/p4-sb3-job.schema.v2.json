@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-sb3-job.v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "version",
+    "stage",
+    "executionPolicy",
+    "producer",
+    "unityProducerAllowed",
+    "requiredPose",
+    "fbxAxisBoundary",
+    "fbxBakeSpaceTransform",
+    "sb3UtilityScriptExe",
+    "p4BuildAuthority",
+    "buildScript",
+    "targetUnity3d",
+    "fbxInputs",
+    "slotOwners",
+    "rendererProbe",
+    "expected",
+    "output",
+    "packageAllowed",
+    "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p4-sb3-job.v2"},
+    "version": {"type": "string", "minLength": 1},
+    "stage": {"const": "P4"},
+    "executionPolicy": {"enum": ["BUILD_NEW_VERSION", "READ_EXISTING_ACCEPTED_RESULT_ONLY"]},
+    "producer": {"const": "SB3UtilityScript.exe"},
+    "unityProducerAllowed": {"const": false},
+    "requiredPose": {"const": "CANONICAL_T_POSE"},
+    "fbxAxisBoundary": {"const": "BAKE_SPACE_TRANSFORM_ONCE"},
+    "fbxBakeSpaceTransform": {"const": true},
+    "sb3UtilityScriptExe": {"type": "string", "minLength": 1},
+    "p4BuildAuthority": {"type": "string", "minLength": 1},
+    "buildScript": {"type": "string", "minLength": 1},
+    "targetUnity3d": {"type": "string", "minLength": 1},
+    "fbxInputs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "slotOwners": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "semanticId",
+          "displayName",
+          "gameCategory",
+          "categoryNo",
+          "rootName",
+          "fbxInput",
+          "categoryTemplateAuthority",
+          "rendererNames"
+        ],
+        "properties": {
+          "semanticId": {"type": "string", "minLength": 1},
+          "displayName": {"type": "string", "minLength": 1},
+          "gameCategory": {
+            "enum": ["co_top", "co_bot", "co_bra", "co_shorts", "co_gloves", "co_panst", "co_socks", "co_shoes"]
+          },
+          "categoryNo": {"enum": [105, 106, 107, 108, 109, 110, 111, 112]},
+          "rootName": {"type": "string", "minLength": 1},
+          "fbxInput": {"type": "string", "minLength": 1},
+          "categoryTemplateAuthority": {"type": "string", "minLength": 1},
+          "rendererNames": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "rendererProbe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pluginDll", "rootNames"],
+      "properties": {
+        "pluginDll": {"type": "string", "minLength": 1},
+        "rootNames": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "expected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rendererCount",
+        "rootBoneName",
+        "missingBoneCount",
+        "rootBoneMismatchCount",
+        "forbiddenBoneNameTokens",
+        "maxFrameRotationDeviation",
+        "maxFrameScaleDeviation"
+      ],
+      "properties": {
+        "rendererCount": {"type": "integer", "minimum": 1},
+        "rootBoneName": {"const": "cf_j_root"},
+        "missingBoneCount": {"const": 0},
+        "rootBoneMismatchCount": {"const": 0},
+        "forbiddenBoneNameTokens": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "maxFrameRotationDeviation": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.01},
+        "maxFrameScaleDeviation": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.01}
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["buildLog", "probeScript", "probeLog", "rendererReport", "summaryJson"],
+      "properties": {
+        "buildLog": {"type": "string", "minLength": 1},
+        "probeScript": {"type": "string", "minLength": 1},
+        "probeLog": {"type": "string", "minLength": 1},
+        "rendererReport": {"type": "string", "minLength": 1},
+        "summaryJson": {"type": "string", "minLength": 1}
+      }
+    },
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false}
+  }
+}

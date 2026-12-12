@@ -1,0 +1,13 @@
+{
+  "schema": "kkchara.p3-to-zipmod-fast-pipeline-job.v1",
+  "execution": {
+    "operation": "INDEX_INITIALIZE",
+    "deploy": false
+  },
+  "paths": {
+    "modsRoot": "C:/ABSOLUTE/PATH/TO/GAME/mods",
+    "outputDirectory": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/index-receipt",
+    "cacheRoot": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/cache",
+    "indexPath": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/index.sqlite3"
+  }
+}

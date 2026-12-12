@@ -1,0 +1,35 @@
+using System;
+using System.IO;
+using System.Reflection;
+using UnityEngine;
+
+// Loaded by the existing C# Script Loader; does not create another BepInEx plugin.
+public static class KKLiveMakerBootstrapV0190R002
+{
+    private static GameObject host;
+    public static void Main()
+    {
+        if (!string.Equals(BepInEx.Paths.ProcessName, "Koikatu", StringComparison.OrdinalIgnoreCase)) return;
+        foreach (var component in UnityEngine.Object.FindObjectsOfType<MonoBehaviour>())
+        {
+            if (component == null || component.GetType().FullName != "KKChara.BepInEx.LiveMakerControl") continue;
+            var identity = component.GetType().Assembly.GetName();
+            if (identity.Name != "KKChara.LiveMakerControl") return; // A core plugin owns this component.
+            if (identity.Version.ToString() == "0.19.0.2") { host = component.gameObject; return; }
+            // An explicitly installed new sidecar version replaces the old one; OnDestroy restores its previews.
+            UnityEngine.Object.DestroyImmediate(component.gameObject);
+        }
+        var path = Path.Combine(BepInEx.Paths.GameRootPath,
+            "UserData/KKChara/services/maker/0.19.0.2/KKChara.LiveMakerControl.dll");
+        var assembly = Assembly.Load(File.ReadAllBytes(path));
+        host = new GameObject("KKLive Maker background control");
+        host.AddComponent(assembly.GetType("KKChara.BepInEx.LiveMakerControl", true));
+    }
+    public static void Unload()
+    {
+        // Script Loader recompiles all scripts when ANY script changes. The byte-loaded service
+        // has no dependency on this bootstrap assembly and must survive those recompilations.
+        // Main above owns deliberate version changes. Removing the bootstrap takes effect at restart.
+        host = null;
+    }
+}

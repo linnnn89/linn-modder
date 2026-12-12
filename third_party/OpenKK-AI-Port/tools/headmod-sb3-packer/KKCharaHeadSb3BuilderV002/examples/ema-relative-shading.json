@@ -1,0 +1,14 @@
+{
+  "schema": "kkchara.head-relative-shading.v1",
+  "name": "Ema deployed v1.0.4 relative-shading repair replay",
+  "sourceBundle": "<OPENKK_ROOT>\\artifacts\\sakuraba-ema-koikatu-port\\37-headmod-blendshape-normals-20260907-v001\\source.unity3d",
+  "outputDirectory": "<OPENKK_ROOT>\\artifacts\\sakuraba-ema-koikatu-port\\42-head-builder-followup-20260907-v001\\normals-v001",
+  "outputBundleName": "sakurabaema_head_h19_v001.unity3d",
+  "meshNames": [
+    "Face",
+    "mayuge"
+  ],
+  "sb3Root": "<OPENKK_ROOT>\\toolchain\\source\\KoikatsuModdingTools\\Tools\\SB3UGS",
+  "readerPython": "<USER_HOME>/AppData/Local/Programs/Python/Python312/python.exe",
+  "bundleDirectory": "abdata/chara/openkk"
+}

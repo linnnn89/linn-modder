@@ -1,0 +1,100 @@
+{
+  "schema": "kkchara.p3-to-zipmod-fast-pipeline-job.v1",
+  "execution": {
+    "operation": "BUILD",
+    "deploy": false,
+    "maxSeconds": 120,
+    "unityAllowedDiagnostics": [],
+    "unityTimeoutSeconds": 900,
+    "zipTimestamp": [2026, 1, 1, 0, 0, 0]
+  },
+  "paths": {
+    "modsRoot": "C:/ABSOLUTE/PATH/TO/GAME/mods",
+    "outputDirectory": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/build-output",
+    "cacheRoot": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/cache",
+    "indexPath": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/index.sqlite3"
+  },
+  "tools": {
+    "blenderExe": "<BLENDER_EXE>",
+    "sb3UtilityScriptExe": "<OPENKK_ROOT>/toolchain/portable-tools/SB3UGS/SB3UtilityScript.exe",
+    "unityExe": "<UNITY56_DIR>",
+    "unityProject": "tools/clothing-sb3-packer/fast_pipeline_r048/unity-project"
+  },
+  "identity": {
+    "author": "replace_author",
+    "character": "replace_character",
+    "version": "replace_version",
+    "description": "replace_description",
+    "preview": {
+      "path": "E:/ABSOLUTE/PATH/TO/preview.png",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "allocation": {
+    "minimumListId": 900000
+  },
+  "slots": [
+    {
+      "id": "replace_with_safe_slot_id",
+      "route": "CLOTHING",
+      "p3Authority": {
+        "status": "REQUIRES_BATCH_EXPORT",
+        "sourceBlend": {
+          "path": "E:/ABSOLUTE/PATH/TO/frozen-accepted-p3.blend",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "sourceAuthority": {
+          "path": "E:/ABSOLUTE/PATH/TO/p3-source-authority.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "jobSeed": {
+          "path": "E:/ABSOLUTE/PATH/TO/p3-export-job-seed.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "slotId": "replace_with_exact_slot_id_in_p3_seed",
+        "objects": [
+          "replace_with_exact_frozen_blend_object_name"
+        ]
+      },
+      "states": {
+        "normal": {
+          "rootName": "replace_normal_state_root",
+          "rigAuthority": "replace_sole_runtime_rig_authority"
+        },
+        "half": {
+          "rootName": "replace_half_state_root",
+          "rigAuthority": "replace_sole_runtime_rig_authority"
+        }
+      },
+      "runtime": {
+        "parent": "replace_with_exact_maker_parent",
+        "rootPolicy": "replace_with_exact_p5_root_policy",
+        "implantCount": 0,
+        "dynamicBoneCount": 0
+      },
+      "exactMaterial": {
+        "mode": "FULL_EXACT_V003_R006_R007",
+        "jobSeed": {
+          "path": "E:/ABSOLUTE/PATH/TO/exact-material-job-seed.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "maker": {
+        "category": 57,
+        "kind": 0,
+        "name": "replace_maker_display_name",
+        "mainAB": "chara/clothes/replace_with_safe_unique_bundle.unity3d",
+        "mainData": "replace_root_asset_name",
+        "listZipPath": "abdata/list/characustom/replace_with_safe_unique_list.csv"
+      },
+      "p4JobSeed": {
+        "path": "E:/ABSOLUTE/PATH/TO/p4-job-seed.json",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "p5JobSeed": {
+        "path": "E:/ABSOLUTE/PATH/TO/p5-job-seed.json",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

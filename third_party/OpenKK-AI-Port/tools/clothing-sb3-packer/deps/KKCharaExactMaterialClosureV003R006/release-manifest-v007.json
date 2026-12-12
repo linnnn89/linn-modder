@@ -1,0 +1,85 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006R007",
+  "compatibilityRelease": "KKCharaExactMaterialClosureV003R006R007",
+  "status": "READY_POST_COMPONENT_DIAGNOSTICS_AUTHORITY_NOT_PRODUCTION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r007.py",
+  "predecessorEntryUnchanged": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r006.py",
+  "jobSchemaExtension": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.r006r007-extension.json",
+  "authorityContract": {
+    "componentAuthoritySchema": "kkchara.unity.p5-native-component-output-authority.v5",
+    "diagnosticSeedSchema": "kkchara.p5-post-component-diagnostics-authority.v1",
+    "diagnosticSeedStatus": "READY_P5_POST_COMPONENT_DIAGNOSTICS_AUTHORITY_V001_NOT_P5_ACCEPTANCE",
+    "clothingSchedule": "copy=0,stage=0,bind=1x,cleanup=2x,audit=1x",
+    "accessoryRouteUnchanged": "ACCESSORY_V014_PREHYDRATE_V004_WITH_EMPTY_DIAGNOSTICS",
+    "historicalPathIdInputAccepted": false,
+    "unclassifiedDiagnosticAccepted": false
+  },
+  "files": [
+    {
+      "role": "postComponentDiagnosticsRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r007.py",
+      "bytes": 19045,
+      "sha256": "1CE82F5DA6F45C738BA8FEB3F38714B631056A8375AEFFC3B52A14C23C937477"
+    },
+    {
+      "role": "jobSchemaExtension",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.r006r007-extension.json",
+      "bytes": 1305,
+      "sha256": "433DF7DAACBE0D0A12D57144D4778AB10B8AEF4B783EF70D9D52682815FE79C6"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006_r007.py",
+      "bytes": 7259,
+      "sha256": "4D3D3AAC12C43D2F4F9FD4B3B9838D0D972FA0C95F4E665E06EB7B9A295C9E9B"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README_R006_R007.md",
+      "bytes": 1178,
+      "sha256": "B20AB6C7C7F43AB6EC74B4BD3BCAE3B5448AD329434EE626A273B1DEE0A19FD4"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "pinnedR006R006Predecessor",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r006.py",
+      "bytes": 19048,
+      "sha256": "61A5E75CAB8782479640062A1AB7992D31D542BA2B89B6CDFF4B26C417CE61E8"
+    },
+    {
+      "role": "postComponentDiagnosticsProducer",
+      "path": "<OPENKK_ROOT>\\toolchain\\KKCharaP5PostComponentDiagnosticsV001\\produce_p5_post_component_diagnostics_v001.py",
+      "bytes": 18298,
+      "sha256": "9FEEECEAF42D8B5F1CA48FCD6594CC4F2D0BAA9F3F108F1382F2FA11634A0EC2"
+    },
+    {
+      "role": "postComponentDiagnosticsReleaseManifest",
+      "path": "<OPENKK_ROOT>\\toolchain\\KKCharaP5PostComponentDiagnosticsV001\\release-manifest-v001.json",
+      "bytes": 5001,
+      "sha256": "10E55992AEB025952D5EA58D829634E2630A9F0B50B2CEA7FC3272B0ED2101C5"
+    }
+  ],
+  "verification": {
+    "pythonCompile": "PASS",
+    "focusedTests": "6 passed",
+    "realDiagnosticSeedFixtureCount": 27,
+    "oldPathIdNegative": "PASS",
+    "componentCountTamperNegative": "PASS",
+    "bundleIdentityTamperNegative": "PASS",
+    "unityExecuted": false,
+    "p5Executed": false,
+    "packageExecuted": false,
+    "deploymentExecuted": false
+  },
+  "boundaries": [
+    "R006R007 changes only P5 clothing diagnostic-authority validation and schedule binding.",
+    "R006R006 material, shader, texture, fingerprint, Cull, renderer and accessory hydration behavior is reused unchanged.",
+    "No P4/P5 geometry, scale, weight, bindpose, runtime parent, package or deployment data is modified."
+  ]
+}

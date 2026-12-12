@@ -1,0 +1,189 @@
+{
+  "schema": "kkchara.p3-to-zipmod-fast-pipeline-dependency-manifest.v1",
+  "status": "PINNED_FAST_PIPELINE_RUNTIME_DEPENDENCIES_V001",
+  "dependencies": [
+    {
+      "id": "p4.clothing.core",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/tutorial_clothing_v010.py",
+      "sha256": "91FEBA28B6A74D117235376938FEF401C3D4110F97442A172DFF4144F7B53F4E",
+      "bytes": 116637
+    },
+    {
+      "id": "p4.clothing.entry",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/run_p4_tutorial_v010.py",
+      "sha256": "AF02C1E8539BE3E1E88C0CA88D3BDBAF5B9F671DC6C21D9629320E0D2C00ECCF",
+      "bytes": 2265
+    },
+    {
+      "id": "p4.clothing.identity",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/release_identity_v010.py",
+      "sha256": "22F0CF90A4689BE9ECBCAAAA8A707A7E25612E7795BD87D960A5991B4932BC62",
+      "bytes": 8396
+    },
+    {
+      "id": "p4.clothing.state-authority",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/state_authority_v010.py",
+      "sha256": "D9DF4B101DCDCF10B9646B67C97702D07146E40782E88D31E4A3B2EC0A8B57AB",
+      "bytes": 43287
+    },
+    {
+      "id": "p4.clothing.r002",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/run_p4_tutorial_v010_r002.py",
+      "sha256": "E6AC772AF9A71FCA0E230FEAF7641ED689D7BC5FA34153DE0557A018C1047A2C",
+      "bytes": 20555
+    },
+    {
+      "id": "p4.clothing.r002-test",
+      "role": "generator-release-closure",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/test_run_p4_tutorial_v010_r002.py",
+      "sha256": "A2F18329076FBBF742B965785FC9C345BD225677D305AF41BB72FB8A1A4FCE4C",
+      "bytes": 6949
+    },
+    {
+      "id": "p4.clothing.r003",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/run_p4_tutorial_v010_r003.py",
+      "sha256": "9F172688369C627C0B1BE74415451B9C5CAE3F4255DBC1CC1D37D5E79D6C54B3",
+      "bytes": 22208
+    },
+    {
+      "id": "p4.clothing.r003-test",
+      "role": "generator-release-closure",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/test_run_p4_tutorial_v010_r003.py",
+      "sha256": "17AC51BD843139A13C318F5CAFA3692C461FF80160D0B3D7C31497BB79F1FCAB",
+      "bytes": 17688
+    },
+    {
+      "id": "p4.clothing.state-material",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/state_material_handoff_v010_r003.py",
+      "sha256": "F5346EDA68E4A179D53704054683636F00CCA083F4B3ADA3C8237BE4E811925C",
+      "bytes": 12649
+    },
+    {
+      "id": "p4.clothing.semantic-texture",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/semantic_texture_import_v010_r003.py",
+      "sha256": "73CDD9ED680DD5FA26FC9D7A7886373D403E7E7B89AF11692D8D01B340814E5D",
+      "bytes": 17654
+    },
+    {
+      "id": "p4.clothing.r004",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/run_p4_tutorial_v010_r004.py",
+      "sha256": "FF65D7534F144B9C102ED0E36CE8D89DCD4ECBA8507BA0D91D72F244C09F1744",
+      "bytes": 17684
+    },
+    {
+      "id": "p4.clothing.r004-test",
+      "role": "generator-release-closure",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/test_run_p4_tutorial_v010_r004.py",
+      "sha256": "AD0C1451B1D0C8FA669AAF663DFFAF6E0A0C68E180909B229AED495FDAAB9447",
+      "bytes": 11796
+    },
+    {
+      "id": "p4.clothing.state-host-map",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010/state_host_and_rig_map_v010_r004.py",
+      "sha256": "F3734770BD6BE9E76195829F91F60E3A16E95003C824878D34CFD6DED002E748",
+      "bytes": 7635
+    },
+    {
+      "id": "p4.accessory.core",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014/runtime_parent_contract_v014.py",
+      "sha256": "213A85CBDB2D1D87A44E6CB7C0078BCDCEA973EA2822214E3C3B58BF85D89616",
+      "bytes": 34167
+    },
+    {
+      "id": "p4.accessory.r005",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014/runtime_parent_contract_v014_r005.py",
+      "sha256": "88343F4EAD84830F8184C84855FEF2D9C0F93A0877BFDFC71937232E7D349624",
+      "bytes": 26273
+    },
+    {
+      "id": "p4.accessory.r005-test",
+      "role": "generator-release-closure",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014/test_runtime_parent_contract_v014_r005.py",
+      "sha256": "5CF23AF3A8BA86660834B5C9EBE21EB925A35F3459130A4E4637E773A3382967",
+      "bytes": 5406
+    },
+    {
+      "id": "p4.accessory.r006",
+      "role": "generator",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014/runtime_parent_contract_v014_r006.py",
+      "sha256": "06A1FD1C06B65255C49C1B6FEBE54D807F2CAAAFCF132C55AE70C1D6887AE6CE",
+      "bytes": 28375
+    },
+    {
+      "id": "p4.accessory.r006-test",
+      "role": "generator-release-closure",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaAccessoryRuntimeV014/test_runtime_parent_contract_v014_r006.py",
+      "sha256": "7EBC75C1013D7F8417525FBCFCF42D54E27038249C81A51BBD5B06F5EFA900FF",
+      "bytes": 13289
+    },
+    {
+      "id": "p4.accessory.legacy-package",
+      "role": "generator",
+      "path": "tools/p0-kklive-blender-addon/__init__.py",
+      "sha256": "69C4FCFA747C46B771105E4C221E1D3E24B25232D45C1A496E4DC05444FBC0AD",
+      "bytes": 38
+    },
+    {
+      "id": "p4.accessory.legacy-init",
+      "role": "generator",
+      "path": "tools/p0-kklive-blender-addon/__init__.py",
+      "sha256": "606D2C9B87AE145ED2FCB69F17990DDF5D232322A47F6B83C87761CD23315EE7",
+      "bytes": 631
+    },
+    {
+      "id": "p4.accessory.legacy-core",
+      "role": "generator",
+      "path": "tools/p0-kklive-blender-addon/tutorial_accessory.py",
+      "sha256": "2995CBA5E3ABF5BA3461C7A5F69F568BFA775DDA6627E79C8705E05A8177C23F",
+      "bytes": 66483
+    },
+    {
+      "id": "p4.accessory.legacy-clothing",
+      "role": "generator",
+      "path": "tools/p0-kklive-blender-addon/tutorial_clothing.py",
+      "sha256": "434AFA56A78A2D59FAB045839A7EBFDA837A2D5A3EC3E65DDA85E1C9AF15E69F",
+      "bytes": 81209
+    },
+    {
+      "id": "p3.release-manifest-r005",
+      "role": "producer-release",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004/release-manifest-v005.json",
+      "sha256": "392ECE4960918DB71055AD12DA19347FABC0FFB65D48FE5F3EFFE7AF13D2170A",
+      "bytes": 4307
+    },
+    {
+      "id": "p3.release-attestation-r005",
+      "role": "producer-release",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004/release-attestation-v005.json",
+      "sha256": "D3BCD078B9D5689501C9CB0F3BACDD44162AFC0D5ECF2C8603C84DE32B4DB42C",
+      "bytes": 3255
+    },
+    {
+      "id": "p3.release-manifest-r006",
+      "role": "producer-release",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004/release-manifest-v006.json",
+      "sha256": "DE2587DD49044B957BA74EC72DA524E517B13F227311CCBD0D1F3C4790786F60",
+      "bytes": 3607
+    },
+    {
+      "id": "p3.release-attestation-r006",
+      "role": "producer-release",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004/release-attestation-v006.json",
+      "sha256": "F46B7723C833F68018E4FD184403711AFD14DF65363A6C341EF5775A99B83A32",
+      "bytes": 2094
+    }
+  ],
+  "note": "Desensitized source-only dependency manifest; compiled .dll/.unity3d runtime pins are built locally per QUICKSTART.md and ASSETS_CHECKLIST.md."
+}

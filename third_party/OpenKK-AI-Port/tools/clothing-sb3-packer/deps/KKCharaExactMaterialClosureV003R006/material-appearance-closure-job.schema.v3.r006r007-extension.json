@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.material-appearance-closure-job.schema.v3.r006r007-extension",
+  "title": "ExactMaterial R006R007 post-component diagnostic authority extension",
+  "type": "object",
+  "properties": {
+    "monoBehaviourHydrationAuthority": {
+      "oneOf": [
+        {"type": "object", "additionalProperties": false, "required": ["mode"], "properties": {"mode": {"const": "NONE"}}},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode", "pluginDll", "pluginDllSha256", "method"],
+          "properties": {
+            "mode": {"const": "ACCESSORY_V014_PREHYDRATE_V004"},
+            "pluginDll": {"type": "string", "minLength": 1},
+            "pluginDllSha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+            "method": {"const": "PrehydrateAccessoryMonoBehavioursV004"}
+          }
+        }
+      ]
+    },
+    "postComponentDiagnosticsAuthority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+        "bytes": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

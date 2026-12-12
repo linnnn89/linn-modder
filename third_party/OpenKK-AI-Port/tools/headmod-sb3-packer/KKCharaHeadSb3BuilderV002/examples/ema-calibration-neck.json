@@ -1,0 +1,50 @@
+{
+  "schema": "kkchara.head-calibration.v1",
+  "name": "Ema measured neck-gap response example",
+  "outputDirectory": "<OPENKK_ROOT>\\artifacts\\sakuraba-ema-koikatu-port\\42-head-builder-followup-20260907-v001\\calibration-v001",
+  "source": {
+    "headWidthM": 0.17691220343112946,
+    "headHeightM": 0.22042083740234375,
+    "headDepthM": 0.15486463904380798,
+    "totalHeightM": 1.5238709449768066,
+    "neckGapM": 0.08137774467468262,
+    "heightBasis": "shoe-ground-estimate"
+  },
+  "measurementDefinition": "Same T pose. Source Z and Unity Y vertical. Chin to bilateral upper-arm origin plane, normalized by current/source head height; not anatomical bone length.",
+  "metrics": [
+    {
+      "name": "neckGap",
+      "target": 0.08145026767871262,
+      "tolerance": 0.0001,
+      "unit": "m"
+    }
+  ],
+  "controls": [
+    {
+      "name": "neckLocalY",
+      "binding": {
+        "kind": "abmx",
+        "bone": "cf_j_neck",
+        "field": "position",
+        "axis": 1,
+        "boneLocation": 1
+      },
+      "value": 0.0,
+      "lower": -0.05,
+      "upper": 0.05
+    }
+  ],
+  "baseline": {
+    "neckGap": 0.06385236564853614
+  },
+  "samples": [
+    {
+      "control": "neckLocalY",
+      "value": 0.01,
+      "metrics": {
+        "neckGap": 0.07273238564853601
+      }
+    }
+  ],
+  "notes": "Real saved KKLive samples from stage 40. Bounds are this replay example only. No live sampling or apply occurs."
+}

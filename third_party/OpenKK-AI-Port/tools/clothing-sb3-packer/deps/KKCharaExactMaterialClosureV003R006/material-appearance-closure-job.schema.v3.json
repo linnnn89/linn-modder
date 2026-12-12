@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.material-appearance-closure-job.v3",
+  "type": "object",
+  "required": [
+    "schema",
+    "stage",
+    "sb3UtilityScriptExe",
+    "sb3UtilityScriptExeSha256",
+    "materialCopyPluginDll",
+    "materialCopyPluginDllSha256",
+    "appearancePluginDll",
+    "appearancePluginDllSha256",
+    "inputBundle",
+    "inputBundleSha256",
+    "inputAuthorityResult",
+    "inputAuthorityResultSha256",
+    "expectedInputAuthorityStatus",
+    "inputAuthorityBundlePathField",
+    "inputAuthorityBundleSha256Field",
+    "inputAuthorityMaterialClosureField",
+    "p3MaterialHandoff",
+    "p3MaterialHandoffSha256",
+    "expectedP3MaterialHandoffSchema",
+    "expectedP3MaterialHandoffStatus",
+    "p3SemanticBindings",
+    "outputBundle",
+    "evidenceRoot",
+    "sources",
+    "rendererMaterialMappings",
+    "expectedDiagnostics",
+    "packageAllowed",
+    "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.material-appearance-closure-job.v3"},
+    "stage": {"enum": ["P4_MATERIAL", "P5_MATERIAL_REPAIR"]},
+    "sb3UtilityScriptExe": {"$ref": "#/$defs/nonEmptyString"},
+    "sb3UtilityScriptExeSha256": {"$ref": "#/$defs/sha256"},
+    "materialCopyPluginDll": {"$ref": "#/$defs/nonEmptyString"},
+    "materialCopyPluginDllSha256": {"$ref": "#/$defs/sha256"},
+    "appearancePluginDll": {"$ref": "#/$defs/nonEmptyString"},
+    "appearancePluginDllSha256": {"$ref": "#/$defs/sha256"},
+    "inputBundle": {"$ref": "#/$defs/nonEmptyString"},
+    "inputBundleSha256": {"$ref": "#/$defs/sha256"},
+    "inputAuthorityResult": {"$ref": "#/$defs/nonEmptyString"},
+    "inputAuthorityResultSha256": {"$ref": "#/$defs/sha256"},
+    "expectedInputAuthorityStatus": {"$ref": "#/$defs/atom"},
+    "inputAuthorityBundlePathField": {"$ref": "#/$defs/atom"},
+    "inputAuthorityBundleSha256Field": {"$ref": "#/$defs/atom"},
+    "inputAuthorityMaterialClosureField": {"$ref": "#/$defs/atom"},
+    "p3MaterialHandoff": {"$ref": "#/$defs/nonEmptyString"},
+    "p3MaterialHandoffSha256": {"$ref": "#/$defs/sha256"},
+    "expectedP3MaterialHandoffSchema": {"$ref": "#/$defs/atom"},
+    "expectedP3MaterialHandoffStatus": {"$ref": "#/$defs/atom"},
+    "p3SemanticBindings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["semanticMaterialId", "p3Renderer", "p3SlotIndex", "p3Material"],
+        "properties": {
+          "semanticMaterialId": {"$ref": "#/$defs/atom"},
+          "p3Renderer": {"$ref": "#/$defs/atom"},
+          "p3SlotIndex": {"type": "integer", "minimum": 0},
+          "p3Material": {"$ref": "#/$defs/atom"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "outputBundle": {"$ref": "#/$defs/nonEmptyString"},
+    "evidenceRoot": {"$ref": "#/$defs/nonEmptyString"},
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sourceId", "sourceBundle", "sourceBundleSha256", "materials"],
+        "properties": {
+          "sourceId": {"$ref": "#/$defs/atom"},
+          "sourceBundle": {"$ref": "#/$defs/nonEmptyString"},
+          "sourceBundleSha256": {"$ref": "#/$defs/sha256"},
+          "materials": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "sourceMaterialName",
+                "sourceMaterialPathId",
+                "targetMaterialName",
+                "semanticMaterialId",
+                "fingerprintAlgorithm",
+                "nonTextureAppearanceFingerprint",
+                "fullAppearanceFingerprint",
+                "surfaceIntent",
+                "cullAuthority",
+                "cullProperty",
+                "cullExpectedValue",
+                "textureMode",
+                "textureOverrides",
+                "appearanceEquivalenceGroup"
+              ],
+              "properties": {
+                "sourceMaterialName": {"$ref": "#/$defs/atom"},
+                "sourceMaterialPathId": {"type": "integer", "not": {"const": 0}},
+                "targetMaterialName": {"$ref": "#/$defs/atom"},
+                "semanticMaterialId": {"$ref": "#/$defs/atom"},
+                "fingerprintAlgorithm": {"const": "KKLIVE_MATERIAL_CANONICAL_V003_SHA256"},
+                "nonTextureAppearanceFingerprint": {"$ref": "#/$defs/sha256"},
+                "fullAppearanceFingerprint": {"$ref": "#/$defs/sha256"},
+                "surfaceIntent": {
+                  "enum": [
+                    "OPAQUE_SINGLE_SIDED",
+                    "OPAQUE_TWO_SIDED",
+                    "CUTOUT_TWO_SIDED",
+                    "TRANSPARENT_TWO_SIDED"
+                  ]
+                },
+                "cullAuthority": {"enum": ["SOURCE_EXACT", "OFF_OR_EXPLICIT_DOUBLE_SIDED"]},
+                "cullProperty": {"type": "string"},
+                "cullExpectedValue": {"type": ["number", "null"]},
+                "textureMode": {"enum": ["SOURCE_EXACT", "DECLARED_OVERRIDES"]},
+                "textureOverrides": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["property", "targetTextureName"],
+                    "properties": {
+                      "property": {"$ref": "#/$defs/atom"},
+                      "targetTextureName": {"$ref": "#/$defs/atom"}
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "appearanceEquivalenceGroup": {"type": "string"}
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "rendererMaterialMappings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["rendererPath", "rendererKind", "materialSlots"],
+        "properties": {
+          "rendererPath": {"$ref": "#/$defs/atom"},
+          "rendererKind": {"enum": ["SkinnedMeshRenderer", "MeshRenderer"]},
+          "materialSlots": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["submesh", "materialName", "semanticMaterialId"],
+              "properties": {
+                "submesh": {"type": "integer", "minimum": 0},
+                "materialName": {"$ref": "#/$defs/atom"},
+                "semanticMaterialId": {"$ref": "#/$defs/atom"}
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "expectedDiagnostics": {
+      "type": "object",
+      "required": ["copy", "stage", "bind", "cleanup", "audit"],
+      "properties": {
+        "copy": {"$ref": "#/$defs/diagnosticArray"},
+        "stage": {"$ref": "#/$defs/diagnosticArray"},
+        "bind": {"$ref": "#/$defs/diagnosticArray"},
+        "cleanup": {"$ref": "#/$defs/diagnosticArray"},
+        "audit": {"$ref": "#/$defs/diagnosticArray"}
+      },
+      "additionalProperties": false
+    },
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false}
+  },
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1},
+    "atom": {"type": "string", "minLength": 1, "pattern": "^[^,;=|@\\t\\r\\n]+$"},
+    "sha256": {"type": "string", "pattern": "^[0-9A-Fa-f]{64}$"},
+    "diagnosticArray": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    }
+  },
+  "additionalProperties": false
+}

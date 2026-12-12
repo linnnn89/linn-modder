@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-category-template-authority.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "gameCategory",
+    "categoryNo",
+    "templateKind",
+    "sourceBundle",
+    "sourceRootName",
+    "requiredSystemNodes",
+    "payloadReuseAllowed",
+    "pathIdReuseAllowed",
+    "status"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p4-category-template-authority.v1"},
+    "gameCategory": {
+      "enum": ["co_top", "co_bot", "co_bra", "co_shorts", "co_gloves", "co_panst", "co_socks", "co_shoes"]
+    },
+    "categoryNo": {"enum": [105, 106, 107, 108, 109, 110, 111, 112]},
+    "templateKind": {"const": "SAME_CATEGORY_STRUCTURE_ONLY"},
+    "sourceBundle": {"type": "string", "minLength": 1},
+    "sourceRootName": {"type": "string", "minLength": 1},
+    "requiredSystemNodes": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "payloadReuseAllowed": {"const": false},
+    "pathIdReuseAllowed": {"const": false},
+    "status": {"const": "PASS_P4_SAME_CATEGORY_TEMPLATE_AUTHORITY"}
+  }
+}

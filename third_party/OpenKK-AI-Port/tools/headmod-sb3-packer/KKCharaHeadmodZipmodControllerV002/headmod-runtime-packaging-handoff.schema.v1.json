@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.kkchara/schemas/headmod-runtime-packaging-handoff.v1.json",
+  "title": "Qualified Headmod runtime packaging handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "status", "candidate", "rendererPlanAudit",
+    "expressionAbiAudit", "eyeLayerAudit", "headTypeList",
+    "packageAllowed", "deployAllowed", "runtimeProven", "visualAccepted"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.headmod-runtime-packaging-handoff.v1"},
+    "status": {"const": "PASS_HEADMOD_RUNTIME_PACKAGING_HANDOFF_NOT_PACKAGED_NOT_DEPLOYED"},
+    "candidate": {"$ref": "#/$defs/pin"},
+    "rendererPlanAudit": {"$ref": "#/$defs/passPin"},
+    "expressionAbiAudit": {"$ref": "#/$defs/passPin"},
+    "eyeLayerAudit": {"$ref": "#/$defs/passPin"},
+    "headTypeList": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "MainData", "ShapeAnime", "MatData", "MainTex", "ColorMaskTex",
+        "assetProbes"
+      ],
+      "properties": {
+        "MainData": {"const": "p_cf_head_00"},
+        "ShapeAnime": {"type": "string", "minLength": 1},
+        "MatData": {"type": "string", "minLength": 1},
+        "MainTex": {"type": "string", "minLength": 1},
+        "ColorMaskTex": {"type": "string", "minLength": 1},
+        "assetProbes": {
+          "type": "array",
+          "minItems": 6,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "expectedName", "className"],
+            "properties": {
+              "label": {"type": "string", "minLength": 1},
+              "expectedName": {"type": "string", "minLength": 1},
+              "className": {"enum": ["GameObject", "TextAsset", "Material", "Texture2D"]}
+            }
+          }
+        }
+      }
+    },
+    "packageAllowed": {"const": true},
+    "deployAllowed": {"const": false},
+    "runtimeProven": {"const": false},
+    "visualAccepted": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+    "pin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "passPin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256", "status"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "status": {"type": "string", "pattern": "^PASS_"}
+      }
+    }
+  }
+}

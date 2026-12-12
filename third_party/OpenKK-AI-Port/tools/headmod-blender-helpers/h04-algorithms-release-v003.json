@@ -1,0 +1,59 @@
+{
+  "schema": "kkchara.headmod.h04-algorithms-release.v1",
+  "timestamp": "2026-09-10T01:20:24.757307+08:00",
+  "supersedes": "h04-algorithms-release-v002.json",
+  "scope": "Surface cut V018, constrained seam geometry V019, and geometry-preserving weights/narrow normals V020. Current real case qualification only.",
+  "files": [
+    {
+      "role": "surface-cut-v018",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_surface_cut_v018.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "9899cd1727f1194667541c923c72ef4264a28cfb3aa9f6cd3ce1ae84bfee6a08"
+    },
+    {
+      "role": "constrained-seam-v019",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_constrained_seam_v019.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "0ab26bfc7c1d348b458277f0682f950b175b409327bbf8273a32010b87620322"
+    },
+    {
+      "role": "constrained-seam-audit-v019",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h04_constrained_seam_v019.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "a7a6836631eed69b27ee9643aacf04d409e83e35db5ea586e60aa943f2be2c57"
+    },
+    {
+      "role": "algorithm-instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H04-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "6ceeb50ef55d32e08781275fd866c87f58db4a8faa963878ca0c988aa643c272"
+    },
+    {
+      "role": "seam-finish-v020",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "seam-finish-audit-v020",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "f37189dab67214fa30a5e2ef6f4732030781c436b946e67aada60ba10719054d"
+    }
+  ],
+  "qualification": [
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\00-governance\\h04-surface-cut-v018-qualification\\qualification.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H04-seam-fit-v005\\fresh-open-audit-v005.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\00-governance\\h04-preflight-qualification\\cut-guard-results.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\00-governance\\h04-preflight-qualification\\seam-guard-results.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H04-seam-finish-v006\\fresh-open-audit-v006.json"
+  ],
+  "runtimeOrAllCharactersAccepted": false,
+  "geometryRequiresPerCandidateUserReview": true
+}

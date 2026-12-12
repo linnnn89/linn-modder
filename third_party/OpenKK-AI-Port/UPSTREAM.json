@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/zhenyan-ops/OpenKK-AI-Port",
+  "commit": "a26bb8292ccccc32b5646f68a8a6c6317b9d1ec1",
+  "commit_date": "2026-12-09",
+  "license": "GPL-3.0",
+  "tarball_sha256": "31b8980f6274d15ea5b58f6f8674831a84a01211e21847af0737224b9e5a915d",
+  "file_count": 726,
+  "synced_at": "2026-12-12T09:17:06Z",
+  "managed_by": "scripts/sync_openkk_vendor.py"
+}

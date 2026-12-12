@@ -1,0 +1,182 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006R004",
+  "compatibilityRelease": "KKCharaExactMaterialClosureV003R006R004",
+  "pluginRevision": "R007_STRICT_ALL_PROPERTY_OR_ALL_FIXED_CULL_OFF_AUDIT",
+  "status": "READY_STRICT_DUAL_MODE_CULL_AUTHORITY_AUDIT_R006R004_NOT_PRODUCTION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r004.py",
+  "predecessorEntryUnchanged": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r003.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+  "validationApi": {
+    "probe": "ProbeMaterialAppearanceClosureV003R006R007",
+    "sourceAndTargetMaterialAudit": "AuditAppearanceMaterialSemanticPlanV003R006R007",
+    "successStatus": "PASS_KKLIVE_APPEARANCE_SOURCE_AUDIT_V003_R006_R007"
+  },
+  "fixContract": {
+    "defect": "R004 required every serialized pass to reference the declared Cull property and rejected a shader whose every pass was fixed Cull Off",
+    "acceptedPropertyMode": "Every relevant serialized pass references the one declared property, the material contains that property, and its value equals zero",
+    "acceptedFixedMode": "Every relevant serialized pass has an empty property reference and fixed Cull value zero",
+    "mixedPropertyAndFixedModes": "REJECTED",
+    "missingCullState": "REJECTED",
+    "unknownPropertyReference": "REJECTED",
+    "fixedNonOffOrBackCull": "REJECTED",
+    "sourceAndTargetAudit": "BOTH_EXECUTED_INDEPENDENTLY",
+    "fingerprints": "UNCHANGED_FULL_MATERIAL_AND_TEXTURE_FINGERPRINTS",
+    "shaderClosure": "UNCHANGED_R006R003_REHYDRATE_DEDUP_AND_R004_FRESH_REOPEN_FINALIZER",
+    "rendererCleanupAndFreshReopen": "UNCHANGED",
+    "receiptCompatibility": "UNCHANGED_R006R003_INHERITING_R006R002_SCALAR_AND_V014_NESTED"
+  },
+  "files": [
+    {
+      "role": "strictCullAuthorityRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r004.py",
+      "bytes": 6507,
+      "sha256": "954D13D472A505B44B6BE547C52C2D5E61C39E900390B296A4C2AD22538A4F3B"
+    },
+    {
+      "role": "strictCullAuthorityPluginSource",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R007.cs",
+      "bytes": 16455,
+      "sha256": "9232C9CBFEECF790AA58DFC84382367A3DEB114D796CE44AA93506738C0CF7E1"
+    },
+    {
+      "role": "strictCullAuthorityPlugin",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R007.dll",
+      "bytes": 14336,
+      "sha256": "B75F6961B409E08576130CF9AA463B2E992B59984A900F4849AB6FAE42862E79"
+    },
+    {
+      "role": "pluginBuildScript",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\build_plugin_v003_r006_r007.ps1",
+      "bytes": 1679,
+      "sha256": "44FF9D90E90C2CE0F1FC382DF6E355274F8B2C750F56CA8444E37E3542C4639F"
+    },
+    {
+      "role": "pluginLoadProbe",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\load-probe-v003-r006-r007.sb3.txt",
+      "bytes": 360,
+      "sha256": "9C54CCF48F77039138C123A3544717113085F848BB9E1D96AA70771A093DE7F8"
+    },
+    {
+      "role": "realHairRegressionPreparer",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\prepare_real_hair_cull_authority_regression_r004_v001.py",
+      "bytes": 1557,
+      "sha256": "B38FB98E1606FD9152BE5E0643DFC860600D88518E43DBDDABD23A3961D39A14"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006_r004.py",
+      "bytes": 6388,
+      "sha256": "ED8A24B3A44CC13C6EFFC824C7E17F131C40D1326D9DE12925F040E2152EEB25"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README_R006_R004.md",
+      "bytes": 1814,
+      "sha256": "B9E1A7635284FC11B66FF9B63B93AE98574F737C134A102F0CFC42D689109F0C"
+    },
+    {
+      "role": "realHairRegressionReceipt",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-hair-cull-authority-regression-r004-v001\\regression-receipt-v001.json",
+      "bytes": 3085,
+      "sha256": "AE7C42FC286A23B77717A9E19B4D30E9C37163343AF0E03189EB7F02681586CE"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "previousReleaseManifestUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\release-manifest-v003.json",
+      "bytes": 9023,
+      "sha256": "4B6EC9060B9730653F9D4941AEDE142B0DF5ED9032C587F3D52162B10CC65F7E"
+    },
+    {
+      "role": "pinnedR006R003PredecessorRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r003.py",
+      "bytes": 6280,
+      "sha256": "141B1C06117D48E041A653E488EF46C05FDAE6AECA8CC2C8ECBE6F619A5B475B"
+    },
+    {
+      "role": "releasedR004BasePluginUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R004.dll",
+      "bytes": 57344,
+      "sha256": "93BE7C795E0265425154E5D245E68412219C782746E05B894F51CB9680F6918B"
+    },
+    {
+      "role": "releasedR004BaseSourceUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006.cs",
+      "bytes": 90854,
+      "sha256": "84C8B1176FF722623539CFC583A0A5419106AE3F8AC05F8EDEE20651E9886163"
+    },
+    {
+      "role": "releasedR006R003ShaderDedupPluginUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R006R002.dll",
+      "bytes": 12288,
+      "sha256": "114371608D496E3B43CEF208A5910BF4FE06A117846326B3936A441FC29A1BEC"
+    },
+    {
+      "role": "jobSchemaUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+      "bytes": 7577,
+      "sha256": "9EA3F41C48A4E3A4EC54A416E7EA9755EFD0BBD22B30934A717869C36EB001A5"
+    },
+    {
+      "role": "sb3UtilityScript",
+      "path": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+      "sha256": "7733566778E3DF773F6A3A894BAD2B5C0EF38E9D6F0099F1A1B45A2BF5F887D1"
+    }
+  ],
+  "realHairRegression": {
+    "predecessorV008": {
+      "jobSha256": "2B2D65ABF7F90D924B64B562A6B466DA31C62C2E73E6977B5341D77668E65341",
+      "materialCount": 11,
+      "sourcePassCountPerMaterial": 3,
+      "sourceFixedCullOffCountPerMaterial": 3,
+      "oldPropertyPassEvidenceCountPerMaterial": 0,
+      "oldCullAuditStatus": "FAIL_KKLIVE_APPEARANCE_SOURCE_AUDIT_V003"
+    },
+    "r004Receipt": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-hair-cull-authority-regression-r004-v001\\regression-receipt-v001.json",
+      "sha256": "AE7C42FC286A23B77717A9E19B4D30E9C37163343AF0E03189EB7F02681586CE"
+    },
+    "sourceAndTargetCullAudit": "PASS_11_OF_11_ALL_PASSES_FIXED_CULL_OFF",
+    "sourceAndTargetMaterialFingerprints": "PASS_11_OF_11",
+    "mixedOrUnknownPassCount": 0,
+    "targetRendererFreshAudit": "PASS",
+    "targetCleanupFreshAudit": "PASS",
+    "fullExactMaterialResult": "BLOCKED_BY_NEXT_INDEPENDENT_UNDECLARED_TARGET_AUDIT_DIAGNOSTIC",
+    "partialOutputReusable": false
+  },
+  "verification": {
+    "pythonCompile": "PASS",
+    "pluginCompile": "PASS",
+    "pluginLoadProbe": "READY_KKLIVE_MATERIAL_APPEARANCE_CLOSURE_V003_R006_R007",
+    "focusedR006R003AndR006R004Tests": "9 passed",
+    "strictMixedUnknownAndNonOffNegativeAssertions": "PASS",
+    "realHairCullAuthority": "PASS_11_OF_11_SOURCE_AND_TARGET",
+    "realHairFingerprints": "PASS_11_OF_11",
+    "realHairNextIndependentBlocker": "UNCHANGED_PROJECT_JOB_EXPECTED_DIAGNOSTICS_AUDIT_IS_EMPTY",
+    "projectFilesModified": false,
+    "projectArtifactsModified": false,
+    "p5Executed": false,
+    "packageExecuted": false,
+    "deploymentExecuted": false
+  },
+  "resultContract": {
+    "successStatusUnchanged": "PASS_KKCHARA_MATERIAL_APPEARANCE_CLOSURE_BUILT_V003",
+    "realHairSuccessStatusProduced": false,
+    "p5Allowed": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  },
+  "boundaries": [
+    "R006R004 changes only two-sided Cull evidence evaluation in the source-and-target material fresh audit.",
+    "R006R003, R006R002, the R004 base plugin/source, schema, project jobs, models, project artifacts, P5, package, and deployment are unchanged.",
+    "Fixed Cull Off is accepted only when every relevant pass is fixed Off; mixed property/fixed, missing, unknown, and non-Off pass states remain failures.",
+    "The Hair regression output is a failed qualification output after the next independent diagnostic boundary and must not be resumed or promoted.",
+    "This release is not production authority and does not classify the Hair target-audit MonoBehaviour diagnostic."
+  ]
+}

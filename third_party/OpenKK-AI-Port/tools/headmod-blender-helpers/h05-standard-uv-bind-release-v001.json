@@ -1,0 +1,50 @@
+{
+  "schema": "kkchara.headmod.h05-standard-uv-bind-release.v1",
+  "timestamp": "2026-09-10T01:55:55.815211+08:00",
+  "scope": "Current YYB Miku real-case qualification; intact UV/normal inputs with explicit target groups and original official UV4.",
+  "files": [
+    {
+      "role": "builder",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "4c8b2bb2ee1def01f205395202c82128daf73d1fb0f5501bdb066b27e86710bc"
+    },
+    {
+      "role": "audit",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "98c934c8c35b09a6683be41eb2803c221d1328702a3ebeb5080413e7a287d12b"
+    },
+    {
+      "role": "snapshot-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "remap-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_four_uv_map_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "68b52541c0bd368c8a1c43cc96edc45ec4a18c7d3bcc4e74cd322acfc11bc4d5"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H05-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "b023c8e41ec49672e5b25099dbb470a1c0c9b6d1c644ea00032fd751e1f68c79"
+    }
+  ],
+  "qualification": {
+    "role": "fresh-open",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H05-standard-uv-bind-v001\\fresh-open-audit-v001.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "a551cab57f600884503198888b65ac706ca385e53f36358ed11bac7320159183"
+  },
+  "runtimeOrAllModelsAccepted": false
+}

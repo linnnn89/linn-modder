@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p4-accessory-job.v5.runtime-parent-delta",
+  "description": "Separated P3 source-placement and native Maker-parent contract. The Python V014 runner validates the unchanged tutorial P4 and ExactMaterial V003 fields; this delta forbids the V013/V012 compatibility job.",
+  "type": "object",
+  "required": [
+    "schema",
+    "runtimeParentPluginDll",
+    "runtimeParentPluginSha256",
+    "nativeMakerAnchorAuthority",
+    "nativeMakerAnchorAuthoritySha256",
+    "p3ReleaseManifest",
+    "p3ReleaseManifestSha256",
+    "p3DeliveryReceipt",
+    "p3DeliveryReceiptSha256",
+    "runtimeDefaults",
+    "items"
+  ],
+  "not": {"required": ["compatibilityJobPath"]},
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p4-accessory-job.v5"},
+    "runtimeParentPluginDll": {"type": "string", "minLength": 1},
+    "runtimeParentPluginSha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+    "nativeMakerAnchorAuthority": {"type": "string", "minLength": 1},
+    "nativeMakerAnchorAuthoritySha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+    "p3ReleaseManifest": {"type": "string", "minLength": 1},
+    "p3ReleaseManifestSha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+    "p3DeliveryReceipt": {"type": "string", "minLength": 1},
+    "p3DeliveryReceiptSha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+    "runtimeDefaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["categoryRootAuthoringLocalTRS", "nMoveAuthoringLocalTRS", "runtimeNMoveMayBeModifiedByGame"],
+      "properties": {
+        "categoryRootAuthoringLocalTRS": {"const": "IDENTITY"},
+        "nMoveAuthoringLocalTRS": {"const": "IDENTITY"},
+        "runtimeNMoveMayBeModifiedByGame": {"const": true}
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["parentAnchor", "runtimeParent", "makerListContract", "renderers"],
+        "properties": {
+          "parentAnchor": {"type": "string", "pattern": "^a_n_"},
+          "runtimeParent": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "mode",
+              "coordinateAuthority",
+              "makerParentAnchor",
+              "sourcePlacementAnchorName",
+              "payloadRootName",
+              "payloadRootLocalMatrix",
+              "p3RuntimeParentAuthority",
+              "p3RuntimeParentAuthoritySha256"
+            ],
+            "properties": {
+              "mode": {"const": "NATIVE_MAKER_ANCHOR_INVERSE_BELOW_N_MOVE_V014"},
+              "coordinateAuthority": {"const": "KK_NATIVE_RUNTIME_MAKER_ANCHOR_WORLD_INVERSE_V013"},
+              "makerParentAnchor": {"type": "string", "pattern": "^a_n_"},
+              "sourcePlacementAnchorName": {"type": "string", "minLength": 1},
+              "payloadRootName": {"const": "__kk_runtime_parent_rebase"},
+              "payloadRootLocalMatrix": {"type": "array", "minItems": 16, "maxItems": 16, "items": {"type": "number"}},
+              "p3RuntimeParentAuthority": {"type": "string", "minLength": 1},
+              "p3RuntimeParentAuthoritySha256": {"type": "string", "pattern": "^[0-9A-F]{64}$"}
+            }
+          },
+          "makerListContract": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["category", "MainAB", "MainData", "Parent"],
+            "properties": {
+              "category": {"type": "integer", "minimum": 121, "maximum": 130},
+              "MainAB": {"type": "string", "pattern": "^chara/[A-Za-z0-9_./-]+\\.unity3d$"},
+              "MainData": {"type": "string", "minLength": 1},
+              "Parent": {"type": "string", "pattern": "^a_n_"}
+            }
+          },
+          "renderers": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["p3RendererId", "p3ImportedMeshName", "targetFramePath", "resultRendererPath"],
+              "properties": {
+                "p3RendererId": {"type": "string", "minLength": 1},
+                "p3ImportedMeshName": {"type": "string", "minLength": 1},
+                "targetFramePath": {"type": "string", "pattern": "^N_move/(?!__kk_runtime_parent_rebase/)"},
+                "resultRendererPath": {"type": "string", "pattern": "^N_move/__kk_runtime_parent_rebase/"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

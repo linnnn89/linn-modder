@@ -1,0 +1,98 @@
+{
+  "schema": "kkchara.p3-to-zipmod-fast-pipeline-job.v1",
+  "execution": {
+    "operation": "BUILD",
+    "deploy": false,
+    "maxSeconds": 120,
+    "unityAllowedDiagnostics": []
+  },
+  "paths": {
+    "modsRoot": "C:/ABSOLUTE/PATH/TO/GAME/mods",
+    "outputDirectory": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/build-output",
+    "cacheRoot": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/cache",
+    "indexPath": "tools/clothing-sb3-packer/fast_pipeline_r048/_replace/index.sqlite3"
+  },
+  "tools": {
+    "blenderExe": "<BLENDER_EXE>",
+    "sb3UtilityScriptExe": "<OPENKK_ROOT>/toolchain/portable-tools/SB3UGS/SB3UtilityScript.exe",
+    "unityExe": "<UNITY56_DIR>",
+    "unityProject": "tools/clothing-sb3-packer/fast_pipeline_r048/unity-project"
+  },
+  "identity": {
+    "author": "replace_author",
+    "character": "replace_character",
+    "version": "replace_version"
+  },
+  "allocation": {
+    "minimumListId": 900000
+  },
+  "slots": [
+    {
+      "id": "replace_with_safe_local_root_slot_id",
+      "route": "LOCAL_ROOT_ACCESSORY",
+      "p3Authority": {
+        "status": "ACCEPTED_P3_5",
+        "receipt": {
+          "path": "E:/ABSOLUTE/PATH/TO/top-level-r006-p3-delivery-receipt.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "states": {
+        "normal": {
+          "rootName": "replace_normal_state_root",
+          "rigAuthority": "replace_sole_local_runtime_rig_authority",
+          "fbx": "E:/ABSOLUTE/PATH/TO/r006-axis-neutral.fbx"
+        },
+        "half": {
+          "rootName": "replace_half_state_root",
+          "rigAuthority": "replace_sole_local_runtime_rig_authority",
+          "fbx": "E:/ABSOLUTE/PATH/TO/r006-axis-neutral.fbx"
+        }
+      },
+      "axisContract": {
+        "p3": "R006_AXIS_NEUTRAL",
+        "p4RendererHost": "IDENTITY",
+        "runtimeRotationCompensation": [0, 0, 0]
+      },
+      "runtime": {
+        "parent": "replace_with_exact_native_maker_parent",
+        "rootPolicy": "SELF_CONTAINED_NO_IMPLANTS",
+        "implantCount": 0,
+        "dynamicBoneCount": 0
+      },
+      "exactMaterial": {
+        "mode": "FULL_EXACT_V003_R006_R007",
+        "jobSeed": {
+          "path": "E:/ABSOLUTE/PATH/TO/exact-material-job-seed.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "maker": {
+        "category": 121,
+        "kind": 0,
+        "name": "replace_maker_display_name",
+        "mainAB": "chara/accessory/replace_with_safe_unique_bundle.unity3d",
+        "mainData": "replace_root_asset_name",
+        "listZipPath": "abdata/list/characustom/replace_with_safe_unique_list.csv"
+      },
+      "p4JobSeed": {
+        "path": "E:/ABSOLUTE/PATH/TO/matching-r006-p4-job-seed.json",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "acceptedP4": {
+        "bundle": {
+          "path": "E:/ABSOLUTE/PATH/TO/current-r006-p4-bundle.unity3d",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "r006AtomicSidecar": {
+          "path": "E:/ABSOLUTE/PATH/TO/top-level-r006-atomic-sidecar.json",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "p5JobSeed": {
+        "path": "E:/ABSOLUTE/PATH/TO/self-contained-no-implants-p5-job-seed.json",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

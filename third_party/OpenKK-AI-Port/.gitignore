@@ -1,0 +1,43 @@
+# Local machine config (contains local paths)
+kkport.config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# .NET / C# builds
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Compiled binaries & third-party game/mod assets (never commit)
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.unity3d
+*.zipmod
+*.fbx
+*.pmx
+*.blend
+*.blend1
+*.cube
+*.docx
+*.7z
+*.zip
+*.mp4
+
+# Runtime outputs, logs, and scratch work
+outputs/
+qualification/
+.w/
+*.log
+*.stderr
+*.tmp
+*.bak

@@ -1,0 +1,15 @@
+{
+  "schema": "kkchara.fast-pipeline.runtime-test-request.v1",
+  "mode": "RUNTIME_TEST_CANDIDATE_ONLY",
+  "pipelineJob": {
+    "path": "E:/ABSOLUTE/PATH/TO/PROJECT-PIPELINE-JOB.json",
+    "sha256": "REPLACE_WITH_ACTUAL_PIPELINE_JOB_SHA256"
+  },
+  "authorization": {
+    "explicitUserInstruction": true,
+    "sourceThreadId": "REPLACE_WITH_USER_AUTHORIZATION_TASK_ID",
+    "purpose": "User-authorized normal/half clothing game test; not final visual acceptance.",
+    "knownVisualIssues": ["REPLACE_WITH_CURRENT_KNOWN_ISSUES_OR_USE_EMPTY_ARRAY"],
+    "p3FinalVisualAccepted": false
+  }
+}

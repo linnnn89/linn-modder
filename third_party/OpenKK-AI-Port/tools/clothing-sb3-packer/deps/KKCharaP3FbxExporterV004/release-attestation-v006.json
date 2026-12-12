@@ -1,0 +1,43 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-attestation.v1",
+  "tool": "KKCharaP3FbxExporterV004",
+  "release": "R006",
+  "status": "PASS_P3_FBX_EXPORTER_V004_R006_RELEASE_ATTESTATION",
+  "releaseManifest": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v006.json",
+  "releaseManifestSha256": "DE2587DD49044B957BA74EC72DA524E517B13F227311CCBD0D1F3C4790786F60",
+  "changeBoundary": {
+    "changedRoutes": [
+      "ACCESSORY_STATIC",
+      "ACCESSORY_RIGID_DYNAMIC",
+      "ACCESSORY_SKINNED_DYNAMIC",
+      "ACCESSORY_HAIR"
+    ],
+    "unchangedRoutes": ["CLOTHES", "ACCESSORY_CLOTHES"],
+    "policy": "LOCAL_ROOT_FBX_AXIS_NEUTRAL_STAGING_HOST",
+    "sourceModelMutationPerformed": false,
+    "sourceScaleMutationPerformed": false,
+    "weightsMutationPerformed": false,
+    "bindposeMutationPerformed": false,
+    "projectSpecificCompensationAdded": false
+  },
+  "realRegression": {
+    "job": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\p3-halo-r006-regression-job-v004.json",
+    "receipt": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\output\\batch-evidence\\batch-delivery-receipt-v004-r006.json",
+    "sourceBlendSha256BeforeAndAfter": "D13461F98C676B46D5A6A66432FBAE131DF76E4C5BC895647DD99BC35F15B77D",
+    "fbx": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\r006-halo-v004\\output\\25_ACC_HALO_R006_REGRESSION_V004\\fbx\\Exusiai_Halo_LocalRoot_R006_RegressionV004.fbx",
+    "fbxSha256": "5EFEEBC343575AD418E94CF67ECB3817299F3E0E63E17549B479D9052B8C727E",
+    "blenderBatchStatus": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004",
+    "sb3AuditStatus": "PASS_P3_R006_SB3_FBX_NODE_IMPORT_AUDIT",
+    "sb3NonIdentityTransformationWarningCount": 0,
+    "oldR003NegativeControlRotationXDegrees": -90.00001
+  },
+  "tests": {
+    "p3Focused": "11 passed",
+    "p4R005R006Combined": "12 passed, 1 skipped",
+    "sharedUnityStarted": false,
+    "deploymentPerformed": false
+  },
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

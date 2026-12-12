@@ -1,0 +1,53 @@
+{
+  "schema": "kkchara.p3-fbx-export-job.v1",
+  "sourceBlend": "<OPENKK_ROOT>\\artifacts\\<project>\\20-clothing\\<accepted-p3>\\accepted-p3.blend",
+  "sourceSha256": "REPLACE_WITH_64_HEX_SHA256",
+  "outputRoot": "<OPENKK_ROOT>\\artifacts\\<project>\\20-clothing\\p3-fbx-export-v001",
+  "referenceCollection": "01_REFERENCE_BODY",
+  "export": {
+    "globalScale": 0.01,
+    "applyUnitScale": true,
+    "applyScaleOptions": "FBX_SCALE_NONE",
+    "axisForward": "-Z",
+    "axisUp": "Y",
+    "bakeSpaceTransform": false,
+    "addLeafBones": false,
+    "bakeAnimation": false,
+    "useArmatureDeformOnly": false
+  },
+  "slots": [
+    {
+      "id": "10_SLOT_TOP",
+      "route": "CLOTHES",
+      "rootMode": "CF_J_ROOT",
+      "rootBone": "cf_j_root",
+      "frameHierarchyRoot": "p_cf_body_00",
+      "rendererHostMatrixMode": "MATCH_ARMATURE_WORLD",
+      "outputMode": "JOINED_CLOTHES",
+      "includePositiveAuxiliarySubtrees": true,
+      "renderers": [
+        {
+          "sourceObjects": ["REPLACE_WITH_SOURCE_OBJECT"],
+          "importedMeshName": "M_Body",
+          "expectedPositiveBoneCount": 1,
+          "expectedClosureBoneCount": 2
+        }
+      ],
+      "outputStem": "replace_top_v001",
+      "collection": "10_SLOT_TOP",
+      "expectedMeshCount": 1,
+      "expectedPositiveBoneCount": 1,
+      "expectedClosureBoneCount": 2
+    }
+  ],
+  "forbiddenNameTokens": ["REPLACE_WITH_DONOR_PRIVATE_TOKEN"],
+  "excludedCollections": [
+    {
+      "collection": "REPLACE_WITH_EXCLUDED_SCOPE",
+      "reason": "Explicitly outside this export batch"
+    }
+  ],
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

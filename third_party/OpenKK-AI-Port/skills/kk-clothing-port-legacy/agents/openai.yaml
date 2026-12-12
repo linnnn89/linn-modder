@@ -1,0 +1,4 @@
+interface:
+  display_name: "Koikatu Clothing Port Pipeline (Legacy V1)"
+  short_description: "Audit and execute Legacy V1 Koikatu (KK) clothing P0-P5 ports and half-off trimming"
+  default_prompt: "Use $kk-clothing-port-legacy to initialize, audit, resume, repair, or hand off a reproducible Legacy V1 model-to-Koikatu clothing/body port with exact P0-P5 authority and document routing."

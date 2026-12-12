@@ -1,0 +1,43 @@
+{
+  "schema": "kkchara.headmod.h04-algorithms-release.v1",
+  "timestamp": "2026-09-09T16:23:25.714906+00:00",
+  "scope": "Exact surface clipping and explicitly classified constrained seam geometry; current real case qualified, new geometry requires user review.",
+  "files": [
+    {
+      "role": "surface-cut-v018",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_surface_cut_v018.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "9899cd1727f1194667541c923c72ef4264a28cfb3aa9f6cd3ce1ae84bfee6a08"
+    },
+    {
+      "role": "constrained-seam-v019",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_constrained_seam_v019.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "213cb3c6dc1fbb98f0a39e96899930ce49e517c329810a2b52946cd8c2c25d7d"
+    },
+    {
+      "role": "constrained-seam-audit-v019",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h04_constrained_seam_v019.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "0df2d182f90fbb0018fbb88dda3f99ccc58ac9d55cf023ff8b66325b984e30df"
+    },
+    {
+      "role": "algorithm-instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H04-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "b945bdfdfe7503954069f5db83e917a75d62e61fec58085caad9eceb6886df73"
+    }
+  ],
+  "qualification": [
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\00-governance\\h04-surface-cut-v018-qualification\\qualification.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H04-seam-fit-v004\\fresh-open-audit-v004.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\00-governance\\h04-preflight-qualification\\cut-guard-results.json",
+    "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\00-governance\\h04-preflight-qualification\\seam-guard-results.json"
+  ],
+  "runtimeOrAllCharactersAccepted": false,
+  "geometryRequiresPerCandidateUserReview": true
+}

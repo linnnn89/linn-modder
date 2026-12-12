@@ -1,0 +1,65 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-attestation.v1",
+  "status": "READY_P3_FBX_EXPORTER_V004_R004",
+  "release": "R004",
+  "releaseManifest": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v004.json",
+    "sha256": "3D31992879C3C57349DB04973B4D88589EE80E3E8C72EA37D7167C15FEC6A881"
+  },
+  "realRegression": {
+    "job": {
+      "path": "<OPENKK_ROOT>\\projects\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\p3-normal-half-state-job-v043-v004-r003.json",
+      "sha256": "2123E9009F38DDCA6E04B2D3DE5ABC55633EB4FB76FF9203575CB018C60C6866"
+    },
+    "batchAuthority": {
+      "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\batch-stage-verdict.json",
+      "sha256": "7F6287C685AC67A868D54FEB748207022E16DAAB78218833AC3E4BAD473F9A44",
+      "status": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004"
+    },
+    "stateAuthorities": [
+      {
+        "stateGroupId": "top_states_v043",
+        "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\state-rig-authority-top_states_v043.json",
+        "sha256": "3FEA9E9F37A23A5A192FC3E8143D00BD66D05AA3A7805407D6F7EAEDAC13F84F",
+        "normalPaletteCount": 253,
+        "halfOffPaletteCount": 104
+      },
+      {
+        "stateGroupId": "bot_states_v043",
+        "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\state-rig-authority-bot_states_v043.json",
+        "sha256": "38577E574CB4F7B644B6F2ED77F3AD2364D01B09F60F70317990479E89E55994",
+        "normalPaletteCount": 15,
+        "halfOffPaletteCount": 12
+      }
+    ],
+    "slotVerdicts": [
+      {"slot": "top_normal_state_v043", "sha256": "459CE1CE968DEC6F5F60E22BEA0B6EEA3C31789FC12FBC26C52781DB6F45C239"},
+      {"slot": "top_half_state_v043", "sha256": "C9D8FAF9C5CC8574F6962D2AA6152D472270A31BC4FE45893A596814AFA057D8"},
+      {"slot": "bot_normal_state_v043", "sha256": "4E9C90C164F915EE66CB90564CCD6B1EDD42BE771C8142AA9493F9661370878D"},
+      {"slot": "bot_half_state_v043", "sha256": "769D56B66A329FBDE6FCCBA29EA34F170DC8A01591967BD60302932C9E57C54D"}
+    ],
+    "initialFinalizeReceipt": {
+      "path": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-normal-half-state-repro-v043-v004-r003\\batch-evidence\\batch-delivery-receipt-v004.json",
+      "sha256": "D7156734EA8AC9E839942C0AA76742A55A13699976EC08FA07FA215EF20D9756",
+      "note": "This receipt records the exact pre-attestation manifest used for the finalize run; the immutable batch and state authorities are the release regression facts."
+    }
+  },
+  "execution": {
+    "allFourSlotCandidatesAlreadyComplete": true,
+    "blenderReexportPerformedDuringFinalize": false,
+    "freshImportRepeatedDuringFinalize": false,
+    "sourceBlendModified": false,
+    "weightsModified": false,
+    "secondSkeletonImported": false
+  },
+  "tests": {
+    "result": "49 passed",
+    "defaultReuseExactEqualityRetained": true,
+    "explicitIndependentSubsetMappingCovered": true,
+    "finalizeDoesNotRepeatFreshImportValidation": true
+  },
+  "p4Allowed": true,
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

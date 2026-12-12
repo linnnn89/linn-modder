@@ -1,0 +1,51 @@
+{
+  "schema": "kkchara.headmod.pupil-color-bake-release.v1",
+  "timestamp": "2026-09-10T04:46:49.725976+08:00",
+  "scope": "Qualified on YYB Miku accepted H11 v004 to H12 v001. Core existing LUT tool plus parameterized Cycles color/alpha bake and FaceBase binding; H12 visual review pending.",
+  "files": [
+    {
+      "role": "builder",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h12_pupil_color_bake_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "906acb40570e3ba46305edc388da34e92b880810f727f09d8500cfebff98e23d"
+    },
+    {
+      "role": "audit",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h12_pupil_color_bake_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "fbec4287141559f1c7678595a06cd7506bdb0e64fa69e30564c8853314b07200"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H12-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "783cea6c162e31718058809adc7fbd8bbe68c1bf4ba5e4ad09687bf0a9ce70f1"
+    }
+  ],
+  "colorTool": {
+    "role": "fixed-PS-to-KK-tool",
+    "path": "tools/headmod-sb3-packer/KKCharaheadmod\\PS_to_KK_Color.ps1",
+    "kind": "file",
+    "required": true,
+    "sha256": "ae9a9471693d1adef69af04ad3fea16f1a83c27e0e36fc9161289641dda550d1"
+  },
+  "qualification": {
+    "role": "fresh-open-audit",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H12-pupil-color-bake-v001\\fresh-open-audit-v001.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "fdb1a3b06ea7d1150a3a770db749564d9dd22a6315d75365f1dc469113c17a31"
+  },
+  "lutQualification": {
+    "role": "lut-audit",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H12-pupil-color-bake-v001\\lut-audit-v001.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "a1e378895f9a25dde6eff769c9e38aed876b14e7c6e910b440e5d217d6d000e9"
+  },
+  "userAccepted": false,
+  "runtimeTested": false
+}

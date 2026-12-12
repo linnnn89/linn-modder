@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.kkchara/schemas/headmod-zipmod-controller-job.v1.json",
+  "title": "KKChara Headmod zipmod controller job",
+  "type": "object",
+  "required": ["schema", "zipmodAuthority", "upstreamAcceptance", "package", "manifest", "headmod", "tools", "deployment"],
+  "properties": {
+    "schema": {"const": "kkchara.headmod-zipmod-controller-job.v1"},
+    "zipmodAuthority": {
+      "type": "object",
+      "required": ["root", "releaseManifest", "releaseManifestSha256", "requiredReleaseStatus"]
+    },
+    "upstreamAcceptance": {
+      "type": "object",
+      "required": ["path", "sha256"]
+    },
+    "package": {
+      "type": "object",
+      "required": ["modsRoot", "workDirectory", "output", "delegateConfig", "delegateEvidence", "delegateLog", "controllerEvidence"]
+    },
+    "manifest": {
+      "type": "object",
+      "required": ["guid", "name", "version", "author", "games"]
+    },
+    "headmod": {
+      "type": "object",
+      "required": ["candidate", "category", "listId", "makerName", "bundleZipPath", "listZipPath", "thumbnail"],
+      "properties": {
+        "category": {"const": 100},
+        "candidate": {"type": "object", "required": ["path", "bytes", "sha256"]},
+        "thumbnail": {"type": "object", "required": ["sourceImage", "sourceImageBytes", "sourceImageSha256", "assetName", "zipPath", "runId"]}
+      }
+    },
+    "tools": {
+      "type": "object",
+      "required": ["pythonExecutable", "unityExecutable", "thumbnailUnityProject", "sb3UtilityScript"]
+    },
+    "deployment": {
+      "type": "object",
+      "required": ["gameRoot", "targetDirectory", "delegateEvidence", "delegateLog", "controllerEvidence", "blockedProcesses"]
+    }
+  },
+  "additionalProperties": true
+}

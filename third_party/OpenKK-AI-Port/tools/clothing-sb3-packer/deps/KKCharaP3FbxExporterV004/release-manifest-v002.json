@@ -1,0 +1,164 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-manifest.v1",
+  "tool": "KKCharaP3FbxExporterV004",
+  "release": "R002",
+  "status": "READY_P3_FBX_EXPORTER_V004_R002",
+  "productionAuthority": true,
+  "defaultForNewP3ToP4Tasks": true,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r002.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.json",
+  "supportedRoutes": [
+    "CLOTHES",
+    "ACCESSORY_CLOTHES"
+  ],
+  "files": [
+    {
+      "role": "runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r002.py",
+      "sha256": "F2D027C73FFD18A10FF6B64BEFEFD815E88BE7E49DA63CAAD3B5BB372733F90F"
+    },
+    {
+      "role": "blenderExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r002.py",
+      "sha256": "3CE14630501490128FA10377F73ADF13866136EFDE3D704ED8AF7588B9A326D5"
+    },
+    {
+      "role": "contractModule",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract.py",
+      "sha256": "39B6C452D91DB60807FC96094928E5060C4EBE82AE8E937383D96E876B552BD4"
+    },
+    {
+      "role": "jobSchema",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.json",
+      "sha256": "1A9D26C91F59AADA86A321B23D4B3E264B0D87168B340049953369931B416264"
+    },
+    {
+      "role": "targetedTests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_p3_fbx_exporter_v004_r002.py",
+      "sha256": "AFFB7575BC4F1E7B0E42DDF0FBEAD69824EA677D7CEDCD2D85E0C4429BDAFCE8"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "blender",
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+      "sha256": "E27FBFEA8564AA645D4463CB0949695FD85562B9DE6DF9561B06859A1074ADF7"
+    },
+    {
+      "role": "immutableV001Exporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV001\\export_p3_fbx.py",
+      "sha256": "55138105A7C75BE2871DD14B57519A8214193AE5170F9B00E8C7E8A33ACC1244"
+    },
+    {
+      "role": "immutableV004R001EvidenceCore",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004.py",
+      "sha256": "E340FDE2EC00D1C8100988093B3A1674733A4A2179A2BC3A3C3087DA3E961070"
+    },
+    {
+      "role": "materialSourceAuthorityProducer",
+      "path": "<OPENKK_ROOT>\\toolchain\\KKCharaMaterialSourceAuthorityV003\\release-manifest-v001.json",
+      "sha256": "A5F5FD7520DCEDAB0FC83176C99252783A4309CBFF911EB60FE4866BD0C726B1"
+    }
+  ],
+  "supersedes": {
+    "release": "R001",
+    "manifest": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\release-manifest-v001.json",
+    "sha256": "A1DBC109041B3E76799280AC6890B9AE60F486EDFC134B39BFA7A34127AFCC02"
+  },
+  "verification": {
+    "pythonCompile": "PASS",
+    "blenderApiSmoke": "PASS",
+    "schemaJsonParse": "PASS",
+    "targetedTests": "33 passed",
+    "visibleDependencyGraphBaselineBeforeAllSourceAuthorityCapture": true,
+    "preflightExportSourceEvaluationSnapshotExact": true,
+    "referenceBodyIncludedInEvaluationClosure": true,
+    "toolchainHashesPinnedAcrossBlenderProcesses": true,
+    "sourceObjectTransformMutation": false,
+    "sourceObjectScaleMutation": false,
+    "sourceMeshDataMutation": false,
+    "sourceFileMutation": false,
+    "globalMatrixTolerance": 0.0005,
+    "globalMatrixToleranceChanged": false,
+    "freshImportPhysicalSkinClosure": "ABSOLUTE_REST_TIMES_BINDPOSE",
+    "freshImportRawRendererRowsIdenticalTwice": true,
+    "fbxParameterProbeCount": 12,
+    "fbxParameterProbeResult": "DEFAULT_Y_X_NULL_IS_BEST; AXIS_OR_SPACE_COMPENSATION_REJECTED"
+  },
+  "hiddenSourceRegression": {
+    "job": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression-jobs\\hidden-source-evaluation-v004-r002-release-v003.json",
+      "sha256": "634C4E10173D428E1F73040317C652E6F036ED9E2DB33A823704AD4893C88684"
+    },
+    "cases": [
+      "HIDDEN_UNPARENTED_IDENTITY_SCALE_ONE",
+      "HIDDEN_PARENTED_NONZERO_LOCAL_TRANSLATION_X_PLUS_90_SCALE_ONE"
+    ],
+    "batchAuthority": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\hidden-source-evaluation-v004-r002-release-v003\\batch-evidence\\batch-stage-verdict.json",
+      "sha256": "78D2104C037F8FB828D532789BE7E5606F31E327655F0CC40C30C738078FD2BC",
+      "status": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004"
+    },
+    "deliveryReceipt": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\hidden-source-evaluation-v004-r002-release-v003\\batch-evidence\\batch-delivery-receipt-v004.json",
+      "sha256": "A8E62A8C27F1962326DB6663E6ECDEEAE07CF3E34F948779A484B5089268CFA1"
+    },
+    "freshImportCount": 4,
+    "maximumPhysicalSkinClosureDelta": 0.0000003416113791843145
+  },
+  "realAcceptedExusiaiRegression": {
+    "sourceBlend": "<OPENKK_ROOT>\\artifacts\\exusiai-new-covenant-koikatu-port\\20-clothing\\p3-full-outfit-half-off-v003\\Exusiai_Clothing_P3_FullOutfit_HalfOff_v003.blend",
+    "sourceSha256BeforeAndAfter": "DA123D1A97829A1EE92FDEE37937E54E933508D14E0024A29A4027EECCD8B512",
+    "job": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression-jobs\\exusiai-hidden-normal-top-bot-r002-release-v003.json",
+      "sha256": "C0AB1088BAF4CF2B66CC57CAE08BBA8AF1EC9AA60B9478FA6EAF1CE442EEB2B5"
+    },
+    "slots": [
+      {
+        "semantic": "FULL_UPPER_OUTFIT",
+        "gameCategory": "co_top",
+        "positiveBoneCount": 245,
+        "closureBoneCount": 336,
+        "maximumPhysicalSkinClosureDelta": 0.0000008940696716308594
+      },
+      {
+        "semantic": "TIGHT_PANTS",
+        "gameCategory": "co_bot",
+        "positiveBoneCount": 15,
+        "closureBoneCount": 37,
+        "maximumPhysicalSkinClosureDelta": 0.00000014901161904390392
+      }
+    ],
+    "batchAuthority": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-hidden-normal-r002-release-v003\\batch-evidence\\batch-stage-verdict.json",
+      "sha256": "694396035E07D1B6A57585C87129DF20FC806D2253B197BEB7DA690EB0DFEAF3",
+      "status": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004"
+    },
+    "deliveryReceipt": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\exusiai-hidden-normal-r002-release-v003\\batch-evidence\\batch-delivery-receipt-v004.json",
+      "sha256": "671294531474F7D21A495304D2AE2E8C0BD09F6FB1B87BD79CE1B172A30689BA"
+    },
+    "freshImportCount": 4,
+    "result": "PASS_P3_TO_P4_DEPLOYMENT_FBX_BATCH_V004"
+  },
+  "fbxBoneRoundtripProbe": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\regression\\fbx-bone-roundtrip-probe-r002-v001\\fbx-bone-roundtrip-probe-result-r002-v001.json",
+    "sha256": "AE2C8238237C60D705CA9928536407C654821C2A487F60E1F07DD9B9C7DDFCBD"
+  },
+  "boundaries": [
+    "the frozen accepted P3 source is opened read-only and never resaved",
+    "saved-hidden declared meshes, their rig, reference body and parent closure are made visible only in memory before any source matrix, bounds, vertices or rig-rest authority is captured",
+    "preflight and export must produce exactly the same signed source-evaluation authority",
+    "source object scale is never mutated; FBX globalScale 0.01 is the single scale boundary",
+    "the global 0.0005 matrix gate is unchanged; FBX linear 0.002 and translation 0.00025 limits apply only to serialization representation while physical absolute-rest times bindpose remains below 0.0005",
+    "two raw fresh-import renderer authorities must be exactly identical",
+    "zero-polygon Blender material slots are not submeshes and must not appear in materialBindings; remaining bindings are contiguous in effective submesh order",
+    "normal and half-off never receive inferred acceptance or generated weights",
+    "local N_move routes remain blocked until a later READY manifest records a real accepted runtime-parent regression",
+    "the result authorizes only recorded P4 inputs, not P5 package deployment or cards"
+  ],
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

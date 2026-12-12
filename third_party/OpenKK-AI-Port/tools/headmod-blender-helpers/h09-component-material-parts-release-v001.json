@@ -1,0 +1,64 @@
+{
+  "schema": "kkchara.headmod.component-material-parts-release.v1",
+  "timestamp": "2026-09-10T02:57:58.239861+08:00",
+  "scope": "Qualified on YYB Miku H07 v001 using complete explicit components; role recognition is input-specific, no general automatic classification claim.",
+  "files": [
+    {
+      "role": "builder",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "828b9f47e2440a0aba910be7aaae52a1e6b376e77bc7227159cc4e093e5ba33e"
+    },
+    {
+      "role": "audit",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "d91173609254c34e026a7fcfa2dca9c7455b260dc9a856e04ab579ce4427c1a3"
+    },
+    {
+      "role": "capture-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h07_mapped_join_weld_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c75f63122013c427440711053ef36b3ef995372ffd3936917084f8b12750d1e8"
+    },
+    {
+      "role": "snapshot-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "evaluation-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "4c8b2bb2ee1def01f205395202c82128daf73d1fb0f5501bdb066b27e86710bc"
+    },
+    {
+      "role": "evaluation-audit-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "98c934c8c35b09a6683be41eb2803c221d1328702a3ebeb5080413e7a287d12b"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H09-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "1733acae0b93c85f1aecd90004b95ae69c59f6231991440bf262e28fdf3fd470"
+    }
+  ],
+  "qualification": {
+    "role": "fresh-open-audit",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H09-material-separation-v001\\fresh-open-audit-v001.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "dc170be141415d0dfb6a5c661fc575228cf02ea898d4bb5742c6c530f3efc737"
+  },
+  "userOrRuntimeAccepted": false
+}

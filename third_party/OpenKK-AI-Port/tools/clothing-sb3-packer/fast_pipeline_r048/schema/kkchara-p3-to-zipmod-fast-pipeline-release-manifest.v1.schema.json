@@ -1,0 +1,393 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kkchara.local/schema/kkchara-p3-to-zipmod-fast-pipeline-release-manifest.v1.schema.json",
+  "title": "KKChara P3/P3.5 to Zipmod Fast Pipeline Release Manifest V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "release",
+    "status",
+    "productionAuthority",
+    "releaseQualified",
+    "authorityRoot",
+    "publicEntry",
+    "jobContract",
+    "dependencyManifest",
+    "documentation",
+    "implementation",
+    "files",
+    "processBudget",
+    "fixedContracts",
+    "terminalMarkers",
+    "qualification",
+    "permissions",
+    "promotionRule"
+  ],
+  "properties": {
+    "schema": {
+      "const": "kkchara.p3-to-zipmod-fast-pipeline-release-manifest.v1"
+    },
+    "release": {
+      "const": "V001"
+    },
+    "status": {
+      "enum": [
+        "NOT_RELEASED_PENDING_QUALIFICATION",
+        "READY_KKCHARA_P3_TO_ZIPMOD_FAST_PIPELINE_V001"
+      ]
+    },
+    "productionAuthority": {
+      "type": "boolean"
+    },
+    "releaseQualified": {
+      "type": "boolean"
+    },
+    "authorityRoot": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publicEntry": {
+      "$ref": "#/$defs/pin"
+    },
+    "jobContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "path", "sha256", "bytes"],
+      "properties": {
+        "schema": {
+          "const": "kkchara.p3-to-zipmod-fast-pipeline-job.v1"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": ["integer", "string"]
+        }
+      }
+    },
+    "dependencyManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes", "status", "entryCount"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": ["integer", "string"]
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entryCount": {
+          "type": ["integer", "string"]
+        }
+      }
+    },
+    "documentation": {
+      "$ref": "#/$defs/pin"
+    },
+    "implementation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path"],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1
+          },
+          "bytes": {
+            "type": ["integer", "string"]
+          },
+          "treeSha256": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fileCount": {
+            "type": ["integer", "string"]
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/releaseFile"
+      }
+    },
+    "processBudget": {
+      "$ref": "#/$defs/processBudget"
+    },
+    "fixedContracts": {
+      "$ref": "#/$defs/fixedContracts"
+    },
+    "terminalMarkers": {
+      "$ref": "#/$defs/terminalMarkers"
+    },
+    "qualification": {
+      "$ref": "#/$defs/qualification"
+    },
+    "permissions": {
+      "$ref": "#/$defs/permissions"
+    },
+    "promotionRule": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "pin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": ["integer", "string"]
+        }
+      }
+    },
+    "nullablePin": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/pin"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "releaseFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": ["integer", "string"]
+        }
+      }
+    },
+    "processBudget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "maxBlenderProcessesPerBuild",
+        "maxSb3UtilityScriptProcessesPerBuild",
+        "maxUnityProcessesPerBuild",
+        "maxSecondsPerRealBuildAfterEstablishedIndex",
+        "initialFullIndexExcluded"
+      ],
+      "properties": {
+        "maxBlenderProcessesPerBuild": {
+          "type": "integer"
+        },
+        "maxSb3UtilityScriptProcessesPerBuild": {
+          "type": "integer"
+        },
+        "maxUnityProcessesPerBuild": {
+          "type": "integer"
+        },
+        "maxSecondsPerRealBuildAfterEstablishedIndex": {
+          "type": "integer"
+        },
+        "initialFullIndexExcluded": {
+          "type": "boolean"
+        }
+      }
+    },
+    "fixedContracts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "normalHalfOneRig",
+        "normalHalfOneMakerEntry",
+        "runtimeSummaryShape",
+        "filesystemPathsAbsolute",
+        "slotIdsSafeAsciiTokens",
+        "mainABSafeRelativeWithoutAbdataPrefix",
+        "listZipPathBeneathAbdataList",
+        "stableGuidOwner",
+        "localRootP3",
+        "localRootRendererHost",
+        "runtimeRotationCompensation",
+        "localRootP5",
+        "bridge",
+        "p5DerivedRendererBounds",
+        "exactMaterial",
+        "residentProcessHandshake",
+        "residentUnityUntilPostExactAudit",
+        "postExactAudit",
+        "finalBundleFreshReopenPerSlot",
+        "finalZipmodFreshReopen",
+        "retainedEvidence",
+        "failureDiagnostics",
+        "cardsIncluded",
+        "headmodIncluded"
+      ],
+      "properties": {
+        "normalHalfOneRig": {"type": "boolean"},
+        "normalHalfOneMakerEntry": {"type": "boolean"},
+        "runtimeSummaryShape": {"type": "array", "items": {"type": "string"}},
+        "filesystemPathsAbsolute": {"type": "boolean"},
+        "slotIdsSafeAsciiTokens": {"type": "boolean"},
+        "mainABSafeRelativeWithoutAbdataPrefix": {"type": "boolean"},
+        "listZipPathBeneathAbdataList": {"type": "boolean"},
+        "stableGuidOwner": {"type": "string"},
+        "localRootP3": {"type": "string"},
+        "localRootRendererHost": {"type": "string"},
+        "runtimeRotationCompensation": {"type": "array", "items": {"type": "integer"}},
+        "localRootP5": {"type": "string"},
+        "bridge": {"type": "string"},
+        "p5DerivedRendererBounds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["policy", "absoluteTolerance", "canonicalSnapshotBeforeMeshRead", "allGatesRequired"],
+          "properties": {
+            "policy": {"const": "FIXED_ABSOLUTE_PER_COMPONENT_LE_1E-3"},
+            "absoluteTolerance": {"const": 0.001},
+            "canonicalSnapshotBeforeMeshRead": {"const": true},
+            "allGatesRequired": {"const": true}
+          }
+        },
+        "exactMaterial": {"type": "string"},
+        "residentProcessHandshake": {"type": "string"},
+        "residentUnityUntilPostExactAudit": {"type": "boolean"},
+        "postExactAudit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["schema", "status"],
+          "properties": {
+            "schema": {"type": "string"},
+            "status": {"type": "string"}
+          }
+        },
+        "finalBundleFreshReopenPerSlot": {"type": "integer"},
+        "finalZipmodFreshReopen": {"type": "integer"},
+        "retainedEvidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["schema", "status", "includes"],
+          "properties": {
+            "schema": {"type": "string"},
+            "status": {"type": "string"},
+            "includes": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "failureDiagnostics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["schema", "uniqueNonOverwritingDirectory", "excludesLargeIntermediateBundles"],
+          "properties": {
+            "schema": {"type": "string"},
+            "uniqueNonOverwritingDirectory": {"type": "boolean"},
+            "excludesLargeIntermediateBundles": {"type": "boolean"}
+          }
+        },
+        "cardsIncluded": {"type": "boolean"},
+        "headmodIncluded": {"type": "boolean"}
+      }
+    },
+    "terminalMarkers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pipeline", "residentSb3", "unityBatch", "qualification"],
+      "properties": {
+        "pipeline": {"type": "string"},
+        "residentSb3": {"type": "string"},
+        "unityBatch": {"type": "string"},
+        "qualification": {"type": "string"}
+      }
+    },
+    "qualification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "implemented",
+        "passed",
+        "fixtureSetShape",
+        "realBuildProfileShape",
+        "requiredRealBuilds",
+        "maxSecondsPerBuild",
+        "requireEquivalentStructureStateMaterialSemantics",
+        "requireAccessoryClothesFixture",
+        "requireR005SubstitutionNegative",
+        "requireFreshOutputs",
+        "requireNoFatalOrUnclassifiedWarnings",
+        "requireNoGameDeployment",
+        "unitTestReceipt",
+        "negativeTestReceipt",
+        "accessoryClothesFixtureReceipt",
+        "realBuildReceipts",
+        "semanticComparisonReceipt",
+        "benchmarkReceipt",
+        "qualificationReceipt"
+      ],
+      "properties": {
+        "status": {"type": "string"},
+        "implemented": {"type": "boolean"},
+        "passed": {"type": "boolean"},
+        "fixtureSetShape": {"type": "string"},
+        "realBuildProfileShape": {"type": "string"},
+        "requiredRealBuilds": {"type": "integer"},
+        "maxSecondsPerBuild": {"type": "integer"},
+        "requireEquivalentStructureStateMaterialSemantics": {"type": "boolean"},
+        "requireAccessoryClothesFixture": {"type": "boolean"},
+        "requireR005SubstitutionNegative": {"type": "boolean"},
+        "requireFreshOutputs": {"type": "boolean"},
+        "requireNoFatalOrUnclassifiedWarnings": {"type": "boolean"},
+        "requireNoGameDeployment": {"type": "boolean"},
+        "unitTestReceipt": {"$ref": "#/$defs/nullablePin"},
+        "negativeTestReceipt": {"$ref": "#/$defs/nullablePin"},
+        "accessoryClothesFixtureReceipt": {"$ref": "#/$defs/nullablePin"},
+        "realBuildReceipts": {"type": "array", "items": {"$ref": "#/$defs/pin"}},
+        "semanticComparisonReceipt": {"$ref": "#/$defs/nullablePin"},
+        "benchmarkReceipt": {"$ref": "#/$defs/nullablePin"},
+        "qualificationReceipt": {"$ref": "#/$defs/nullablePin"}
+      }
+    },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["package", "deploy", "claimProduction"],
+      "properties": {
+        "package": {"type": "boolean"},
+        "deploy": {"type": ["boolean", "string"]},
+        "claimProduction": {"type": "boolean"}
+      }
+    }
+  }
+}

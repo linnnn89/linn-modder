@@ -1,0 +1,100 @@
+{
+  "schema": "kkchara.p3-fbx-exporter-release-manifest.v1",
+  "tool": "KKCharaP3FbxExporterV004",
+  "release": "R005",
+  "status": "READY_P3_FBX_EXPORTER_V004_R005",
+  "productionAuthority": true,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r005.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+  "files": [
+    {
+      "role": "runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r005.py",
+      "sha256": "C1A4320E754656607696FEFD76DA91591F1432674AEF6437CDBEB4F0EFBE780E"
+    },
+    {
+      "role": "existingEvidenceFinalizer",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\finalize_existing_p3_state_group_r005.py",
+      "sha256": "1E80C5D6EA2EED4D37A3340FD5B1CC31ECAFB1266368D73E90B661303C1AE7A2"
+    },
+    {
+      "role": "contractModule",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r005.py",
+      "sha256": "C172E9B9350AC95E1A9F604DA5C545659A7E11EABBEE87EF79CAA67A8C03D74C"
+    },
+    {
+      "role": "targetedTests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_p3_fbx_exporter_v004_r005.py",
+      "sha256": "BF4DF7049B9E4DCBFEF1DACE03A6A1BD1EABD39CD33F37E065D57B929701E7BD"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "immutableR003JobSchema",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3-fbx-export-job.schema.v4.r003.json",
+      "sha256": "B1EF4AFED200C8FD4804AFE5911E018623E9A4B667C852EA26DE390145D5F28B"
+    },
+    {
+      "role": "immutableR003BlenderExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r003.py",
+      "sha256": "D226C02912EA3F8E92A4DEF9AF02E1B6E2051D338ACBCDA43D5FAE710A2873E0"
+    },
+    {
+      "role": "immutableR002BlenderExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004_r002.py",
+      "sha256": "3CE14630501490128FA10377F73ADF13866136EFDE3D704ED8AF7588B9A326D5"
+    },
+    {
+      "role": "immutableV004BaseExporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\export_p3_fbx_v004.py",
+      "sha256": "E340FDE2EC00D1C8100988093B3A1674733A4A2179A2BC3A3C3087DA3E961070"
+    },
+    {
+      "role": "immutableV001Exporter",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV001\\export_p3_fbx.py",
+      "sha256": "55138105A7C75BE2871DD14B57519A8214193AE5170F9B00E8C7E8A33ACC1244"
+    },
+    {
+      "role": "immutableR003Runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r003.py",
+      "sha256": "3F9591052C1E35B31EA8EED470ED429EE4747ABFC637D8E0FB5F3072B828C42F"
+    },
+    {
+      "role": "immutableR002Runner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\run_p3_fbx_export_r002.py",
+      "sha256": "F2D027C73FFD18A10FF6B64BEFEFD815E88BE7E49DA63CAAD3B5BB372733F90F"
+    },
+    {
+      "role": "immutableR004Contract",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r004.py",
+      "sha256": "34C2BC2BCE3585E2B3F51699B8AB06CF579654C34E94C2F842F0CFCBCC946FFD"
+    },
+    {
+      "role": "immutableR003Contract",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract_r003.py",
+      "sha256": "ECD4B8841CDB9757327D9336D6DECE0CACCE3E80D1A7F2A7CE8C728CA349284B"
+    },
+    {
+      "role": "immutableV004BaseContract",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaP3FbxExporterV004\\p3_fbx_v004_contract.py",
+      "sha256": "39B6C452D91DB60807FC96094928E5060C4EBE82AE8E937383D96E876B552BD4"
+    },
+    {
+      "role": "blender",
+      "path": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+      "sha256": "E27FBFEA8564AA645D4463CB0949695FD85562B9DE6DF9561B06859A1074ADF7"
+    }
+  ],
+  "supportedRoutes": [
+    "CLOTHES",
+    "ACCESSORY_CLOTHES",
+    "ACCESSORY_STATIC",
+    "ACCESSORY_RIGID_DYNAMIC",
+    "ACCESSORY_SKINNED_DYNAMIC",
+    "ACCESSORY_HAIR"
+  ],
+  "p5Allowed": false,
+  "packageAllowed": false,
+  "deployAllowed": false
+}

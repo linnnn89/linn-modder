@@ -1,0 +1,10 @@
+using System;using UnityEngine;
+// Maker's shared file queue belongs to Koikatu, never CharaStudio.
+public static class KKLiveMakerProcessGuard {
+ public static void Main(){
+  if(!string.Equals(BepInEx.Paths.ProcessName,"CharaStudio",StringComparison.OrdinalIgnoreCase))return;
+  foreach(var component in UnityEngine.Object.FindObjectsOfType<MonoBehaviour>())
+   if(component!=null && component.GetType().FullName=="KKChara.BepInEx.LiveMakerControl")component.enabled=false;
+ }
+ public static void Unload(){}
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "kkchara.headmod.h07-mapped-join-weld-release.v1",
+  "timestamp": "2026-09-10T02:21:50.470815+08:00",
+  "scope": "Current YYB Miku real-case qualification with explicit seam/alias mapping, target aliases at array end, intact keys and UV4.",
+  "files": [
+    {
+      "role": "builder",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h07_mapped_join_weld_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c75f63122013c427440711053ef36b3ef995372ffd3936917084f8b12750d1e8"
+    },
+    {
+      "role": "audit",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h07_mapped_join_weld_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "ba816529100134c319752ff85ad75e5bfb45cb23f415ac7a83fd00aeb8d10f65"
+    },
+    {
+      "role": "snapshot-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "evaluated-geometry-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "4c8b2bb2ee1def01f205395202c82128daf73d1fb0f5501bdb066b27e86710bc"
+    },
+    {
+      "role": "expression-evaluation-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "98c934c8c35b09a6683be41eb2803c221d1328702a3ebeb5080413e7a287d12b"
+    },
+    {
+      "role": "helper-release",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\h05-standard-uv-bind-release-v001.json",
+      "kind": "file",
+      "required": true,
+      "sha256": "e54d51952090dd22ff4a709b3781e49e7531216c129e42af463cb2a9e024d72c"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H07-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "c1eb76a6e325d9fe8efd174f889502bab0107ffa830cd08263339d80f1cc351c"
+    }
+  ],
+  "qualification": {
+    "role": "fresh-open",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H07-joined-welded-v001\\fresh-open-audit-v001.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "3a2253aabd97777e3608639ad8ae88e8a8cfbc897179b5d1e26212ea3f2dc03a"
+  },
+  "runtimeOrAllModelsAccepted": false
+}

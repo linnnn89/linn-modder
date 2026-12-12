@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.kklive.p5-accessory-job.schema.v1",
+  "title": "KKLive accessory P5 self-contained DynamicBone or advanced implant job",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "stage", "executionPolicy", "sb3UtilityScriptExe", "tutorialSourcePluginDll",
+    "accessoryRuntimePluginDll", "inputP42Bundle", "schemaBundle", "sha256",
+    "dynamicSchemaTypeIndex", "outputRoot", "outputStem", "mainABRelativePath", "items",
+    "packageAllowed", "deployAllowed"
+  ],
+  "properties": {
+    "schema": {"const": "kkchara.kklive.p5-accessory-job.v1"},
+    "stage": {"const": "P5"},
+    "executionPolicy": {"const": "BUILD_NEW_VERSION"},
+    "packageAllowed": {"const": false},
+    "deployAllowed": {"const": false},
+    "outputStem": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+    "mainABRelativePath": {"type": "string", "pattern": "^chara/[A-Za-z0-9_./-]+\\.unity3d$"},
+    "dynamicSchemaTypeIndex": {"type": "integer", "minimum": 0},
+    "implantSchemaTypeIndex": {"type": "integer", "minimum": 0},
+    "sb3UtilityScriptExe": {"type": "string", "minLength": 1},
+    "tutorialSourcePluginDll": {"type": "string", "minLength": 1},
+    "accessoryRuntimePluginDll": {"type": "string", "minLength": 1},
+    "inputP42Bundle": {"type": "string", "minLength": 1},
+    "schemaBundle": {"type": "string", "minLength": 1},
+    "outputRoot": {"type": "string", "minLength": 1},
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "rootName", "route"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+          "rootName": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+          "route": {
+            "enum": [
+              "ACCESSORY_STATIC", "ACCESSORY_RIGID_DYNAMIC", "ACCESSORY_SKINNED_DYNAMIC",
+              "ACCESSORY_HAIR", "ACCESSORY_CLOTHES"
+            ]
+          },
+          "dynamicPlanTsv": {"type": "string", "minLength": 1},
+          "implantMappingTsv": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "sha256": {"type": "object"}
+  }
+}

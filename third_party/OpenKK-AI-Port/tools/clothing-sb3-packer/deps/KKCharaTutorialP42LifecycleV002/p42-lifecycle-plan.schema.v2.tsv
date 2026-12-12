@@ -1,0 +1,21 @@
+# assetId: stable logical ID inside this plan; assetKind: CLOTHES, ACCESSORY, HAIR_ACCESSORY, or NATIVE_HAIR.
+# ownerPath and rendererPaths are exact current-Animator Transform paths. Never put copied donor PathIDs in this file.
+# mode SET requires one or more semicolon-separated renderer paths; CLEAR requires an empty final column.
+assetId	assetKind	ownerPath	componentClass	fieldName	mode	rendererPaths
+example_top	CLOTHES	SSR4_TOP	ChaClothesComponent	rendNormal01	SET	cf_o_root/clothes_00/top_normal/n_top_dress/n_top_a/top
+example_top	CLOTHES	SSR4_TOP	ChaClothesComponent	rendNormal02	CLEAR	
+example_top	CLOTHES	SSR4_TOP	ChaClothesComponent	rendAlpha01	CLEAR	
+example_top	CLOTHES	SSR4_TOP	ChaClothesComponent	rendAlpha02	CLEAR	
+# Ordinary accessory example: same-category accessory template supplies ChaAccessoryComponent.
+example_earring	ACCESSORY	N_move	ChaAccessoryComponent	rendNormal	SET	N_move/accessory_earring
+example_earring	ACCESSORY	N_move	ChaAccessoryComponent	rendAlpha	CLEAR	
+example_earring	ACCESSORY	N_move	ChaAccessoryComponent	rendHair	CLEAR	
+# Hair accessory example: ChaAccessory is the required lifecycle owner. ChaCustomHair is optional appearance behavior.
+example_hair_accessory	HAIR_ACCESSORY	shiki_hair_06	ChaAccessoryComponent	rendNormal	SET	shiki_hair_06/N_move/hair_06
+example_hair_accessory	HAIR_ACCESSORY	shiki_hair_06	ChaAccessoryComponent	rendAlpha	CLEAR	
+example_hair_accessory	HAIR_ACCESSORY	shiki_hair_06	ChaAccessoryComponent	rendHair	CLEAR	
+example_hair_accessory	HAIR_ACCESSORY	shiki_hair_06	ChaCustomHairComponent	rendHair	CLEAR	
+example_hair_accessory	HAIR_ACCESSORY	shiki_hair_06	ChaCustomHairComponent	rendAccessory	CLEAR	
+# Native hair example: start from the matching native-hair template, not an accessory template.
+example_native_hair	NATIVE_HAIR	custom_hair_root	ChaCustomHairComponent	rendHair	SET	custom_hair_root/N_move/hair_06
+example_native_hair	NATIVE_HAIR	custom_hair_root	ChaCustomHairComponent	rendAccessory	CLEAR	

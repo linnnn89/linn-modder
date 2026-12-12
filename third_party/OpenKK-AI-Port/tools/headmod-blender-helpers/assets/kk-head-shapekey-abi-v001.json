@@ -1,0 +1,236 @@
+{
+  "schema": "kkchara.headmod.shapekey-abi.v1",
+  "version": "2026-09-02",
+  "authority": {
+    "stockBundle": "bo_head_00.unity3d",
+    "stockFaceRenderer": "cf_O_face",
+    "stockMayugeRenderer": "cf_O_mayuge",
+    "tutorialBlend": "工程文件.blend",
+    "tutorialDocx": "【MOD教程】KK Head mod教程v0.2.3.docx"
+  },
+  "naming": {
+    "requiredPrefixWithDot": [
+      "eye_face.",
+      "kuti_face.",
+      "mayuge."
+    ],
+    "requiredSuffix": "_0",
+    "sliderMin": 0.0,
+    "sliderMax": 1.0
+  },
+  "eyeOpenCompensation": {
+    "runtimeOpenWeight": 0.84,
+    "runtimeCloseWeight": 0.16,
+    "targetGain": 1.1904761904761905,
+    "closeSubtract": -0.19047619047619047,
+    "tutorialRoundedCloseSubtract": -0.2,
+    "closeSourceMorph": "まばたき",
+    "formula": "corrected = targetGain * target + closeSubtract * close"
+  },
+  "mayugePatterns": [
+    {
+      "semanticIndex": 0,
+      "semanticZh": "默认",
+      "closed": "mayuge.mayu00_def_cl_0",
+      "open": "mayuge.mayu00_def_op_0",
+      "recipe": []
+    },
+    {
+      "semanticIndex": 1,
+      "semanticZh": "愤怒",
+      "closed": "mayuge.mayu00_oko_cl_0",
+      "open": "mayuge.mayu00_oko_op_0",
+      "recipe": [{"source": "怒り", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 2,
+      "semanticZh": "委屈",
+      "closed": "mayuge.mayu00_koma_cl_0",
+      "open": "mayuge.mayu00_koma_op_0",
+      "recipe": [{"source": "困る", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 3,
+      "semanticZh": "无聊",
+      "closed": "mayuge.mayu00_tmara_cl_0",
+      "open": "mayuge.mayu00_tmara_op_0",
+      "recipe": [{"source": "下", "coefficient": 0.55}]
+    },
+    {
+      "semanticIndex": 4,
+      "semanticZh": "疑问L",
+      "closed": "mayuge.mayu00_gimoL_cl_0",
+      "open": "mayuge.mayu00_gimoL_op_0",
+      "recipe": [{"source": "上L", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 5,
+      "semanticZh": "疑问R",
+      "closed": "mayuge.mayu00_gimoR_cl_0",
+      "open": "mayuge.mayu00_gimoR_op_0",
+      "recipe": [{"source": "上R", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 6,
+      "semanticZh": "思虑L",
+      "closed": "mayuge.mayu00_sianL_cl_0",
+      "open": "mayuge.mayu00_sianL_op_0",
+      "recipe": [{"source": "困るL", "coefficient": 0.8}]
+    },
+    {
+      "semanticIndex": 7,
+      "semanticZh": "思虑R",
+      "closed": "mayuge.mayu00_sianR_cl_0",
+      "open": "mayuge.mayu00_sianR_op_0",
+      "recipe": [{"source": "困るR", "coefficient": 0.8}]
+    },
+    {
+      "semanticIndex": 8,
+      "semanticZh": "愤怒2L",
+      "closed": "mayuge.mayu00_oko2L_cl_0",
+      "open": "mayuge.mayu00_oko2L_op_0",
+      "recipe": [{"source": "怒りL", "coefficient": 1.15}]
+    },
+    {
+      "semanticIndex": 9,
+      "semanticZh": "愤怒2R",
+      "closed": "mayuge.mayu00_oko2R_cl_0",
+      "open": "mayuge.mayu00_oko2R_op_0",
+      "recipe": [{"source": "怒りR", "coefficient": 1.15}]
+    },
+    {
+      "semanticIndex": 10,
+      "semanticZh": "认真",
+      "closed": "mayuge.mayu00_sinken_cl_0",
+      "open": "mayuge.mayu00_sinken_op_0",
+      "recipe": [{"source": "真面目", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 11,
+      "semanticZh": "不安",
+      "closed": "mayuge.mayu00_huan_cl_0",
+      "open": "mayuge.mayu00_huan_op_0",
+      "recipe": [{"source": "困る", "coefficient": 1.15}]
+    },
+    {
+      "semanticIndex": 12,
+      "semanticZh": "惊讶",
+      "closed": "mayuge.mayu00_odoro_cl_0",
+      "open": "mayuge.mayu00_odoro_op_0",
+      "recipe": [{"source": "上", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 13,
+      "semanticZh": "沮丧",
+      "closed": "mayuge.mayu00_rakutan_cl_0",
+      "open": "mayuge.mayu00_rakutan_op_0",
+      "recipe": [{"source": "下", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 14,
+      "semanticZh": "得意",
+      "closed": "mayuge.mayu00_doya_cl_0",
+      "open": "mayuge.mayu00_doya_op_0",
+      "recipe": [{"source": "にこり", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 15,
+      "semanticZh": "眼色L",
+      "closed": "mayuge.mayu00_winkl_cl_0",
+      "open": "mayuge.mayu00_winkl_op_0",
+      "recipe": [{"source": "にこりL", "coefficient": 1.0}]
+    },
+    {
+      "semanticIndex": 16,
+      "semanticZh": "眼色R",
+      "closed": "mayuge.mayu00_winkr_cl_0",
+      "open": "mayuge.mayu00_winkr_op_0",
+      "recipe": [{"source": "にこりR", "coefficient": 1.0}]
+    }
+  ],
+  "eyeChannels": [
+    {"index": 0, "name": "eye_face.f00_def_cl_0", "semanticZh": "默认闭眼基础", "recipe": [{"source": "まばたき", "coefficient": 1.0}]},
+    {"index": 1, "name": "eye_face.f00_def_op_0", "semanticZh": "默认睁眼基础（已补偿）", "recipe": [], "openCorrected": true},
+    {"index": 2, "name": "eye_face.f00_egao_cl_0", "semanticZh": "笑脸闭眼", "recipe": [{"source": "笑い", "coefficient": 1.0}]},
+    {"index": 3, "name": "eye_face.f00_egao_op_0", "semanticZh": "笑脸睁眼（已补偿）", "recipe": [{"source": "なごみ", "coefficient": 1.0}], "openCorrected": true},
+    {"index": 4, "name": "eye_face.f00_bisyou_op_0", "semanticZh": "微笑睁眼（已补偿）", "recipe": [{"source": "なごみ", "coefficient": 0.55}], "openCorrected": true},
+    {"index": 5, "name": "eye_face.f00_winkl_op_0", "semanticZh": "左眨眼", "recipe": [{"source": "ウィンク２", "coefficient": 1.0}]},
+    {"index": 6, "name": "eye_face.f00_winkr_op_0", "semanticZh": "右眨眼", "recipe": [{"source": "ｳｨﾝｸ２右", "coefficient": 1.0}]},
+    {"index": 7, "name": "eye_face.f00_setunai_op_0", "semanticZh": "难过（已补偿）", "recipe": [{"source": "はぅ", "coefficient": 1.0}], "openCorrected": true},
+    {"index": 8, "name": "eye_face.f00_tere_op_0", "semanticZh": "害羞（已补偿）", "recipe": [{"source": "なごみ", "coefficient": 0.4}, {"source": "はぅ", "coefficient": 0.25}], "openCorrected": true},
+    {"index": 9, "name": "eye_face.f00_ikari_op_0", "semanticZh": "愤怒（已补偿）", "recipe": [{"source": "ｷﾘｯ", "coefficient": 1.0}], "openCorrected": true},
+    {"index": 10, "name": "eye_face.f00_sinken_op_0", "semanticZh": "认真（已补偿）", "recipe": [{"source": "ｷﾘｯ", "coefficient": 0.7}], "openCorrected": true},
+    {"index": 11, "name": "eye_face.f00_tumara_op_0", "semanticZh": "无聊（已补偿）", "recipe": [{"source": "じと目", "coefficient": 1.0}], "openCorrected": true},
+    {"index": 12, "name": "eye_face.f00_kurusi_op_0", "semanticZh": "痛苦（已补偿）", "recipe": [{"source": "じと目", "coefficient": 0.65}, {"source": "はぅ", "coefficient": 0.45}], "openCorrected": true},
+    {"index": 13, "name": "eye_face.f00_keno_op_0", "semanticZh": "厌恶（已补偿）", "recipe": [{"source": "じと目", "coefficient": 0.6}, {"source": "ｷﾘｯ", "coefficient": 0.45}], "openCorrected": true},
+    {"index": 14, "name": "eye_face.f00_sian_op_0", "semanticZh": "思虑（已补偿）", "recipe": [{"source": "じと目", "coefficient": 0.75}], "openCorrected": true},
+    {"index": 15, "name": "eye_face.f00_kanasi_op_0", "semanticZh": "悲伤（已补偿）", "recipe": [{"source": "はぅ", "coefficient": 1.0}], "openCorrected": true},
+    {"index": 16, "name": "eye_face.f00_naki_op_0", "semanticZh": "哭泣（已补偿）", "recipe": [{"source": "はぅ", "coefficient": 1.2}, {"source": "なごみ", "coefficient": 0.2}], "openCorrected": true},
+    {"index": 17, "name": "eye_face.f00_aseri_op_0", "semanticZh": "焦躁（已补偿）", "recipe": [{"source": "びっくり", "coefficient": 0.55}, {"source": "はぅ", "coefficient": 0.65}], "openCorrected": true},
+    {"index": 18, "name": "eye_face.f00_rakutan_op_0", "semanticZh": "沮丧（已补偿）", "recipe": [{"source": "じと目", "coefficient": 0.75}, {"source": "はぅ", "coefficient": 0.5}], "openCorrected": true},
+    {"index": 19, "name": "eye_face.f00_komaru_op_0", "semanticZh": "为难（已补偿）", "recipe": [{"source": "はぅ", "coefficient": 0.8}, {"source": "じと目", "coefficient": 0.25}], "openCorrected": true},
+    {"index": 20, "name": "eye_face.f00_doya_op_0", "semanticZh": "得意（已补偿）", "recipe": [{"source": "ｷﾘｯ", "coefficient": 0.8}, {"source": "なごみ", "coefficient": 0.25}], "openCorrected": true},
+    {"index": 21, "name": "eye_face.f00_gag_0", "semanticZh": "gag特殊表情", "recipe": [{"source": "白目", "coefficient": 1.0}]},
+    {"index": 22, "name": "eye_face.f00_gyul_op_0", "semanticZh": "gyul", "recipe": [{"source": "ウィンク", "coefficient": 1.0}]},
+    {"index": 23, "name": "eye_face.f00_gyur_op_0", "semanticZh": "gyur", "recipe": [{"source": "ウィンク右", "coefficient": 1.0}]},
+    {"index": 24, "name": "eye_face.f00_gyu_cl_0", "semanticZh": "gyu闭眼", "recipe": [{"source": "まばたき", "coefficient": 1.0}, {"source": "瞳小", "coefficient": 1.0}]},
+    {"index": 25, "name": "eye_face.f00_gyul02_op_0", "semanticZh": "gyul02", "recipe": [{"source": "じと目L", "coefficient": 1.0}, {"source": "瞳小L", "coefficient": 0.75}]},
+    {"index": 26, "name": "eye_face.f00_gyur02_op_0", "semanticZh": "gyur02", "recipe": [{"source": "じと目R", "coefficient": 1.0}, {"source": "瞳小R", "coefficient": 0.75}]},
+    {"index": 27, "name": "eye_face.f00_gyu02_cl_0", "semanticZh": "gyu02闭眼", "recipe": [{"source": "笑い", "coefficient": 1.0}, {"source": "瞳小", "coefficient": 1.0}]}
+  ],
+  "mouthChannels": [
+    {"index": 0, "name": "kuti_face.f00_def_cl_0", "semanticZh": "默认闭口", "recipe": [{"source": "口狭", "coefficient": 0.5}]},
+    {"index": 1, "name": "kuti_face.f00_def_op_0", "semanticZh": "默认开口", "recipe": [{"source": "あ", "coefficient": 0.55}, {"source": "口狭", "coefficient": 0.3}]},
+    {"index": 2, "name": "kuti_face.f00_egao_op_0", "semanticZh": "笑脸开口", "recipe": [{"source": "あ", "coefficient": 0.65}, {"source": "にやり", "coefficient": 0.45}]},
+    {"index": 3, "name": "kuti_face.f00_bisyou_op_0", "semanticZh": "微笑开口", "recipe": [{"source": "あ", "coefficient": 0.3}, {"source": "にやり", "coefficient": 0.6}]},
+    {"index": 4, "name": "kuti_face.f00_uresi_cl_0", "semanticZh": "开心闭口", "recipe": [{"source": "∧", "coefficient": 1.0}]},
+    {"index": 5, "name": "kuti_face.f00_uresi_op_0", "semanticZh": "开心开口", "recipe": [{"source": "あ", "coefficient": 0.85}, {"source": "にやり", "coefficient": 0.7}]},
+    {"index": 6, "name": "kuti_face.f00_uresi_s_op_0", "semanticZh": "开心s", "recipe": [{"source": "え", "coefficient": 0.65}, {"source": "にやり", "coefficient": 0.35}]},
+    {"index": 7, "name": "kuti_face.f00_uresi_ss_op_0", "semanticZh": "开心ss", "recipe": [{"source": "え", "coefficient": 0.4}, {"source": "にやり", "coefficient": 0.7}]},
+    {"index": 8, "name": "kuti_face.f00_doki_cl_0", "semanticZh": "心动闭口", "recipe": [{"source": "ん", "coefficient": 0.7}, {"source": "にやり", "coefficient": 0.4}]},
+    {"index": 9, "name": "kuti_face.f00_doki_s_op_0", "semanticZh": "心动s开口", "recipe": [{"source": "え", "coefficient": 0.65}, {"source": "にやり", "coefficient": 0.2}]},
+    {"index": 10, "name": "kuti_face.f00_doki_s_cl_0", "semanticZh": "心动s闭口", "recipe": [{"source": "ん", "coefficient": 0.8}, {"source": "にやり", "coefficient": 0.6}]},
+    {"index": 11, "name": "kuti_face.f00_doki_ss_cl_0", "semanticZh": "心动ss闭口", "recipe": [{"source": "ん", "coefficient": 1.0}, {"source": "にやり", "coefficient": 0.9}]},
+    {"index": 12, "name": "kuti_face.f00_doki_ss_op_0", "semanticZh": "心动ss开口", "recipe": [{"source": "う", "coefficient": 0.6}, {"source": "え", "coefficient": 0.4}]},
+    {"index": 13, "name": "kuti_face.f00_ikari_cl_0", "semanticZh": "愤怒闭口", "recipe": [{"source": "-", "coefficient": 1.1}]},
+    {"index": 14, "name": "kuti_face.f00_ikari_op_0", "semanticZh": "愤怒开口", "recipe": [{"source": "あ", "coefficient": 0.5}, {"source": "-", "coefficient": 0.7}]},
+    {"index": 15, "name": "kuti_face.f00_ikari02_op_0", "semanticZh": "愤怒2开口", "recipe": [{"source": "あ", "coefficient": 0.8}, {"source": "-", "coefficient": 1.0}]},
+    {"index": 16, "name": "kuti_face.f00_sinken02_op_0", "semanticZh": "认真1开口", "recipe": [{"source": "い", "coefficient": 0.5}, {"source": "お", "coefficient": 0.5}]},
+    {"index": 17, "name": "kuti_face.f00_sinken03_cl_0", "semanticZh": "认真2闭口", "recipe": [{"source": "口狭", "coefficient": 1.0}]},
+    {"index": 18, "name": "kuti_face.f00_sinken03_op_0", "semanticZh": "认真2开口", "recipe": [{"source": "あ", "coefficient": 1.0}, {"source": "-", "coefficient": 0.3}]},
+    {"index": 19, "name": "kuti_face.f00_keno_op_0", "semanticZh": "厌恶", "recipe": [{"source": "い", "coefficient": 0.8}, {"source": "-", "coefficient": 0.3}]},
+    {"index": 20, "name": "kuti_face.f00_sabisi_op_0", "semanticZh": "寂寞", "recipe": [{"source": "え", "coefficient": 0.75}, {"source": "-", "coefficient": 0.35}]},
+    {"index": 21, "name": "kuti_face.f00_aseri_op_0", "semanticZh": "焦躁", "recipe": [{"source": "あ", "coefficient": 0.2}, {"source": "え", "coefficient": 0.8}, {"source": "口狭", "coefficient": 0.3}]},
+    {"index": 22, "name": "kuti_face.f00_human_cl_0", "semanticZh": "不满闭口", "recipe": [{"source": "-", "coefficient": 1.0}]},
+    {"index": 23, "name": "kuti_face.f00_akire_op_0", "semanticZh": "吃惊", "recipe": [{"source": "う", "coefficient": 0.4}, {"source": "-", "coefficient": 0.5}]},
+    {"index": 24, "name": "kuti_face.f00_odoro_op_0", "semanticZh": "惊讶", "recipe": [{"source": "え", "coefficient": 0.55}, {"source": "お", "coefficient": 0.65}]},
+    {"index": 25, "name": "kuti_face.f00_odoro_s_op_0", "semanticZh": "惊讶s", "recipe": [{"source": "え", "coefficient": 0.65}, {"source": "お", "coefficient": 0.55}]},
+    {"index": 26, "name": "kuti_face.f00_doya_cl_0", "semanticZh": "得意闭口", "recipe": [{"source": "にやり", "coefficient": 1.2}]},
+    {"index": 27, "name": "kuti_face.f00_doya_op_0", "semanticZh": "得意开口", "recipe": [{"source": "え", "coefficient": 0.65}, {"source": "にやり", "coefficient": 1.0}]},
+    {"index": 28, "name": "kuti_face.f00_pero_cl_0", "semanticZh": "吐舌", "recipe": [{"source": "ぺろっ", "coefficient": 1.0}]},
+    {"index": 29, "name": "kuti_face.f00_name_op_0", "semanticZh": "舔舐", "recipe": [{"source": "ぺろっ", "coefficient": 1.0}, {"source": "あ", "coefficient": 0.4}]},
+    {"index": 30, "name": "kuti_face.f00_kuwae_op_0", "semanticZh": "吸吮", "recipe": [{"source": "口中狭", "coefficient": 1.0}, {"source": "う", "coefficient": 0.4}]},
+    {"index": 31, "name": "kuti_face.f00_kisu_op_0", "semanticZh": "亲吻", "recipe": [{"source": "う", "coefficient": 0.75}, {"source": "口狭", "coefficient": 0.4}]},
+    {"index": 32, "name": "kuti_face.f00_name02_op_0", "semanticZh": "张嘴吐舌", "recipe": [{"source": "ぺろっ", "coefficient": 1.0}, {"source": "あ", "coefficient": 0.8}]},
+    {"index": 33, "name": "kuti_face.f00_a_s_op_0", "semanticZh": "あ小", "recipe": [{"source": "あ", "coefficient": 0.55}]},
+    {"index": 34, "name": "kuti_face.f00_a_l_op_0", "semanticZh": "あ大", "recipe": [{"source": "あ", "coefficient": 1.0}]},
+    {"index": 35, "name": "kuti_face.f00_i_s_op_0", "semanticZh": "い小", "recipe": [{"source": "い", "coefficient": 0.55}]},
+    {"index": 36, "name": "kuti_face.f00_i_l_op_0", "semanticZh": "い大", "recipe": [{"source": "い", "coefficient": 1.0}]},
+    {"index": 37, "name": "kuti_face.f00_u_s_op_0", "semanticZh": "う小", "recipe": [{"source": "う", "coefficient": 0.55}]},
+    {"index": 38, "name": "kuti_face.f00_u_l_op_0", "semanticZh": "う大", "recipe": [{"source": "う", "coefficient": 1.0}]},
+    {"index": 39, "name": "kuti_face.f00_e_s_op_0", "semanticZh": "え小", "recipe": [{"source": "え", "coefficient": 0.55}]},
+    {"index": 40, "name": "kuti_face.f00_e_l_op_0", "semanticZh": "え大", "recipe": [{"source": "え", "coefficient": 1.0}]},
+    {"index": 41, "name": "kuti_face.f00_o_s_op_0", "semanticZh": "お小", "recipe": [{"source": "お", "coefficient": 0.55}]},
+    {"index": 42, "name": "kuti_face.f00_o_l_op_0", "semanticZh": "お大", "recipe": [{"source": "お", "coefficient": 1.0}]},
+    {"index": 43, "name": "kuti_face.f00_n_s_cl_0", "semanticZh": "ん小", "recipe": [{"source": "ん", "coefficient": 0.55}]},
+    {"index": 44, "name": "kuti_face.f00_n_l_cl_0", "semanticZh": "ん大", "recipe": [{"source": "ん", "coefficient": 1.0}]},
+    {"index": 45, "name": "kuti_face.f00_neko_cl_0", "semanticZh": "猫口闭口", "recipe": [{"source": "ω", "coefficient": 1.0}]},
+    {"index": 46, "name": "kuti_face.f00_neko_op_0", "semanticZh": "猫口开口", "recipe": [{"source": "ω", "coefficient": 1.0}, {"source": "あ", "coefficient": 0.5}]},
+    {"index": 47, "name": "kuti_face.f00_san_op_0", "semanticZh": "倒三角", "recipe": [{"source": "▲", "coefficient": 1.0}]},
+    {"index": 48, "name": "kuti_face.f00_niko_cl_0", "semanticZh": "变形微笑闭口", "recipe": [{"source": "∧", "coefficient": 1.0}]},
+    {"index": 49, "name": "kuti_face.f00_niko_op_0", "semanticZh": "变形微笑开口", "recipe": [{"source": "∧", "coefficient": 1.0}, {"source": "あ", "coefficient": 0.65}]},
+    {"index": 50, "name": "kuti_face.f00_mogu_op_0", "semanticZh": "mogu开口", "recipe": [{"source": "う", "coefficient": 0.55}, {"source": "口中後", "coefficient": 0.45}]},
+    {"index": 51, "name": "kuti_face.f00_mogu_cl_0", "semanticZh": "mogu闭口", "recipe": [{"source": "ん", "coefficient": 0.75}, {"source": "口中狭", "coefficient": 0.5}]},
+    {"index": 52, "name": "kuti_face.f00_tabe_op_0", "semanticZh": "进食开口", "recipe": [{"source": "あ", "coefficient": 0.6}, {"source": "口中後", "coefficient": 0.7}]}
+  ]
+}

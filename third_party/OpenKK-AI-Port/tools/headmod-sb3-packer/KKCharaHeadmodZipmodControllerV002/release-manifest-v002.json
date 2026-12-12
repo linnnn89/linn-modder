@@ -1,0 +1,92 @@
+{
+  "schema": "kkchara.headmod-zipmod-controller-release.v2",
+  "version": "V002",
+  "status": "READY_FAIL_CLOSED_RUNTIME_HANDOFF_ADAPTER_REUSING_VALIDATED_CLOTHING_ZIPMOD_ENGINE_V002",
+  "architecture": {
+    "mode": "THIN_HEAD_TYPE_ADAPTER_OVER_PINNED_GENERAL_AUTHORING_PUBLIC_ENTRIES",
+    "zipBuildImplementedLocally": false,
+    "collisionScanImplementedLocally": false,
+    "thumbnailBuildImplementedLocally": false,
+    "atomicDeploymentImplementedLocally": false,
+    "headTypeRuntimeSemanticsAuthority": "EXACT_HASH_BUILDER_HANDOFF",
+    "legacyNativeAbiOnlyPromotionAllowed": false
+  },
+  "dependencies": {
+    "headmodAdapterV001": {
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodZipmodControllerV001\\release-manifest-v001.json",
+      "bytes": 3635,
+      "sha256": "98FF0BA1B7332D48E41F9B3B5A33179B7C9FCABCD7B58463DCA12139CE79CF2D"
+    },
+    "zipmodAuthoringV001": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaZipmodAuthoringV001\\release-manifest-v001.json",
+      "bytes": 2272,
+      "sha256": "B39D047A38CD8AC0B8DB822D8F8153048D99DAAC891C54228D22DFDDE8370593"
+    }
+  },
+  "files": [
+    {
+      "role": "runtime-handoff-derived-package-adapter",
+      "path": "build_headmod_zipmod_v002.py",
+      "bytes": 17915,
+      "sha256": "BAEBD7B05B3B0378AED74D16B32B1DEAA24A883410838B962FCD206D189D606C"
+    },
+    {
+      "role": "exact-hash-deployment-delegating-to-general-authoring",
+      "path": "deploy_headmod_zipmod_v002.py",
+      "bytes": 7716,
+      "sha256": "4948DE5C15EA5C3DA7F9DC1F0388A85532E3493D9441AF44C30265E3D31F2F23"
+    },
+    {
+      "role": "runtime-packaging-handoff-contract",
+      "path": "headmod-runtime-packaging-handoff.schema.v1.json",
+      "bytes": 2849,
+      "sha256": "4F39030C519ECB2E82F0271EC2F98D4B93ECD7C770AB079C22DE7EC0D15A7047"
+    },
+    {
+      "role": "package-job-contract",
+      "path": "headmod-package-job.schema.v2.json",
+      "bytes": 1750,
+      "sha256": "56F37D788BEED42E8332E534E2A9E274FBC5F924C7B0918BA023A26771324918"
+    },
+    {
+      "role": "deployment-authorization-contract",
+      "path": "headmod-deployment-authorization.schema.v2.json",
+      "bytes": 1091,
+      "sha256": "389CAC79565FAB00B8C8930C114D21EC8B87BEFDC94D0CDF95E5BE5DC1F38B9C"
+    },
+    {
+      "role": "usage-and-boundaries",
+      "path": "README.md",
+      "bytes": 1980,
+      "sha256": "095836A92C1E2FD5C2BB76E37A1E035454E54FD3BF1CD3C8233C0FAD43B515E1"
+    },
+    {
+      "role": "contract-tests",
+      "path": "tests/test_controller_v002.py",
+      "bytes": 6742,
+      "sha256": "65545AC9670D654095B65361D0BBC759B8A8CCE34E3B8846FEBFD05B6AFF2E53"
+    }
+  ],
+  "validation": {
+    "pythonCompile": true,
+    "unitTestsPassed": 6,
+    "unitTestsFailed": 0,
+    "schemaJsonParse": true,
+    "realProjectPackageBuilt": false,
+    "deploymentPerformed": false,
+    "gameFilesModified": 0,
+    "projectFrozenCandidateFilesModified": 0
+  },
+  "boundaries": {
+    "packageRequiresQualifiedRuntimeHandoff": true,
+    "requiresRendererPlanAudit": true,
+    "requiresExpressionAbiAudit": true,
+    "requiresEyeLayerAudit": true,
+    "headTypeFieldsDerivedFromHandoff": true,
+    "buildAutoDeploy": false,
+    "deploymentRequiresSeparateExactHashAuthorization": true,
+    "runtimeProven": false,
+    "visualAccepted": false,
+    "productionAuthority": false
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "schema": "kkchara.head-runtime-profile.v1",
+  "name": "Ema head geometry and source appearance replay example",
+  "templateCard": "<KK_GAME_ROOT>/UserData/chara/female/[openkk] Sakuraba Ema Headmod v1.0.5 ShadingFix Test.png",
+  "outputDirectory": "<OPENKK_ROOT>\\artifacts\\sakuraba-ema-koikatu-port\\42-head-builder-followup-20260907-v001\\runtime-card-v001",
+  "cardName": "[openkk] Sakuraba Ema Headmod v1.0.5 BuilderProfile Review.png",
+  "parameters": [
+    {
+      "binding": {
+        "kind": "body",
+        "index": 1
+      },
+      "value": -0.1932159662246704
+    },
+    {
+      "binding": {
+        "kind": "face",
+        "index": 0
+      },
+      "value": 0.024619566276669502
+    },
+    {
+      "binding": {
+        "kind": "pupil",
+        "field": "pupilX"
+      },
+      "value": 0.5622584223747253
+    },
+    {
+      "binding": {
+        "kind": "pupil",
+        "field": "pupilY"
+      },
+      "value": 0.4270966947078705
+    },
+    {
+      "binding": {
+        "kind": "pupil",
+        "field": "pupilWidth"
+      },
+      "value": 0.8719353675842285
+    },
+    {
+      "binding": {
+        "kind": "pupil",
+        "field": "pupilHeight"
+      },
+      "value": 0.8319356441497803
+    },
+    {
+      "binding": {
+        "kind": "abmx",
+        "bone": "cf_J_FaceBase",
+        "field": "scale",
+        "axis": 2,
+        "boneLocation": 1
+      },
+      "value": 1.2153905630111694
+    },
+    {
+      "binding": {
+        "kind": "abmx",
+        "bone": "cf_j_neck",
+        "field": "position",
+        "axis": 1,
+        "boneLocation": 1
+      },
+      "value": 0.01981741260737783
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 0,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "position",
+        "axis": 0
+      },
+      "value": 0.0
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 0,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "position",
+        "axis": 1
+      },
+      "value": -2.250999927520752
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 0,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "position",
+        "axis": 2
+      },
+      "value": 1.6130000352859497
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 0,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "scale",
+        "axis": 0
+      },
+      "value": 1.0399999618530273
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 0,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "scale",
+        "axis": 1
+      },
+      "value": 1.0399999618530273
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 0,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "scale",
+        "axis": 2
+      },
+      "value": 1.0399999618530273
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 1,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "position",
+        "axis": 0
+      },
+      "value": 0.0
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 1,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "position",
+        "axis": 1
+      },
+      "value": -2.250999927520752
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 1,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "position",
+        "axis": 2
+      },
+      "value": 1.6130000352859497
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 1,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "scale",
+        "axis": 0
+      },
+      "value": 1.0399999618530273
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 1,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "scale",
+        "axis": 1
+      },
+      "value": 1.0399999618530273
+    },
+    {
+      "binding": {
+        "kind": "accessory",
+        "slot": 1,
+        "coordinates": "all",
+        "adjustment": 0,
+        "field": "scale",
+        "axis": 2
+      },
+      "value": 1.0399999618530273
+    }
+  ],
+  "accessoryGuards": [
+    {
+      "slot": 0,
+      "coordinates": "all",
+      "category": 121,
+      "id": 91062103,
+      "parent": "a_n_headtop"
+    },
+    {
+      "slot": 1,
+      "coordinates": "all",
+      "category": 121,
+      "id": 91062104,
+      "parent": "a_n_headtop"
+    }
+  ],
+  "appearance": [
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_face_00",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_face.png",
+      "shader": "Shader Forge/main_skin",
+      "renderers": [
+        "cf_O_face"
+      ],
+      "allowHeterogeneous": true
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_face_special",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_special.png",
+      "shader": "Shader Forge/main_skin",
+      "renderers": [
+        "cf_O_face"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_eyeline_00_up",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_face.png",
+      "shader": "Shader Forge/toon_eyew_lod0",
+      "renderers": [
+        "cf_O_face"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_sirome_00",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_face.png",
+      "shader": "Shader Forge/toon_eyew_lod0",
+      "renderers": [
+        "cf_O_face"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_mayuge_00",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_face.png",
+      "shader": "Shader Forge/toon_eyew_lod0",
+      "renderers": [
+        "cf_O_mayuge"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_hitomi_00_L",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_hitomi_L_KK.png",
+      "shader": "Shader Forge/toon_eye_lod0",
+      "renderers": [
+        "cf_Ohitomi_L02"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_hitomi_00_R",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<KK_GAME_ROOT>\\UserData\\KKChara\\me-wearable-controller-v001\\texture_staging\\ema-head-20260907-v001\\SakurabaEma_hitomi_R_KK.png",
+      "shader": "Shader Forge/toon_eye_lod0",
+      "renderers": [
+        "cf_Ohitomi_R02"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_mayuge_00",
+      "property": "Color",
+      "type": "color",
+      "value": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shader": "Shader Forge/toon_eyew_lod0",
+      "renderers": [
+        "cf_O_mayuge"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_face_00",
+      "property": "overcolor1",
+      "type": "color",
+      "value": [
+        1.0,
+        0.534,
+        0.534,
+        0.0
+      ],
+      "shader": "Shader Forge/main_skin",
+      "renderers": [
+        "cf_O_face"
+      ],
+      "allowHeterogeneous": true
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_face_00",
+      "property": "overcolor2",
+      "type": "color",
+      "value": [
+        1.0,
+        0.6862744,
+        0.6862744,
+        0.0
+      ],
+      "shader": "Shader Forge/main_skin",
+      "renderers": [
+        "cf_O_face"
+      ],
+      "allowHeterogeneous": true
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_face_00",
+      "property": "overcolor3",
+      "type": "color",
+      "value": [
+        0.8897059,
+        0.820649,
+        0.798118532,
+        0.0
+      ],
+      "shader": "Shader Forge/main_skin",
+      "renderers": [
+        "cf_O_face"
+      ],
+      "allowHeterogeneous": true
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_hitomi_00_L",
+      "property": "isHighLight",
+      "type": "float",
+      "value": 0.0,
+      "shader": "Shader Forge/toon_eye_lod0",
+      "renderers": [
+        "cf_Ohitomi_L02"
+      ]
+    },
+    {
+      "objectType": "Character",
+      "slot": 0,
+      "coordinates": [
+        0
+      ],
+      "material": "cf_m_hitomi_00_R",
+      "property": "isHighLight",
+      "type": "float",
+      "value": 0.0,
+      "shader": "Shader Forge/toon_eye_lod0",
+      "renderers": [
+        "cf_Ohitomi_R02"
+      ]
+    },
+    {
+      "objectType": "Accessory",
+      "slot": 0,
+      "coordinates": "all",
+      "material": "Mt_SakurabaEma_Hair",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<OPENKK_ROOT>\\artifacts\\sakuraba-ema-koikatu-port\\34-headmod-synchronized-proportions-20260907-v001\\export\\accessory.fbm\\T_SakurabaEma_Hair.png",
+      "shader": "Shader Forge/main_hair_front",
+      "renderers": [
+        "H01_HAIR_BACK__host",
+        "H01_HAIR_FRONT__host"
+      ]
+    },
+    {
+      "objectType": "Accessory",
+      "slot": 1,
+      "coordinates": "all",
+      "material": "Mt_SakurabaEma_Clothes02",
+      "property": "MainTex",
+      "type": "texture",
+      "value": "<OPENKK_ROOT>\\artifacts\\sakuraba-ema-koikatu-port\\34-headmod-synchronized-proportions-20260907-v001\\export\\accessory.fbm\\T_SakurabaEma_Clothes02.png",
+      "shader": "Shader Forge/main_hair_front",
+      "renderers": [
+        "H01_HAIR_ACCESSORY__host",
+        "HA01_FLOWER_DETAILS__host",
+        "HA01_HAIR_PINS__host",
+        "HA01_HAT__host"
+      ]
+    }
+  ],
+  "live": {
+    "controllerRoot": "<KK_GAME_ROOT>/UserData/KKChara/me-wearable-controller-v001",
+    "character": "chaF_001",
+    "coordinate": 0
+  },
+  "notes": "Pinned NeckFit geometry, original hair/hat source textures. HairMirror v003 has unresolved dark blocks and is deliberately not the generic restoration default. This example is not user visual acceptance; template card preview is preserved."
+}

@@ -1,0 +1,4501 @@
+{
+  "schema": "kkchara.headmod.full-morph-abi.v2",
+  "version": "2026-09-02",
+  "qualification": {
+    "rendererRoles": 18,
+    "nonEmptyMorphCarriers": 13,
+    "morphGroups": 15,
+    "nonBasisChannels": 491,
+    "requiredProof": [
+      "fresh Blender open",
+      "fresh SB3 FBX import",
+      "exact Morph group display names",
+      "exact channel names and order",
+      "FaceBlendShape target/index mapping"
+    ]
+  },
+  "authority": {
+    "stockBundle": "tools/headmod-sb3-packer/KKCharaheadmod/bo_head_00.unity3d",
+    "stockBundleSha256": "6fd5c9f9953952b14ba19aa2462fdbb1b6f20e14fdc8dae902ba4616a664888a",
+    "extractionMode": "read-only per-renderer ExportMorphFbx"
+  },
+  "eyeOpenCompensation": {
+    "runtimeOpenWeight": 0.84,
+    "runtimeCloseWeight": 0.16,
+    "targetGain": 1.1904761904761905,
+    "closeSubtract": -0.19047619047619047,
+    "correctionDelta": 0.19047619047619047,
+    "tutorialRoundedCloseSubtract": -0.2,
+    "authorRoundedPair": [
+      1.19,
+      -0.19
+    ],
+    "sliderMin": 0,
+    "sliderMax": 1,
+    "formula": "Open_corrected = 1.1904761904761905 * Open_target - 0.19047619047619047 * Close"
+  },
+  "materialEyeLookOffsets": {
+    "cf_Ohitomi_L02": [
+      -0.2,
+      -0.2
+    ],
+    "cf_Ohitomi_R02": [
+      0.2,
+      -0.2
+    ],
+    "note": "Material controller offsets; not eyelid open compensation."
+  },
+  "faceBlendShape": {
+    "targets": [
+      {
+        "controller": "EyebrowCtrl",
+        "targetOrder": 0,
+        "renderer": "cf_O_mayuge",
+        "patternCount": 17,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            32,
+            33
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 0,
+        "renderer": "cf_O_face",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            27
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 1,
+        "renderer": "cf_O_noseline",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 2,
+        "renderer": "cf_Ohitomi_L",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 3,
+        "renderer": "cf_Ohitomi_R",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 4,
+        "renderer": "cf_O_eyeline",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 5,
+        "renderer": "cf_O_eyeline_low",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 6,
+        "renderer": "cf_O_namida_L",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 7,
+        "renderer": "cf_O_namida_M",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "EyesCtrl",
+        "targetOrder": 8,
+        "renderer": "cf_O_namida_S",
+        "patternCount": 28,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "controller": "MouthCtrl",
+        "targetOrder": 0,
+        "renderer": "cf_O_face",
+        "patternCount": 43,
+        "closedOpenChannelPairs": [
+          [
+            28,
+            29
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            32,
+            33
+          ],
+          [
+            31,
+            34
+          ],
+          [
+            31,
+            35
+          ],
+          [
+            36,
+            37
+          ],
+          [
+            38,
+            37
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            41,
+            43
+          ],
+          [
+            39,
+            44
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            45,
+            47
+          ],
+          [
+            39,
+            48
+          ],
+          [
+            45,
+            49
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            39,
+            51
+          ],
+          [
+            28,
+            52
+          ],
+          [
+            28,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            56,
+            56
+          ],
+          [
+            28,
+            57
+          ],
+          [
+            28,
+            58
+          ],
+          [
+            59,
+            59
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            71,
+            61
+          ],
+          [
+            72,
+            62
+          ],
+          [
+            71,
+            63
+          ],
+          [
+            72,
+            64
+          ],
+          [
+            71,
+            65
+          ],
+          [
+            72,
+            66
+          ],
+          [
+            71,
+            67
+          ],
+          [
+            72,
+            68
+          ],
+          [
+            71,
+            69
+          ],
+          [
+            72,
+            70
+          ],
+          [
+            71,
+            71
+          ],
+          [
+            72,
+            72
+          ],
+          [
+            73,
+            74
+          ],
+          [
+            75,
+            75
+          ],
+          [
+            76,
+            77
+          ],
+          [
+            78,
+            80
+          ],
+          [
+            79,
+            78
+          ],
+          [
+            50,
+            50
+          ]
+        ]
+      },
+      {
+        "controller": "MouthCtrl",
+        "targetOrder": 1,
+        "renderer": "cf_O_noseline",
+        "patternCount": 43,
+        "closedOpenChannelPairs": [
+          [
+            25,
+            26
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            28,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            35,
+            34
+          ],
+          [
+            36,
+            37
+          ],
+          [
+            38,
+            39
+          ],
+          [
+            38,
+            40
+          ],
+          [
+            36,
+            41
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            42,
+            44
+          ],
+          [
+            36,
+            45
+          ],
+          [
+            42,
+            46
+          ],
+          [
+            47,
+            67
+          ],
+          [
+            36,
+            48
+          ],
+          [
+            25,
+            49
+          ],
+          [
+            25,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            53,
+            53
+          ],
+          [
+            25,
+            54
+          ],
+          [
+            25,
+            55
+          ],
+          [
+            56,
+            56
+          ],
+          [
+            57,
+            57
+          ],
+          [
+            68,
+            58
+          ],
+          [
+            69,
+            59
+          ],
+          [
+            68,
+            60
+          ],
+          [
+            69,
+            61
+          ],
+          [
+            68,
+            62
+          ],
+          [
+            69,
+            63
+          ],
+          [
+            68,
+            64
+          ],
+          [
+            69,
+            65
+          ],
+          [
+            68,
+            66
+          ],
+          [
+            69,
+            67
+          ],
+          [
+            68,
+            68
+          ],
+          [
+            69,
+            69
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            70,
+            70
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            29,
+            41
+          ],
+          [
+            69,
+            29
+          ],
+          [
+            47,
+            47
+          ]
+        ]
+      },
+      {
+        "controller": "MouthCtrl",
+        "targetOrder": 2,
+        "renderer": "cf_O_tooth",
+        "patternCount": 43,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            22,
+            37
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            31,
+            31
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            0,
+            33
+          ],
+          [
+            0,
+            34
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            0,
+            36
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            37,
+            37
+          ],
+          [
+            0,
+            38
+          ],
+          [
+            0,
+            38
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            22,
+            22
+          ]
+        ]
+      },
+      {
+        "controller": "MouthCtrl",
+        "targetOrder": 3,
+        "renderer": "cf_O_canine",
+        "patternCount": 43,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            22,
+            37
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            31,
+            31
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            0,
+            33
+          ],
+          [
+            0,
+            34
+          ],
+          [
+            0,
+            36
+          ],
+          [
+            0,
+            36
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            37
+          ],
+          [
+            37,
+            37
+          ],
+          [
+            0,
+            38
+          ],
+          [
+            0,
+            38
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            22,
+            22
+          ]
+        ]
+      },
+      {
+        "controller": "MouthCtrl",
+        "targetOrder": 4,
+        "renderer": "o_tang",
+        "patternCount": 43,
+        "closedOpenChannelPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            22,
+            35
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            31,
+            31
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            0,
+            33
+          ],
+          [
+            0,
+            34
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            35,
+            35
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            22,
+            22
+          ]
+        ]
+      }
+    ],
+    "eyeLookCorrect": [
+      0,
+      0.33,
+      0.17
+    ],
+    "foregroundQueues": [
+      {
+        "queue": "lstSrqcEyebrow",
+        "order": 0,
+        "renderer": "cf_O_mayuge",
+        "materialSlot": 0,
+        "sourceQueue": 2800,
+        "targetQueue": 2900,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 0,
+        "renderer": "cf_O_eyeline",
+        "materialSlot": 0,
+        "sourceQueue": 2803,
+        "targetQueue": 2903,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 1,
+        "renderer": "cf_O_eyeline_low",
+        "materialSlot": 0,
+        "sourceQueue": 2803,
+        "targetQueue": 2903,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 2,
+        "renderer": "cf_Ohitomi_L",
+        "materialSlot": 0,
+        "sourceQueue": 2801,
+        "targetQueue": 2901,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 3,
+        "renderer": "cf_Ohitomi_R",
+        "materialSlot": 0,
+        "sourceQueue": 2801,
+        "targetQueue": 2901,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 4,
+        "renderer": "cf_Ohitomi_L02",
+        "materialSlot": 0,
+        "sourceQueue": 2802,
+        "targetQueue": 2902,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 5,
+        "renderer": "cf_Ohitomi_R02",
+        "materialSlot": 0,
+        "sourceQueue": 2802,
+        "targetQueue": 2902,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 6,
+        "renderer": "cf_O_gag_eye_00",
+        "materialSlot": 0,
+        "sourceQueue": 2802,
+        "targetQueue": 2902,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 7,
+        "renderer": "cf_O_gag_eye_01",
+        "materialSlot": 0,
+        "sourceQueue": 2802,
+        "targetQueue": 2902,
+        "enabled": true
+      },
+      {
+        "queue": "lstSrqcEyes",
+        "order": 8,
+        "renderer": "cf_O_gag_eye_02",
+        "materialSlot": 0,
+        "sourceQueue": 2802,
+        "targetQueue": 2902,
+        "enabled": true
+      }
+    ]
+  },
+  "renderers": [
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/cf_O_canine",
+      "renderer": "cf_O_canine",
+      "expectedChannels": 39,
+      "controller": "MouthCtrl",
+      "morphGroups": [
+        "kuti_yaeba [cf_O_canine_0]"
+      ],
+      "exportObject": "cf_O_canine_0",
+      "vertexCount": 42,
+      "exportFbxSha256": "21b26f8e0e75d1453daf1a586c1f1003ce57f006607e3842ea2d898688de48d8"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/cf_O_face",
+      "renderer": "cf_O_face",
+      "expectedChannels": 81,
+      "controller": "EyesCtrl+MouthCtrl",
+      "morphGroups": [
+        "eye_face [cf_O_face_0]",
+        "kuti_face [cf_O_face_0]"
+      ],
+      "exportObject": "cf_O_face_0",
+      "vertexCount": 2695,
+      "exportFbxSha256": "4f0955b5822a7c4ac6526ba2b9af7af8b1a8dc7f910c4db7ac111c5d9936b91a"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/cf_O_mayuge",
+      "renderer": "cf_O_mayuge",
+      "expectedChannels": 34,
+      "controller": "EyebrowCtrl",
+      "morphGroups": [
+        "mayuge [cf_O_mayuge_0]"
+      ],
+      "exportObject": "cf_O_mayuge_0",
+      "vertexCount": 298,
+      "exportFbxSha256": "b39dab5d7d007f98789b940969c620d604e5d8e73e543a27b4391da83806c1d4"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/cf_O_noseline",
+      "renderer": "cf_O_noseline",
+      "expectedChannels": 73,
+      "controller": "EyesCtrl+MouthCtrl",
+      "morphGroups": [
+        "eye_nose [cf_O_noseline_0]",
+        "kuti_nose [cf_O_noseline_0]"
+      ],
+      "exportObject": "cf_O_noseline_0",
+      "vertexCount": 90,
+      "exportFbxSha256": "201bf0c4d196b0e58bd1ec8033bfd86e6fa9ff83c07396c34e00ae3bf5194d4c"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/cf_O_tooth",
+      "renderer": "cf_O_tooth",
+      "expectedChannels": 39,
+      "controller": "MouthCtrl",
+      "morphGroups": [
+        "kuti_ha [cf_O_tooth_0]"
+      ],
+      "exportObject": "cf_O_tooth_0",
+      "vertexCount": 242,
+      "exportFbxSha256": "321627dc2d0ff226c94bf3750ec9b42342a18a165e4bd6c8d261e12daa617e65"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_O_eyeline",
+      "renderer": "cf_O_eyeline",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_line_u [cf_O_eyeline_0]"
+      ],
+      "exportObject": "cf_O_eyeline_0",
+      "vertexCount": 364,
+      "exportFbxSha256": "e2e7c44803c55f0a18f0bbdaadb371c456899f4dbaafab7fbe40126de71f5de3"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_O_eyeline_low",
+      "renderer": "cf_O_eyeline_low",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_line_l [cf_O_eyeline_low_0]"
+      ],
+      "exportObject": "cf_O_eyeline_low_0",
+      "vertexCount": 364,
+      "exportFbxSha256": "7e33d2319094f5710f7ce889f2927034ec3e4c694a50697a176237b4b7cfa52e"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_O_namida_L",
+      "renderer": "cf_O_namida_L",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_naL [cf_O_namida_L_0]"
+      ],
+      "exportObject": "cf_O_namida_L_0",
+      "vertexCount": 494,
+      "exportFbxSha256": "4045ba6c8509542255e0d940103c0c064bab469ec1fcbc7d9ec496126e9dea04"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_O_namida_M",
+      "renderer": "cf_O_namida_M",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_naM [cf_O_namida_M_0]"
+      ],
+      "exportObject": "cf_O_namida_M_0",
+      "vertexCount": 364,
+      "exportFbxSha256": "005f064abdc5c0f01273333b3f6093fae60cdae06904f451f3ad24d5572d09b6"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_O_namida_S",
+      "renderer": "cf_O_namida_S",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_naS [cf_O_namida_S_0]"
+      ],
+      "exportObject": "cf_O_namida_S_0",
+      "vertexCount": 304,
+      "exportFbxSha256": "f47b2febc73b516649508e692835baf3efdaf411fe647b3dae47a7040a98a813"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_Ohitomi_L",
+      "renderer": "cf_Ohitomi_L",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_siroL [cf_Ohitomi_L_0]"
+      ],
+      "exportObject": "cf_Ohitomi_L_0",
+      "vertexCount": 107,
+      "exportFbxSha256": "c63357f17dfcc2f46e48b76c226c30d2fb5981db74ebb3c1e3c1e35bc93a8116"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/cf_Ohitomi_R",
+      "renderer": "cf_Ohitomi_R",
+      "expectedChannels": 27,
+      "controller": "EyesCtrl",
+      "morphGroups": [
+        "eye_siroR [cf_Ohitomi_R_0]"
+      ],
+      "exportObject": "cf_Ohitomi_R_0",
+      "vertexCount": 107,
+      "exportFbxSha256": "4033e16128a001d4c9efeb43ae7a6a4c20ce938b7af3d617d118ff998ec71bfe"
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/n_hitomi/cf_Ohitomi_L02",
+      "renderer": "cf_Ohitomi_L02",
+      "expectedChannels": 0,
+      "controller": "MaterialEyeLook",
+      "morphGroups": []
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_eyebase/n_hitomi/cf_Ohitomi_R02",
+      "renderer": "cf_Ohitomi_R02",
+      "expectedChannels": 0,
+      "controller": "MaterialEyeLook",
+      "morphGroups": []
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_special/cf_O_gag_eye_00",
+      "renderer": "cf_O_gag_eye_00",
+      "expectedChannels": 0,
+      "controller": "SpecialEyeRole",
+      "morphGroups": []
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_special/cf_O_gag_eye_01",
+      "renderer": "cf_O_gag_eye_01",
+      "expectedChannels": 0,
+      "controller": "SpecialEyeRole",
+      "morphGroups": []
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/n_special/cf_O_gag_eye_02",
+      "renderer": "cf_O_gag_eye_02",
+      "expectedChannels": 0,
+      "controller": "SpecialEyeRole",
+      "morphGroups": []
+    },
+    {
+      "nativePath": "N_tonn_face/N_cf_haed/o_tang",
+      "renderer": "o_tang",
+      "expectedChannels": 36,
+      "controller": "MouthCtrl",
+      "morphGroups": [
+        "kuti_sita [o_tang_0]"
+      ],
+      "exportObject": "o_tang_0",
+      "vertexCount": 246,
+      "exportFbxSha256": "bd79f29c697b522428dae266085204cdf7a5ede1fe35c6ae9a278cd1614d805c"
+    }
+  ],
+  "morphGroups": [
+    {
+      "renderer": "cf_O_canine",
+      "exportObject": "cf_O_canine_0",
+      "clip": "kuti_yaeba",
+      "morphDisplayName": "kuti_yaeba [cf_O_canine_0]",
+      "channelCount": 39,
+      "channels": [
+        {
+          "index": 0,
+          "name": "kuti_yaeba.y00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "kuti_yaeba.y00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "kuti_yaeba.y00_egao_op_0"
+        },
+        {
+          "index": 3,
+          "name": "kuti_yaeba.y00_bisyou_op1_0"
+        },
+        {
+          "index": 4,
+          "name": "kuti_yaeba.y00_uresi_cl_0"
+        },
+        {
+          "index": 5,
+          "name": "kuti_yaeba.y00_uresi_op_0"
+        },
+        {
+          "index": 6,
+          "name": "kuti_yaeba.y00_uresi_s_op_0"
+        },
+        {
+          "index": 7,
+          "name": "kuti_yaeba.y00_uresi_ss_op_0"
+        },
+        {
+          "index": 8,
+          "name": "kuti_yaeba.y00_doki_cl_0"
+        },
+        {
+          "index": 9,
+          "name": "kuti_yaeba.y00_doki_s_op_0"
+        },
+        {
+          "index": 10,
+          "name": "kuti_yaeba.y00_doki_s_cl_0"
+        },
+        {
+          "index": 11,
+          "name": "kuti_yaeba.y00_doki_ss_cl_0"
+        },
+        {
+          "index": 12,
+          "name": "kuti_yaeba.y00_doki_ss_op_0"
+        },
+        {
+          "index": 13,
+          "name": "kuti_yaeba.y00_ikari_cl_0"
+        },
+        {
+          "index": 14,
+          "name": "kuti_yaeba.y00_ikari_op_0"
+        },
+        {
+          "index": 15,
+          "name": "kuti_yaeba.y00_ikari02_op_0"
+        },
+        {
+          "index": 16,
+          "name": "kuti_yaeba.y00_sinken02_op_0"
+        },
+        {
+          "index": 17,
+          "name": "kuti_yaeba.y00_sinken03_cl_0"
+        },
+        {
+          "index": 18,
+          "name": "kuti_yaeba.y00_sinken03_op_0"
+        },
+        {
+          "index": 19,
+          "name": "kuti_yaeba.y00_keno_op_0"
+        },
+        {
+          "index": 20,
+          "name": "kuti_yaeba.y00_sabisi_op_0"
+        },
+        {
+          "index": 21,
+          "name": "kuti_yaeba.y00_aseri_op_0"
+        },
+        {
+          "index": 22,
+          "name": "kuti_yaeba.y00_human_cl_0"
+        },
+        {
+          "index": 23,
+          "name": "kuti_yaeba.y00_akire_op_0"
+        },
+        {
+          "index": 24,
+          "name": "kuti_yaeba.y00_odoro_op_0"
+        },
+        {
+          "index": 25,
+          "name": "kuti_yaeba.y00_odoro_s_op_0"
+        },
+        {
+          "index": 26,
+          "name": "kuti_yaeba.y00_doya_cl_0"
+        },
+        {
+          "index": 27,
+          "name": "kuti_yaeba.y00_doya_op_0"
+        },
+        {
+          "index": 28,
+          "name": "kuti_yaeba.y00_pero_cl_0"
+        },
+        {
+          "index": 29,
+          "name": "kuti_yaeba.y00_name_op_0"
+        },
+        {
+          "index": 30,
+          "name": "kuti_yaeba.y00_kuwae_op_0"
+        },
+        {
+          "index": 31,
+          "name": "kuti_yaeba.y00_kisu_op_0"
+        },
+        {
+          "index": 32,
+          "name": "kuti_yaeba.y00_name02_op_0"
+        },
+        {
+          "index": 33,
+          "name": "kuti_yaeba.y00_a_s_op_0"
+        },
+        {
+          "index": 34,
+          "name": "kuti_yaeba.y00_a_l_op_0"
+        },
+        {
+          "index": 35,
+          "name": "kuti_yaeba.y00_i_s_cl_0"
+        },
+        {
+          "index": 36,
+          "name": "kuti_yaeba.y00_i_l_cl_0"
+        },
+        {
+          "index": 37,
+          "name": "kuti_yaeba.y00_e_l_op_0"
+        },
+        {
+          "index": 38,
+          "name": "kuti_yaeba.y00_niko_op_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_face",
+      "exportObject": "cf_O_face_0",
+      "clip": "eye_face",
+      "morphDisplayName": "eye_face [cf_O_face_0]",
+      "channelCount": 28,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_face.f00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_face.f00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_face.f00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_face.f00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_face.f00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_face.f00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_face.f00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_face.f00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_face.f00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_face.f00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_face.f00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_face.f00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_face.f00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_face.f00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_face.f00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_face.f00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_face.f00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_face.f00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_face.f00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_face.f00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_face.f00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_face.f00_gag_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_face.f00_gyul_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_face.f00_gyur_op_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_face.f00_gyu_cl_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_face.f00_gyul02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_face.f00_gyur02_op_0"
+        },
+        {
+          "index": 27,
+          "name": "eye_face.f00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_face",
+      "exportObject": "cf_O_face_0",
+      "clip": "kuti_face",
+      "morphDisplayName": "kuti_face [cf_O_face_0]",
+      "channelCount": 53,
+      "channels": [
+        {
+          "index": 28,
+          "name": "kuti_face.f00_def_cl_0"
+        },
+        {
+          "index": 29,
+          "name": "kuti_face.f00_def_op_0"
+        },
+        {
+          "index": 30,
+          "name": "kuti_face.f00_egao_op_0"
+        },
+        {
+          "index": 31,
+          "name": "kuti_face.f00_bisyou_op_0"
+        },
+        {
+          "index": 32,
+          "name": "kuti_face.f00_uresi_cl_0"
+        },
+        {
+          "index": 33,
+          "name": "kuti_face.f00_uresi_op_0"
+        },
+        {
+          "index": 34,
+          "name": "kuti_face.f00_uresi_s_op_0"
+        },
+        {
+          "index": 35,
+          "name": "kuti_face.f00_uresi_ss_op_0"
+        },
+        {
+          "index": 36,
+          "name": "kuti_face.f00_doki_cl_0"
+        },
+        {
+          "index": 37,
+          "name": "kuti_face.f00_doki_s_op_0"
+        },
+        {
+          "index": 38,
+          "name": "kuti_face.f00_doki_s_cl_0"
+        },
+        {
+          "index": 39,
+          "name": "kuti_face.f00_doki_ss_cl_0"
+        },
+        {
+          "index": 40,
+          "name": "kuti_face.f00_doki_ss_op_0"
+        },
+        {
+          "index": 41,
+          "name": "kuti_face.f00_ikari_cl_0"
+        },
+        {
+          "index": 42,
+          "name": "kuti_face.f00_ikari_op_0"
+        },
+        {
+          "index": 43,
+          "name": "kuti_face.f00_ikari02_op_0"
+        },
+        {
+          "index": 44,
+          "name": "kuti_face.f00_sinken02_op_0"
+        },
+        {
+          "index": 45,
+          "name": "kuti_face.f00_sinken03_cl_0"
+        },
+        {
+          "index": 46,
+          "name": "kuti_face.f00_sinken03_op_0"
+        },
+        {
+          "index": 47,
+          "name": "kuti_face.f00_keno_op_0"
+        },
+        {
+          "index": 48,
+          "name": "kuti_face.f00_sabisi_op_0"
+        },
+        {
+          "index": 49,
+          "name": "kuti_face.f00_aseri_op_0"
+        },
+        {
+          "index": 50,
+          "name": "kuti_face.f00_human_cl_0"
+        },
+        {
+          "index": 51,
+          "name": "kuti_face.f00_akire_op_0"
+        },
+        {
+          "index": 52,
+          "name": "kuti_face.f00_odoro_op_0"
+        },
+        {
+          "index": 53,
+          "name": "kuti_face.f00_odoro_s_op_0"
+        },
+        {
+          "index": 54,
+          "name": "kuti_face.f00_doya_cl_0"
+        },
+        {
+          "index": 55,
+          "name": "kuti_face.f00_doya_op_0"
+        },
+        {
+          "index": 56,
+          "name": "kuti_face.f00_pero_cl_0"
+        },
+        {
+          "index": 57,
+          "name": "kuti_face.f00_name_op_0"
+        },
+        {
+          "index": 58,
+          "name": "kuti_face.f00_kuwae_op_0"
+        },
+        {
+          "index": 59,
+          "name": "kuti_face.f00_kisu_op_0"
+        },
+        {
+          "index": 60,
+          "name": "kuti_face.f00_name02_op_0"
+        },
+        {
+          "index": 61,
+          "name": "kuti_face.f00_a_s_op_0"
+        },
+        {
+          "index": 62,
+          "name": "kuti_face.f00_a_l_op_0"
+        },
+        {
+          "index": 63,
+          "name": "kuti_face.f00_i_s_op_0"
+        },
+        {
+          "index": 64,
+          "name": "kuti_face.f00_i_l_op_0"
+        },
+        {
+          "index": 65,
+          "name": "kuti_face.f00_u_s_op_0"
+        },
+        {
+          "index": 66,
+          "name": "kuti_face.f00_u_l_op_0"
+        },
+        {
+          "index": 67,
+          "name": "kuti_face.f00_e_s_op_0"
+        },
+        {
+          "index": 68,
+          "name": "kuti_face.f00_e_l_op_0"
+        },
+        {
+          "index": 69,
+          "name": "kuti_face.f00_o_s_op_0"
+        },
+        {
+          "index": 70,
+          "name": "kuti_face.f00_o_l_op_0"
+        },
+        {
+          "index": 71,
+          "name": "kuti_face.f00_n_s_cl_0"
+        },
+        {
+          "index": 72,
+          "name": "kuti_face.f00_n_l_cl_0"
+        },
+        {
+          "index": 73,
+          "name": "kuti_face.f00_neko_cl_0"
+        },
+        {
+          "index": 74,
+          "name": "kuti_face.f00_neko_op_0"
+        },
+        {
+          "index": 75,
+          "name": "kuti_face.f00_san_op_0"
+        },
+        {
+          "index": 76,
+          "name": "kuti_face.f00_niko_cl_0"
+        },
+        {
+          "index": 77,
+          "name": "kuti_face.f00_niko_op_0"
+        },
+        {
+          "index": 78,
+          "name": "kuti_face.f00_mogu_op_0"
+        },
+        {
+          "index": 79,
+          "name": "kuti_face.f00_mogu_cl_0"
+        },
+        {
+          "index": 80,
+          "name": "kuti_face.f00_tabe_op_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_mayuge",
+      "exportObject": "cf_O_mayuge_0",
+      "clip": "mayuge",
+      "morphDisplayName": "mayuge [cf_O_mayuge_0]",
+      "channelCount": 34,
+      "channels": [
+        {
+          "index": 0,
+          "name": "mayuge.mayu00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "mayuge.mayu00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "mayuge.mayu00_oko_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "mayuge.mayu00_oko_op_0"
+        },
+        {
+          "index": 4,
+          "name": "mayuge.mayu00_koma_cl_0"
+        },
+        {
+          "index": 5,
+          "name": "mayuge.mayu00_koma_op_0"
+        },
+        {
+          "index": 6,
+          "name": "mayuge.mayu00_tmara_cl_0"
+        },
+        {
+          "index": 7,
+          "name": "mayuge.mayu00_tmara_op_0"
+        },
+        {
+          "index": 8,
+          "name": "mayuge.mayu00_gimoL_cl_0"
+        },
+        {
+          "index": 9,
+          "name": "mayuge.mayu00_gimoL_op_0"
+        },
+        {
+          "index": 10,
+          "name": "mayuge.mayu00_gimoR_cl_0"
+        },
+        {
+          "index": 11,
+          "name": "mayuge.mayu00_gimoR_op_0"
+        },
+        {
+          "index": 12,
+          "name": "mayuge.mayu00_sianL_cl_0"
+        },
+        {
+          "index": 13,
+          "name": "mayuge.mayu00_sianL_op_0"
+        },
+        {
+          "index": 14,
+          "name": "mayuge.mayu00_sianR_cl_0"
+        },
+        {
+          "index": 15,
+          "name": "mayuge.mayu00_sianR_op_0"
+        },
+        {
+          "index": 16,
+          "name": "mayuge.mayu00_oko2L_cl_0"
+        },
+        {
+          "index": 17,
+          "name": "mayuge.mayu00_oko2L_op_0"
+        },
+        {
+          "index": 18,
+          "name": "mayuge.mayu00_oko2R_cl_0"
+        },
+        {
+          "index": 19,
+          "name": "mayuge.mayu00_oko2R_op_0"
+        },
+        {
+          "index": 20,
+          "name": "mayuge.mayu00_sinken_cl_0"
+        },
+        {
+          "index": 21,
+          "name": "mayuge.mayu00_sinken_op_0"
+        },
+        {
+          "index": 22,
+          "name": "mayuge.mayu00_huan_cl_0"
+        },
+        {
+          "index": 23,
+          "name": "mayuge.mayu00_huan_op_0"
+        },
+        {
+          "index": 24,
+          "name": "mayuge.mayu00_odoro_cl_0"
+        },
+        {
+          "index": 25,
+          "name": "mayuge.mayu00_odoro_op_0"
+        },
+        {
+          "index": 26,
+          "name": "mayuge.mayu00_rakutan_cl_0"
+        },
+        {
+          "index": 27,
+          "name": "mayuge.mayu00_rakutan_op_0"
+        },
+        {
+          "index": 28,
+          "name": "mayuge.mayu00_doya_cl_0"
+        },
+        {
+          "index": 29,
+          "name": "mayuge.mayu00_doya_op_0"
+        },
+        {
+          "index": 30,
+          "name": "mayuge.mayu00_winkl_cl_0"
+        },
+        {
+          "index": 31,
+          "name": "mayuge.mayu00_winkl_op_0"
+        },
+        {
+          "index": 32,
+          "name": "mayuge.mayu00_winkr_cl_0"
+        },
+        {
+          "index": 33,
+          "name": "mayuge.mayu00_winkr_op_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_noseline",
+      "exportObject": "cf_O_noseline_0",
+      "clip": "eye_nose",
+      "morphDisplayName": "eye_nose [cf_O_noseline_0]",
+      "channelCount": 25,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_nose.nl00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_nose.nl00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_nose.nl00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_nose.nl00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_nose.nl00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_nose.nl00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_nose.nl00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_nose.nl00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_nose.nl00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_nose.nl00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_nose.nl00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_nose.nl00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_nose.nl00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_nose.nl00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_nose.nl00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_nose.nl00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_nose.nl00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_nose.nl00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_nose.nl00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_nose.nl00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_nose.nl00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_nose.nl00_gag_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_nose.nl00_gyul_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_nose.nl00_gyur_op_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_nose.nl00_gyu_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_noseline",
+      "exportObject": "cf_O_noseline_0",
+      "clip": "kuti_nose",
+      "morphDisplayName": "kuti_nose [cf_O_noseline_0]",
+      "channelCount": 48,
+      "channels": [
+        {
+          "index": 25,
+          "name": "kuti_nose.nl00_def_cl_0"
+        },
+        {
+          "index": 26,
+          "name": "kuti_nose.nl00_def_op_0"
+        },
+        {
+          "index": 27,
+          "name": "kuti_nose.nl00_egao_op_0"
+        },
+        {
+          "index": 28,
+          "name": "kuti_nose.nl00_bisyou_op_0"
+        },
+        {
+          "index": 29,
+          "name": "kuti_nose.nl00_uresi_cl_0"
+        },
+        {
+          "index": 30,
+          "name": "kuti_nose.nl00_uresi_op_0"
+        },
+        {
+          "index": 31,
+          "name": "kuti_nose.nl00_uresi_s_op_0"
+        },
+        {
+          "index": 32,
+          "name": "kuti_nose.nl00_uresi_ss_op_0"
+        },
+        {
+          "index": 33,
+          "name": "kuti_nose.nl00_doki_cl_0"
+        },
+        {
+          "index": 34,
+          "name": "kuti_nose.nl00_doki_s_op_0"
+        },
+        {
+          "index": 35,
+          "name": "kuti_nose.nl00_doki_s_cl_0"
+        },
+        {
+          "index": 36,
+          "name": "kuti_nose.nl00_doki_ss_cl_0"
+        },
+        {
+          "index": 37,
+          "name": "kuti_nose.nl00_doki_ss_op_0"
+        },
+        {
+          "index": 38,
+          "name": "kuti_nose.nl00_ikari_cl_0"
+        },
+        {
+          "index": 39,
+          "name": "kuti_nose.nl00_ikari_op_0"
+        },
+        {
+          "index": 40,
+          "name": "kuti_nose.nl00_ikari02_op_0"
+        },
+        {
+          "index": 41,
+          "name": "kuti_nose.nl00_sinken02_op_0"
+        },
+        {
+          "index": 42,
+          "name": "kuti_nose.nl00_sinken03_cl_0"
+        },
+        {
+          "index": 43,
+          "name": "kuti_nose.nl00_sinken03_op_0"
+        },
+        {
+          "index": 44,
+          "name": "kuti_nose.nl00_keno_op_0"
+        },
+        {
+          "index": 45,
+          "name": "kuti_nose.nl00_sabisi_op_0"
+        },
+        {
+          "index": 46,
+          "name": "kuti_nose.nl00_aseri_op_0"
+        },
+        {
+          "index": 47,
+          "name": "kuti_nose.nl00_human_cl_0"
+        },
+        {
+          "index": 48,
+          "name": "kuti_nose.nl00_akire_op_0"
+        },
+        {
+          "index": 49,
+          "name": "kuti_nose.nl00_odoro_op_0"
+        },
+        {
+          "index": 50,
+          "name": "kuti_nose.nl00_odoro_s_op_0"
+        },
+        {
+          "index": 51,
+          "name": "kuti_nose.nl00_doya_cl_0"
+        },
+        {
+          "index": 52,
+          "name": "kuti_nose.nl00_doya_op_0"
+        },
+        {
+          "index": 53,
+          "name": "kuti_nose.nl00_pero_cl_0"
+        },
+        {
+          "index": 54,
+          "name": "kuti_nose.nl00_name_op_0"
+        },
+        {
+          "index": 55,
+          "name": "kuti_nose.nl00_kuwae_op_0"
+        },
+        {
+          "index": 56,
+          "name": "kuti_nose.nl00_kisu_op_0"
+        },
+        {
+          "index": 57,
+          "name": "kuti_nose.nl00_name02_op_0"
+        },
+        {
+          "index": 58,
+          "name": "kuti_nose.nl00_a_s_op_0"
+        },
+        {
+          "index": 59,
+          "name": "kuti_nose.nl00_a_l_op_0"
+        },
+        {
+          "index": 60,
+          "name": "kuti_nose.nl00_i_s_op_0"
+        },
+        {
+          "index": 61,
+          "name": "kuti_nose.nl00_i_l_op_0"
+        },
+        {
+          "index": 62,
+          "name": "kuti_nose.nl00_u_s_op_0"
+        },
+        {
+          "index": 63,
+          "name": "kuti_nose.nl00_u_l_op_0"
+        },
+        {
+          "index": 64,
+          "name": "kuti_nose.nl00_e_s_op_0"
+        },
+        {
+          "index": 65,
+          "name": "kuti_nose.nl00_e_l_op_0"
+        },
+        {
+          "index": 66,
+          "name": "kuti_nose.nl00_o_s_op_0"
+        },
+        {
+          "index": 67,
+          "name": "kuti_nose.nl00_o_l_op_0"
+        },
+        {
+          "index": 68,
+          "name": "kuti_nose.nl00_n_s_op_0"
+        },
+        {
+          "index": 69,
+          "name": "kuti_nose.nl00_n_l_op_0"
+        },
+        {
+          "index": 70,
+          "name": "kuti_nose.nl00_san_op_0"
+        },
+        {
+          "index": 71,
+          "name": "kuti_nose.nl00_niko_cl_0"
+        },
+        {
+          "index": 72,
+          "name": "kuti_nose.nl00_niko_op_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_tooth",
+      "exportObject": "cf_O_tooth_0",
+      "clip": "kuti_ha",
+      "morphDisplayName": "kuti_ha [cf_O_tooth_0]",
+      "channelCount": 39,
+      "channels": [
+        {
+          "index": 0,
+          "name": "kuti_ha.ha00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "kuti_ha.ha00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "kuti_ha.ha00_egao_op_0"
+        },
+        {
+          "index": 3,
+          "name": "kuti_ha.ha00_bisyou_op1_0"
+        },
+        {
+          "index": 4,
+          "name": "kuti_ha.ha00_uresi_cl_0"
+        },
+        {
+          "index": 5,
+          "name": "kuti_ha.ha00_uresi_op_0"
+        },
+        {
+          "index": 6,
+          "name": "kuti_ha.ha00_uresi_s_op_0"
+        },
+        {
+          "index": 7,
+          "name": "kuti_ha.ha00_uresi_ss_op_0"
+        },
+        {
+          "index": 8,
+          "name": "kuti_ha.ha00_doki_cl_0"
+        },
+        {
+          "index": 9,
+          "name": "kuti_ha.ha00_doki_s_op_0"
+        },
+        {
+          "index": 10,
+          "name": "kuti_ha.ha00_doki_s_cl_0"
+        },
+        {
+          "index": 11,
+          "name": "kuti_ha.ha00_doki_ss_cl_0"
+        },
+        {
+          "index": 12,
+          "name": "kuti_ha.ha00_doki_ss_op_0"
+        },
+        {
+          "index": 13,
+          "name": "kuti_ha.ha00_ikari_cl_0"
+        },
+        {
+          "index": 14,
+          "name": "kuti_ha.ha00_ikari_op_0"
+        },
+        {
+          "index": 15,
+          "name": "kuti_ha.ha00_ikari02_op_0"
+        },
+        {
+          "index": 16,
+          "name": "kuti_ha.ha00_sinken02_op_0"
+        },
+        {
+          "index": 17,
+          "name": "kuti_ha.ha00_sinken03_cl_0"
+        },
+        {
+          "index": 18,
+          "name": "kuti_ha.ha00_sinken03_op_0"
+        },
+        {
+          "index": 19,
+          "name": "kuti_ha.ha00_keno_op_0"
+        },
+        {
+          "index": 20,
+          "name": "kuti_ha.ha00_sabisi_op_0"
+        },
+        {
+          "index": 21,
+          "name": "kuti_ha.ha00_aseri_op_0"
+        },
+        {
+          "index": 22,
+          "name": "kuti_ha.ha00_human_cl_0"
+        },
+        {
+          "index": 23,
+          "name": "kuti_ha.ha00_akire_op_0"
+        },
+        {
+          "index": 24,
+          "name": "kuti_ha.ha00_odoro_op_0"
+        },
+        {
+          "index": 25,
+          "name": "kuti_ha.ha00_odoro_s_op_0"
+        },
+        {
+          "index": 26,
+          "name": "kuti_ha.ha00_doya_cl_0"
+        },
+        {
+          "index": 27,
+          "name": "kuti_ha.ha00_doya_op_0"
+        },
+        {
+          "index": 28,
+          "name": "kuti_ha.ha00_pero_cl_0"
+        },
+        {
+          "index": 29,
+          "name": "kuti_ha.ha00_name_op_0"
+        },
+        {
+          "index": 30,
+          "name": "kuti_ha.ha00_kuwae_op_0"
+        },
+        {
+          "index": 31,
+          "name": "kuti_ha.ha00_kisu_op_0"
+        },
+        {
+          "index": 32,
+          "name": "kuti_ha.ha00_name02_op_0"
+        },
+        {
+          "index": 33,
+          "name": "kuti_ha.ha00_a_s_op_0"
+        },
+        {
+          "index": 34,
+          "name": "kuti_ha.ha00_a_l_op_0"
+        },
+        {
+          "index": 35,
+          "name": "kuti_ha.ha00_i_s_cl_0"
+        },
+        {
+          "index": 36,
+          "name": "kuti_ha.ha00_i_l_cl_0"
+        },
+        {
+          "index": 37,
+          "name": "kuti_ha.ha00_e_s_op_0"
+        },
+        {
+          "index": 38,
+          "name": "kuti_ha.ha00_niko_op_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_eyeline",
+      "exportObject": "cf_O_eyeline_0",
+      "clip": "eye_line_u",
+      "morphDisplayName": "eye_line_u [cf_O_eyeline_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_line_u.elu00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_line_u.elu00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_line_u.elu00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_line_u.elu00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_line_u.elu00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_line_u.elu00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_line_u.elu00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_line_u.elu00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_line_u.elu00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_line_u.elu00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_line_u.elu00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_line_u.elu00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_line_u.elu00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_line_u.elu00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_line_u.elu00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_line_u.elu00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_line_u.elu00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_line_u.elu00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_line_u.elu00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_line_u.elu00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_line_u.elu00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_line_u.elu00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_line_u.elu00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_line_u.elu00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_line_u.elu00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_line_u.elu00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_line_u.elu00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_eyeline_low",
+      "exportObject": "cf_O_eyeline_low_0",
+      "clip": "eye_line_l",
+      "morphDisplayName": "eye_line_l [cf_O_eyeline_low_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_line_l.ell00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_line_l.ell00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_line_l.ell00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_line_l.ell00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_line_l.ell00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_line_l.ell00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_line_l.ell00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_line_l.ell00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_line_l.ell00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_line_l.ell00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_line_l.ell00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_line_l.ell00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_line_l.ell00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_line_l.ell00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_line_l.ell00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_line_l.ell00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_line_l.ell00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_line_l.ell00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_line_l.ell00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_line_l.ell00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_line_l.ell00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_line_l.ell00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_line_l.ell00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_line_l.ell00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_line_l.ell00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_line_l.ell00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_line_l.ell00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_namida_L",
+      "exportObject": "cf_O_namida_L_0",
+      "clip": "eye_naL",
+      "morphDisplayName": "eye_naL [cf_O_namida_L_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_naL.naL00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_naL.naL00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_naL.naL00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_naL.naL00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_naL.naL00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_naL.naL00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_naL.naL00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_naL.naL00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_naL.naL00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_naL.naL00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_naL.naL00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_naL.naL00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_naL.naL00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_naL.naL00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_naL.naL00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_naL.naL00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_naL.naL00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_naL.naL00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_naL.naL00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_naL.naL00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_naL.naL00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_naL.naL00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_naL.naL00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_naL.naL00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_naL.naL00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_naL.naL00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_naL.naL00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_namida_M",
+      "exportObject": "cf_O_namida_M_0",
+      "clip": "eye_naM",
+      "morphDisplayName": "eye_naM [cf_O_namida_M_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_naM.naM00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_naM.naM00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_naM.naM00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_naM.naM00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_naM.naM00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_naM.naM00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_naM.naM00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_naM.naM00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_naM.naM00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_naM.naM00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_naM.naM00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_naM.naM00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_naM.naM00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_naM.naM00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_naM.naM00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_naM.naM00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_naM.naM00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_naM.naM00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_naM.naM00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_naM.naM00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_naM.naM00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_naM.naM00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_naM.naM00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_naM.naM00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_naM.naM00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_naM.naM00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_naM.naM00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_O_namida_S",
+      "exportObject": "cf_O_namida_S_0",
+      "clip": "eye_naS",
+      "morphDisplayName": "eye_naS [cf_O_namida_S_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_naS.naS00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_naS.naS00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_naS.naS00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_naS.naS00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_naS.naS00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_naS.naS00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_naS.naS00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_naS.naS00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_naS.naS00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_naS.naS00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_naS.naS00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_naS.naS00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_naS.naS00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_naS.naS00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_naS.naS00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_naS.naS00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_naS.naS00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_naS.naS00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_naS.naS00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_naS.naS00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_naS.naS00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_naS.naS00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_naS.naS00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_naS.naS00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_naS.naS00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_naS.naS00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_naS.naS00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_Ohitomi_L",
+      "exportObject": "cf_Ohitomi_L_0",
+      "clip": "eye_siroL",
+      "morphDisplayName": "eye_siroL [cf_Ohitomi_L_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_siroL.sL00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_siroL.sL00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_siroL.sL00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_siroL.sL00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_siroL.sL00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_siroL.sL00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_siroL.sL00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_siroL.sL00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_siroL.sL00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_siroL.sL00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_siroL.sL00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_siroL.sL00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_siroL.sL00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_siroL.sL00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_siroL.sL00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_siroL.sL00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_siroL.sL00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_siroL.sL00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_siroL.sL00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_siroL.sL00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_siroL.sL00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_siroL.sL00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_siroL.sL00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_siroL.sL00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_siroL.sL00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_siroL.sL00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_siroL.sL00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "cf_Ohitomi_R",
+      "exportObject": "cf_Ohitomi_R_0",
+      "clip": "eye_siroR",
+      "morphDisplayName": "eye_siroR [cf_Ohitomi_R_0]",
+      "channelCount": 27,
+      "channels": [
+        {
+          "index": 0,
+          "name": "eye_siroR.sR00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "eye_siroR.sR00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "eye_siroR.sR00_egao_cl_0"
+        },
+        {
+          "index": 3,
+          "name": "eye_siroR.sR00_egao_op_0"
+        },
+        {
+          "index": 4,
+          "name": "eye_siroR.sR00_bisyou_op_0"
+        },
+        {
+          "index": 5,
+          "name": "eye_siroR.sR00_winkl_op_0"
+        },
+        {
+          "index": 6,
+          "name": "eye_siroR.sR00_winkr_op_0"
+        },
+        {
+          "index": 7,
+          "name": "eye_siroR.sR00_setunai_op_0"
+        },
+        {
+          "index": 8,
+          "name": "eye_siroR.sR00_tere_op_0"
+        },
+        {
+          "index": 9,
+          "name": "eye_siroR.sR00_ikari_op_0"
+        },
+        {
+          "index": 10,
+          "name": "eye_siroR.sR00_sinken_op_0"
+        },
+        {
+          "index": 11,
+          "name": "eye_siroR.sR00_tumara_op_0"
+        },
+        {
+          "index": 12,
+          "name": "eye_siroR.sR00_kurusi_op_0"
+        },
+        {
+          "index": 13,
+          "name": "eye_siroR.sR00_keno_op_0"
+        },
+        {
+          "index": 14,
+          "name": "eye_siroR.sR00_sian_op_0"
+        },
+        {
+          "index": 15,
+          "name": "eye_siroR.sR00_kanasi_op_0"
+        },
+        {
+          "index": 16,
+          "name": "eye_siroR.sR00_naki_op_0"
+        },
+        {
+          "index": 17,
+          "name": "eye_siroR.sR00_aseri_op_0"
+        },
+        {
+          "index": 18,
+          "name": "eye_siroR.sR00_rakutan_op_0"
+        },
+        {
+          "index": 19,
+          "name": "eye_siroR.sR00_komaru_op_0"
+        },
+        {
+          "index": 20,
+          "name": "eye_siroR.sR00_doya_op_0"
+        },
+        {
+          "index": 21,
+          "name": "eye_siroR.sR00_gyul_op_0"
+        },
+        {
+          "index": 22,
+          "name": "eye_siroR.sR00_gyur_op_0"
+        },
+        {
+          "index": 23,
+          "name": "eye_siroR.sR00_gyu_cl_0"
+        },
+        {
+          "index": 24,
+          "name": "eye_siroR.sR00_gyul02_op_0"
+        },
+        {
+          "index": 25,
+          "name": "eye_siroR.sR00_gyur02_op_0"
+        },
+        {
+          "index": 26,
+          "name": "eye_siroR.sR00_gyu02_cl_0"
+        }
+      ]
+    },
+    {
+      "renderer": "o_tang",
+      "exportObject": "o_tang_0",
+      "clip": "kuti_sita",
+      "morphDisplayName": "kuti_sita [o_tang_0]",
+      "channelCount": 36,
+      "channels": [
+        {
+          "index": 0,
+          "name": "kuti_sita.t00_def_cl_0"
+        },
+        {
+          "index": 1,
+          "name": "kuti_sita.t00_def_op_0"
+        },
+        {
+          "index": 2,
+          "name": "kuti_sita.t00_egao_op_0"
+        },
+        {
+          "index": 3,
+          "name": "kuti_sita.t00_bisyou_op_0"
+        },
+        {
+          "index": 4,
+          "name": "kuti_sita.t00_uresi_cl_0"
+        },
+        {
+          "index": 5,
+          "name": "kuti_sita.t00_uresi_op_0"
+        },
+        {
+          "index": 6,
+          "name": "kuti_sita.t00_uresi_s_op_0"
+        },
+        {
+          "index": 7,
+          "name": "kuti_sita.t00_uresi_ss_op_0"
+        },
+        {
+          "index": 8,
+          "name": "kuti_sita.t00_doki_cl_0"
+        },
+        {
+          "index": 9,
+          "name": "kuti_sita.t00_doki_s_op_0"
+        },
+        {
+          "index": 10,
+          "name": "kuti_sita.t00_doki_s_cl_0"
+        },
+        {
+          "index": 11,
+          "name": "kuti_sita.t00_doki_ss_cl_0"
+        },
+        {
+          "index": 12,
+          "name": "kuti_sita.t00_doki_ss_op_0"
+        },
+        {
+          "index": 13,
+          "name": "kuti_sita.t00_ikari_cl_0"
+        },
+        {
+          "index": 14,
+          "name": "kuti_sita.t00_ikari_op_0"
+        },
+        {
+          "index": 15,
+          "name": "kuti_sita.t00_ikari02_op_0"
+        },
+        {
+          "index": 16,
+          "name": "kuti_sita.t00_sinken02_op_0"
+        },
+        {
+          "index": 17,
+          "name": "kuti_sita.t00_sinken03_cl_0"
+        },
+        {
+          "index": 18,
+          "name": "kuti_sita.t00_sinken03_op_0"
+        },
+        {
+          "index": 19,
+          "name": "kuti_sita.t00_keno_op_0"
+        },
+        {
+          "index": 20,
+          "name": "kuti_sita.t00_sabisi_op_0"
+        },
+        {
+          "index": 21,
+          "name": "kuti_sita.t00_aseri_op_0"
+        },
+        {
+          "index": 22,
+          "name": "kuti_sita.t00_human_cl_0"
+        },
+        {
+          "index": 23,
+          "name": "kuti_sita.t00_akire_op_0"
+        },
+        {
+          "index": 24,
+          "name": "kuti_sita.t00_odoro_op_0"
+        },
+        {
+          "index": 25,
+          "name": "kuti_sita.t00_odoro_s_op_0"
+        },
+        {
+          "index": 26,
+          "name": "kuti_sita.t00_doya_cl_0"
+        },
+        {
+          "index": 27,
+          "name": "kuti_sita.t00_doya_op_0"
+        },
+        {
+          "index": 28,
+          "name": "kuti_sita.t00_pero_cl_0"
+        },
+        {
+          "index": 29,
+          "name": "kuti_sita.t00_name_op_0"
+        },
+        {
+          "index": 30,
+          "name": "kuti_sita.t00_kuwae_op_0"
+        },
+        {
+          "index": 31,
+          "name": "kuti_sita.t00_kisu_op_0"
+        },
+        {
+          "index": 32,
+          "name": "kuti_sita.t00_name02_op_0"
+        },
+        {
+          "index": 33,
+          "name": "kuti_sita.t00_a_s_op_0"
+        },
+        {
+          "index": 34,
+          "name": "kuti_sita.t00_a_l_op_0"
+        },
+        {
+          "index": 35,
+          "name": "kuti_sita.t00_e_s_op_0"
+        }
+      ]
+    }
+  ]
+}

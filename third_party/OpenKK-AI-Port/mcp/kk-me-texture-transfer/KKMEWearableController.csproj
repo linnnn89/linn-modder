@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>KKMEWearableController</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net35</TargetFramework>
+    <NoStdLib>True</NoStdLib>
+    <DisableImplicitFrameworkReferences>True</DisableImplicitFrameworkReferences>
+    <KKGameDir Condition="'$(KKGameDir)' == ''">$(KK_GAME_ROOT)</KKGameDir>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Compile Remove="source_audit\**\*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(KKGameDir)\BepInEx\core\BepInEx.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(KKGameDir)\BepInEx\core\0Harmony.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(KKGameDir)\Koikatu_Data\Managed\Assembly-CSharp.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="KKABMX"><HintPath>$(KKGameDir)\BepInEx\plugins\KKABMX.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="KK_MaterialEditor"><HintPath>$(KKGameDir)\BepInEx\plugins\KK_Plugins\KK_MaterialEditor.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(KKGameDir)\Koikatu_Data\Managed\UnityEngine.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="KKAPI"><HintPath>$(KKGameDir)\BepInEx\plugins\KKAPI.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="mscorlib"><HintPath>$(KKGameDir)\Koikatu_Data\Managed\mscorlib.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System"><HintPath>$(KKGameDir)\Koikatu_Data\Managed\System.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System.Core"><HintPath>$(KKGameDir)\Koikatu_Data\Managed\System.Core.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+</Project>

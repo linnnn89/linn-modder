@@ -1,0 +1,2781 @@
+{
+  "schema": "kkchara.headmod.expression-workbook-authority.v4",
+  "version": "2026-09-12",
+  "authorityRule": "Exact names and dictionary order from user workbook I/J; expression slots reference H through F/G, not same-row I/J. Legacy tutorial names are historical only.",
+  "sourceWorkbook": "<EXPRESSION_WORKBOOK_XLSX>",
+  "sourceWorkbookSha256": "e6c12e4dd0b35e5e552f1069d22f9f27c8d6f3b645eb92afd4fc73d7f3bde9ca",
+  "sheet": "Sheet1",
+  "requiredGroups": [
+    {
+      "name": "mayuge",
+      "shapeKeys": 34
+    },
+    {
+      "name": "eye_face",
+      "shapeKeys": 28
+    },
+    {
+      "name": "kuti_face",
+      "shapeKeys": 53
+    }
+  ],
+  "totalNonBasisKeys": 115,
+  "shapeKeys": [
+    {
+      "order": 1,
+      "name": "mayuge.mayu00_def_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 0,
+      "sourceCell": "I2",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ]
+    },
+    {
+      "order": 2,
+      "name": "mayuge.mayu00_def_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 0,
+      "sourceCell": "J2",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ]
+    },
+    {
+      "order": 3,
+      "name": "mayuge.mayu00_oko_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 1,
+      "sourceCell": "I3",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ]
+    },
+    {
+      "order": 4,
+      "name": "mayuge.mayu00_oko_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 1,
+      "sourceCell": "J3",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ]
+    },
+    {
+      "order": 5,
+      "name": "mayuge.mayu00_koma_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 2,
+      "sourceCell": "I4",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "委屈"
+      ]
+    },
+    {
+      "order": 6,
+      "name": "mayuge.mayu00_koma_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 2,
+      "sourceCell": "J4",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "委屈"
+      ]
+    },
+    {
+      "order": 7,
+      "name": "mayuge.mayu00_tmara_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 3,
+      "sourceCell": "I5",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        3
+      ],
+      "expressionDescriptions": [
+        "无聊"
+      ]
+    },
+    {
+      "order": 8,
+      "name": "mayuge.mayu00_tmara_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 3,
+      "sourceCell": "J5",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        3
+      ],
+      "expressionDescriptions": [
+        "无聊"
+      ]
+    },
+    {
+      "order": 9,
+      "name": "mayuge.mayu00_gimoL_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 4,
+      "sourceCell": "I6",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "疑问L"
+      ]
+    },
+    {
+      "order": 10,
+      "name": "mayuge.mayu00_gimoL_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 4,
+      "sourceCell": "J6",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "疑问L"
+      ]
+    },
+    {
+      "order": 11,
+      "name": "mayuge.mayu00_gimoR_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 5,
+      "sourceCell": "I7",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "疑问R"
+      ]
+    },
+    {
+      "order": 12,
+      "name": "mayuge.mayu00_gimoR_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 5,
+      "sourceCell": "J7",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "疑问R"
+      ]
+    },
+    {
+      "order": 13,
+      "name": "mayuge.mayu00_sianL_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 6,
+      "sourceCell": "I8",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "思虑L"
+      ]
+    },
+    {
+      "order": 14,
+      "name": "mayuge.mayu00_sianL_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 6,
+      "sourceCell": "J8",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "思虑L"
+      ]
+    },
+    {
+      "order": 15,
+      "name": "mayuge.mayu00_sianR_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 7,
+      "sourceCell": "I9",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "思虑R"
+      ]
+    },
+    {
+      "order": 16,
+      "name": "mayuge.mayu00_sianR_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 7,
+      "sourceCell": "J9",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "思虑R"
+      ]
+    },
+    {
+      "order": 17,
+      "name": "mayuge.mayu00_oko2L_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 8,
+      "sourceCell": "I10",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "愤怒2L"
+      ]
+    },
+    {
+      "order": 18,
+      "name": "mayuge.mayu00_oko2L_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 8,
+      "sourceCell": "J10",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "愤怒2L"
+      ]
+    },
+    {
+      "order": 19,
+      "name": "mayuge.mayu00_oko2R_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 9,
+      "sourceCell": "I11",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒2R"
+      ]
+    },
+    {
+      "order": 20,
+      "name": "mayuge.mayu00_oko2R_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 9,
+      "sourceCell": "J11",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒2R"
+      ]
+    },
+    {
+      "order": 21,
+      "name": "mayuge.mayu00_sinken_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 10,
+      "sourceCell": "I12",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真"
+      ]
+    },
+    {
+      "order": 22,
+      "name": "mayuge.mayu00_sinken_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 10,
+      "sourceCell": "J12",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真"
+      ]
+    },
+    {
+      "order": 23,
+      "name": "mayuge.mayu00_huan_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 11,
+      "sourceCell": "I13",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "不安"
+      ]
+    },
+    {
+      "order": 24,
+      "name": "mayuge.mayu00_huan_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 11,
+      "sourceCell": "J13",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "不安"
+      ]
+    },
+    {
+      "order": 25,
+      "name": "mayuge.mayu00_odoro_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 12,
+      "sourceCell": "I14",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "惊讶"
+      ]
+    },
+    {
+      "order": 26,
+      "name": "mayuge.mayu00_odoro_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 12,
+      "sourceCell": "J14",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "惊讶"
+      ]
+    },
+    {
+      "order": 27,
+      "name": "mayuge.mayu00_rakutan_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 13,
+      "sourceCell": "I15",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "沮丧"
+      ]
+    },
+    {
+      "order": 28,
+      "name": "mayuge.mayu00_rakutan_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 13,
+      "sourceCell": "J15",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "沮丧"
+      ]
+    },
+    {
+      "order": 29,
+      "name": "mayuge.mayu00_doya_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 14,
+      "sourceCell": "I16",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ]
+    },
+    {
+      "order": 30,
+      "name": "mayuge.mayu00_doya_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 14,
+      "sourceCell": "J16",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ]
+    },
+    {
+      "order": 31,
+      "name": "mayuge.mayu00_winkl_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 15,
+      "sourceCell": "I17",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "眼色L"
+      ]
+    },
+    {
+      "order": 32,
+      "name": "mayuge.mayu00_winkl_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 15,
+      "sourceCell": "J17",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "眼色L"
+      ]
+    },
+    {
+      "order": 33,
+      "name": "mayuge.mayu00_winkr_cl_0",
+      "group": "mayuge",
+      "dictionaryIndex": 16,
+      "sourceCell": "I18",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "眼色R"
+      ]
+    },
+    {
+      "order": 34,
+      "name": "mayuge.mayu00_winkr_op_0",
+      "group": "mayuge",
+      "dictionaryIndex": 16,
+      "sourceCell": "J18",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "眼色R"
+      ]
+    },
+    {
+      "order": 35,
+      "name": "eye_face.f00_def_cl_0",
+      "group": "eye_face",
+      "dictionaryIndex": 0,
+      "sourceCell": "I20",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "expressionDescriptions": [
+        "默认",
+        "闭上双眼",
+        "难过",
+        "害羞",
+        "愤怒",
+        "认真",
+        "无聊",
+        "痛苦",
+        "厌恶",
+        "思虑",
+        "悲伤",
+        "哭泣",
+        "焦躁",
+        "沮丧",
+        "为难",
+        "得意"
+      ]
+    },
+    {
+      "order": 36,
+      "name": "eye_face.f00_def_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 1,
+      "sourceCell": "I21",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ]
+    },
+    {
+      "order": 37,
+      "name": "eye_face.f00_egao_cl_0",
+      "group": "eye_face",
+      "dictionaryIndex": 2,
+      "sourceCell": "I22",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        2,
+        3,
+        4
+      ],
+      "expressionDescriptions": [
+        "笑脸",
+        "笑脸_闭上双眼",
+        "微笑"
+      ]
+    },
+    {
+      "order": 38,
+      "name": "eye_face.f00_egao_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 3,
+      "sourceCell": "I23",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "笑脸"
+      ]
+    },
+    {
+      "order": 39,
+      "name": "eye_face.f00_bisyou_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 4,
+      "sourceCell": "I24",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "微笑"
+      ]
+    },
+    {
+      "order": 40,
+      "name": "eye_face.f00_winkl_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 5,
+      "sourceCell": "I25",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "眼色左"
+      ]
+    },
+    {
+      "order": 41,
+      "name": "eye_face.f00_winkr_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 6,
+      "sourceCell": "I26",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "眼色右"
+      ]
+    },
+    {
+      "order": 42,
+      "name": "eye_face.f00_setunai_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 7,
+      "sourceCell": "I27",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "难过"
+      ]
+    },
+    {
+      "order": 43,
+      "name": "eye_face.f00_tere_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 8,
+      "sourceCell": "I28",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "害羞"
+      ]
+    },
+    {
+      "order": 44,
+      "name": "eye_face.f00_ikari_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 9,
+      "sourceCell": "I29",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ]
+    },
+    {
+      "order": 45,
+      "name": "eye_face.f00_sinken_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 10,
+      "sourceCell": "I30",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真"
+      ]
+    },
+    {
+      "order": 46,
+      "name": "eye_face.f00_tumara_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 11,
+      "sourceCell": "I31",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "无聊"
+      ]
+    },
+    {
+      "order": 47,
+      "name": "eye_face.f00_kurusi_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 12,
+      "sourceCell": "I32",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "痛苦"
+      ]
+    },
+    {
+      "order": 48,
+      "name": "eye_face.f00_keno_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 13,
+      "sourceCell": "I33",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "厌恶"
+      ]
+    },
+    {
+      "order": 49,
+      "name": "eye_face.f00_sian_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 14,
+      "sourceCell": "I34",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "思虑"
+      ]
+    },
+    {
+      "order": 50,
+      "name": "eye_face.f00_kanasi_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 15,
+      "sourceCell": "I35",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        15
+      ],
+      "expressionDescriptions": [
+        "悲伤"
+      ]
+    },
+    {
+      "order": 51,
+      "name": "eye_face.f00_naki_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 16,
+      "sourceCell": "I36",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "哭泣"
+      ]
+    },
+    {
+      "order": 52,
+      "name": "eye_face.f00_aseri_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 17,
+      "sourceCell": "I37",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        17
+      ],
+      "expressionDescriptions": [
+        "焦躁"
+      ]
+    },
+    {
+      "order": 53,
+      "name": "eye_face.f00_rakutan_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 18,
+      "sourceCell": "I38",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        18
+      ],
+      "expressionDescriptions": [
+        "沮丧"
+      ]
+    },
+    {
+      "order": 54,
+      "name": "eye_face.f00_komaru_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 19,
+      "sourceCell": "I39",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        19
+      ],
+      "expressionDescriptions": [
+        "为难"
+      ]
+    },
+    {
+      "order": 55,
+      "name": "eye_face.f00_doya_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 20,
+      "sourceCell": "I40",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        20
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ]
+    },
+    {
+      "order": 56,
+      "name": "eye_face.f00_gag_0",
+      "group": "eye_face",
+      "dictionaryIndex": 21,
+      "sourceCell": "I41",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        21
+      ],
+      "expressionDescriptions": [
+        "gag（特殊表情）"
+      ]
+    },
+    {
+      "order": 57,
+      "name": "eye_face.f00_gyul_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 22,
+      "sourceCell": "I42",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        22
+      ],
+      "expressionDescriptions": [
+        "gyul_op_0"
+      ]
+    },
+    {
+      "order": 58,
+      "name": "eye_face.f00_gyur_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 23,
+      "sourceCell": "I43",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        23
+      ],
+      "expressionDescriptions": [
+        "gyur_op_0"
+      ]
+    },
+    {
+      "order": 59,
+      "name": "eye_face.f00_gyu_cl_0",
+      "group": "eye_face",
+      "dictionaryIndex": 24,
+      "sourceCell": "I44",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        24
+      ],
+      "expressionDescriptions": [
+        "gyu_cl_0"
+      ]
+    },
+    {
+      "order": 60,
+      "name": "eye_face.f00_gyul02_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 25,
+      "sourceCell": "I45",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        25
+      ],
+      "expressionDescriptions": [
+        "gyul02_op_0"
+      ]
+    },
+    {
+      "order": 61,
+      "name": "eye_face.f00_gyur02_op_0",
+      "group": "eye_face",
+      "dictionaryIndex": 26,
+      "sourceCell": "I46",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        26
+      ],
+      "expressionDescriptions": [
+        "gyur02_op_0"
+      ]
+    },
+    {
+      "order": 62,
+      "name": "eye_face.f00_gyu02_cl_0",
+      "group": "eye_face",
+      "dictionaryIndex": 27,
+      "sourceCell": "I47",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        27
+      ],
+      "expressionDescriptions": [
+        "gyu02_cl_0"
+      ]
+    },
+    {
+      "order": 63,
+      "name": "kuti_face.f00_def_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 28,
+      "sourceCell": "I49",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        0,
+        17,
+        18,
+        21,
+        22
+      ],
+      "expressionDescriptions": [
+        "默认",
+        "惊讶",
+        "惊讶s",
+        "舔舐",
+        "吸吮"
+      ]
+    },
+    {
+      "order": 64,
+      "name": "kuti_face.f00_def_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 29,
+      "sourceCell": "I50",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        0
+      ],
+      "expressionDescriptions": [
+        "默认"
+      ]
+    },
+    {
+      "order": 65,
+      "name": "kuti_face.f00_egao_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 30,
+      "sourceCell": "I51",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        1
+      ],
+      "expressionDescriptions": [
+        "笑脸"
+      ]
+    },
+    {
+      "order": 66,
+      "name": "kuti_face.f00_bisyou_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 31,
+      "sourceCell": "I52",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        1,
+        3,
+        4
+      ],
+      "expressionDescriptions": [
+        "笑脸",
+        "开心s",
+        "开心ss"
+      ]
+    },
+    {
+      "order": 67,
+      "name": "kuti_face.f00_uresi_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 32,
+      "sourceCell": "I53",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "开心"
+      ]
+    },
+    {
+      "order": 68,
+      "name": "kuti_face.f00_uresi_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 33,
+      "sourceCell": "I54",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        2
+      ],
+      "expressionDescriptions": [
+        "开心"
+      ]
+    },
+    {
+      "order": 69,
+      "name": "kuti_face.f00_uresi_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 34,
+      "sourceCell": "I55",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        3
+      ],
+      "expressionDescriptions": [
+        "开心s"
+      ]
+    },
+    {
+      "order": 70,
+      "name": "kuti_face.f00_uresi_ss_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 35,
+      "sourceCell": "I56",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        4
+      ],
+      "expressionDescriptions": [
+        "开心ss"
+      ]
+    },
+    {
+      "order": 71,
+      "name": "kuti_face.f00_doki_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 36,
+      "sourceCell": "I57",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        5
+      ],
+      "expressionDescriptions": [
+        "心动"
+      ]
+    },
+    {
+      "order": 72,
+      "name": "kuti_face.f00_doki_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 37,
+      "sourceCell": "I58",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        5,
+        6
+      ],
+      "expressionDescriptions": [
+        "心动",
+        "心动s"
+      ]
+    },
+    {
+      "order": 73,
+      "name": "kuti_face.f00_doki_s_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 38,
+      "sourceCell": "I59",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        6
+      ],
+      "expressionDescriptions": [
+        "心动s"
+      ]
+    },
+    {
+      "order": 74,
+      "name": "kuti_face.f00_doki_ss_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 39,
+      "sourceCell": "I60",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        7,
+        10,
+        13,
+        16
+      ],
+      "expressionDescriptions": [
+        "心动ss",
+        "认真1",
+        "寂寞",
+        "吃惊"
+      ]
+    },
+    {
+      "order": 75,
+      "name": "kuti_face.f00_doki_ss_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 40,
+      "sourceCell": "I61",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        7
+      ],
+      "expressionDescriptions": [
+        "心动ss"
+      ]
+    },
+    {
+      "order": 76,
+      "name": "kuti_face.f00_ikari_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 41,
+      "sourceCell": "I62",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        8,
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒",
+        "愤怒2"
+      ]
+    },
+    {
+      "order": 77,
+      "name": "kuti_face.f00_ikari_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 42,
+      "sourceCell": "I63",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        8
+      ],
+      "expressionDescriptions": [
+        "愤怒"
+      ]
+    },
+    {
+      "order": 78,
+      "name": "kuti_face.f00_ikari02_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 43,
+      "sourceCell": "I64",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        9
+      ],
+      "expressionDescriptions": [
+        "愤怒2"
+      ]
+    },
+    {
+      "order": 79,
+      "name": "kuti_face.f00_sinken02_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 44,
+      "sourceCell": "I65",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        10
+      ],
+      "expressionDescriptions": [
+        "认真1"
+      ]
+    },
+    {
+      "order": 80,
+      "name": "kuti_face.f00_sinken03_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 45,
+      "sourceCell": "I66",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        11,
+        12,
+        14
+      ],
+      "expressionDescriptions": [
+        "认真2",
+        "厌恶",
+        "焦躁"
+      ]
+    },
+    {
+      "order": 81,
+      "name": "kuti_face.f00_sinken03_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 46,
+      "sourceCell": "I67",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        11
+      ],
+      "expressionDescriptions": [
+        "认真2"
+      ]
+    },
+    {
+      "order": 82,
+      "name": "kuti_face.f00_keno_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 47,
+      "sourceCell": "I68",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        12
+      ],
+      "expressionDescriptions": [
+        "厌恶"
+      ]
+    },
+    {
+      "order": 83,
+      "name": "kuti_face.f00_sabisi_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 48,
+      "sourceCell": "I69",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        13
+      ],
+      "expressionDescriptions": [
+        "寂寞"
+      ]
+    },
+    {
+      "order": 84,
+      "name": "kuti_face.f00_aseri_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 49,
+      "sourceCell": "I70",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        14
+      ],
+      "expressionDescriptions": [
+        "焦躁"
+      ]
+    },
+    {
+      "order": 85,
+      "name": "kuti_face.f00_human_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 50,
+      "sourceCell": "I71",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        15,
+        42
+      ],
+      "expressionDescriptions": [
+        "不满",
+        "tabe_op"
+      ]
+    },
+    {
+      "order": 86,
+      "name": "kuti_face.f00_akire_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 51,
+      "sourceCell": "I72",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        16
+      ],
+      "expressionDescriptions": [
+        "吃惊"
+      ]
+    },
+    {
+      "order": 87,
+      "name": "kuti_face.f00_odoro_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 52,
+      "sourceCell": "I73",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        17
+      ],
+      "expressionDescriptions": [
+        "惊讶"
+      ]
+    },
+    {
+      "order": 88,
+      "name": "kuti_face.f00_odoro_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 53,
+      "sourceCell": "I74",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        18
+      ],
+      "expressionDescriptions": [
+        "惊讶s"
+      ]
+    },
+    {
+      "order": 89,
+      "name": "kuti_face.f00_doya_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 54,
+      "sourceCell": "I75",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        19
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ]
+    },
+    {
+      "order": 90,
+      "name": "kuti_face.f00_doya_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 55,
+      "sourceCell": "I76",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        19
+      ],
+      "expressionDescriptions": [
+        "得意"
+      ]
+    },
+    {
+      "order": 91,
+      "name": "kuti_face.f00_pero_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 56,
+      "sourceCell": "I77",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        20
+      ],
+      "expressionDescriptions": [
+        "吐舌"
+      ]
+    },
+    {
+      "order": 92,
+      "name": "kuti_face.f00_name_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 57,
+      "sourceCell": "I78",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        21
+      ],
+      "expressionDescriptions": [
+        "舔舐"
+      ]
+    },
+    {
+      "order": 93,
+      "name": "kuti_face.f00_kuwae_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 58,
+      "sourceCell": "I79",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        22
+      ],
+      "expressionDescriptions": [
+        "吸吮"
+      ]
+    },
+    {
+      "order": 94,
+      "name": "kuti_face.f00_kisu_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 59,
+      "sourceCell": "I80",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        23
+      ],
+      "expressionDescriptions": [
+        "亲吻"
+      ]
+    },
+    {
+      "order": 95,
+      "name": "kuti_face.f00_name02_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 60,
+      "sourceCell": "I81",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        24
+      ],
+      "expressionDescriptions": [
+        "张嘴吐舌"
+      ]
+    },
+    {
+      "order": 96,
+      "name": "kuti_face.f00_a_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 61,
+      "sourceCell": "I82",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        25
+      ],
+      "expressionDescriptions": [
+        "あ小"
+      ]
+    },
+    {
+      "order": 97,
+      "name": "kuti_face.f00_a_l_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 62,
+      "sourceCell": "I83",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        26
+      ],
+      "expressionDescriptions": [
+        "あ大"
+      ]
+    },
+    {
+      "order": 98,
+      "name": "kuti_face.f00_i_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 63,
+      "sourceCell": "I84",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        27
+      ],
+      "expressionDescriptions": [
+        "い小"
+      ]
+    },
+    {
+      "order": 99,
+      "name": "kuti_face.f00_i_l_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 64,
+      "sourceCell": "I85",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        28
+      ],
+      "expressionDescriptions": [
+        "い大"
+      ]
+    },
+    {
+      "order": 100,
+      "name": "kuti_face.f00_u_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 65,
+      "sourceCell": "I86",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        29
+      ],
+      "expressionDescriptions": [
+        "う小"
+      ]
+    },
+    {
+      "order": 101,
+      "name": "kuti_face.f00_u_l_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 66,
+      "sourceCell": "I87",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        30
+      ],
+      "expressionDescriptions": [
+        "う大"
+      ]
+    },
+    {
+      "order": 102,
+      "name": "kuti_face.f00_e_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 67,
+      "sourceCell": "I88",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        31
+      ],
+      "expressionDescriptions": [
+        "え小"
+      ]
+    },
+    {
+      "order": 103,
+      "name": "kuti_face.f00_e_l_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 68,
+      "sourceCell": "I89",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        32
+      ],
+      "expressionDescriptions": [
+        "え大"
+      ]
+    },
+    {
+      "order": 104,
+      "name": "kuti_face.f00_o_s_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 69,
+      "sourceCell": "I90",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        33
+      ],
+      "expressionDescriptions": [
+        "お小"
+      ]
+    },
+    {
+      "order": 105,
+      "name": "kuti_face.f00_o_l_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 70,
+      "sourceCell": "I91",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        15,
+        34
+      ],
+      "expressionDescriptions": [
+        "不满",
+        "お大"
+      ]
+    },
+    {
+      "order": 106,
+      "name": "kuti_face.f00_n_s_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 71,
+      "sourceCell": "I92",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        25,
+        27,
+        29,
+        31,
+        33,
+        35
+      ],
+      "expressionDescriptions": [
+        "あ小",
+        "い小",
+        "う小",
+        "え小",
+        "お小",
+        "ん小"
+      ]
+    },
+    {
+      "order": 107,
+      "name": "kuti_face.f00_n_l_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 72,
+      "sourceCell": "I93",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        26,
+        28,
+        30,
+        32,
+        34,
+        36
+      ],
+      "expressionDescriptions": [
+        "あ大",
+        "い大",
+        "う大",
+        "え大",
+        "お大",
+        "ん大"
+      ]
+    },
+    {
+      "order": 108,
+      "name": "kuti_face.f00_neko_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 73,
+      "sourceCell": "I94",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        37
+      ],
+      "expressionDescriptions": [
+        "猫口"
+      ]
+    },
+    {
+      "order": 109,
+      "name": "kuti_face.f00_neko_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 74,
+      "sourceCell": "I95",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        37
+      ],
+      "expressionDescriptions": [
+        "猫口"
+      ]
+    },
+    {
+      "order": 110,
+      "name": "kuti_face.f00_san_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 75,
+      "sourceCell": "I96",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        38
+      ],
+      "expressionDescriptions": [
+        "倒三角"
+      ]
+    },
+    {
+      "order": 111,
+      "name": "kuti_face.f00_niko_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 76,
+      "sourceCell": "I97",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        39
+      ],
+      "expressionDescriptions": [
+        "变形微笑"
+      ]
+    },
+    {
+      "order": 112,
+      "name": "kuti_face.f00_niko_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 77,
+      "sourceCell": "I98",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        39
+      ],
+      "expressionDescriptions": [
+        "变形微笑"
+      ]
+    },
+    {
+      "order": 113,
+      "name": "kuti_face.f00_mogu_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 78,
+      "sourceCell": "I99",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        40,
+        41
+      ],
+      "expressionDescriptions": [
+        "mogu_op",
+        "mogu_cl"
+      ]
+    },
+    {
+      "order": 114,
+      "name": "kuti_face.f00_mogu_cl_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 79,
+      "sourceCell": "I100",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        41
+      ],
+      "expressionDescriptions": [
+        "mogu_cl"
+      ]
+    },
+    {
+      "order": 115,
+      "name": "kuti_face.f00_tabe_op_0",
+      "group": "kuti_face",
+      "dictionaryIndex": 80,
+      "sourceCell": "I101",
+      "savedValue": 0,
+      "previewValue": 1,
+      "sliderMin": 0,
+      "sliderMax": 1,
+      "expressionSlots": [
+        40
+      ],
+      "expressionDescriptions": [
+        "mogu_op"
+      ]
+    }
+  ],
+  "expressionSlots": [
+    {
+      "kind": "Eyebrow",
+      "index": 0,
+      "description": "默认",
+      "close": "mayuge.mayu00_def_cl_0",
+      "open": "mayuge.mayu00_def_op_0",
+      "sourceRange": "B2:G2"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 1,
+      "description": "愤怒",
+      "close": "mayuge.mayu00_oko_cl_0",
+      "open": "mayuge.mayu00_oko_op_0",
+      "sourceRange": "B3:G3"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 2,
+      "description": "委屈",
+      "close": "mayuge.mayu00_koma_cl_0",
+      "open": "mayuge.mayu00_koma_op_0",
+      "sourceRange": "B4:G4"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 3,
+      "description": "无聊",
+      "close": "mayuge.mayu00_tmara_cl_0",
+      "open": "mayuge.mayu00_tmara_op_0",
+      "sourceRange": "B5:G5"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 4,
+      "description": "疑问L",
+      "close": "mayuge.mayu00_gimoL_cl_0",
+      "open": "mayuge.mayu00_gimoL_op_0",
+      "sourceRange": "B6:G6"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 5,
+      "description": "疑问R",
+      "close": "mayuge.mayu00_gimoR_cl_0",
+      "open": "mayuge.mayu00_gimoR_op_0",
+      "sourceRange": "B7:G7"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 6,
+      "description": "思虑L",
+      "close": "mayuge.mayu00_sianL_cl_0",
+      "open": "mayuge.mayu00_sianL_op_0",
+      "sourceRange": "B8:G8"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 7,
+      "description": "思虑R",
+      "close": "mayuge.mayu00_sianR_cl_0",
+      "open": "mayuge.mayu00_sianR_op_0",
+      "sourceRange": "B9:G9"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 8,
+      "description": "愤怒2L",
+      "close": "mayuge.mayu00_oko2L_cl_0",
+      "open": "mayuge.mayu00_oko2L_op_0",
+      "sourceRange": "B10:G10"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 9,
+      "description": "愤怒2R",
+      "close": "mayuge.mayu00_oko2R_cl_0",
+      "open": "mayuge.mayu00_oko2R_op_0",
+      "sourceRange": "B11:G11"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 10,
+      "description": "认真",
+      "close": "mayuge.mayu00_sinken_cl_0",
+      "open": "mayuge.mayu00_sinken_op_0",
+      "sourceRange": "B12:G12"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 11,
+      "description": "不安",
+      "close": "mayuge.mayu00_huan_cl_0",
+      "open": "mayuge.mayu00_huan_op_0",
+      "sourceRange": "B13:G13"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 12,
+      "description": "惊讶",
+      "close": "mayuge.mayu00_odoro_cl_0",
+      "open": "mayuge.mayu00_odoro_op_0",
+      "sourceRange": "B14:G14"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 13,
+      "description": "沮丧",
+      "close": "mayuge.mayu00_rakutan_cl_0",
+      "open": "mayuge.mayu00_rakutan_op_0",
+      "sourceRange": "B15:G15"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 14,
+      "description": "得意",
+      "close": "mayuge.mayu00_doya_cl_0",
+      "open": "mayuge.mayu00_doya_op_0",
+      "sourceRange": "B16:G16"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 15,
+      "description": "眼色L",
+      "close": "mayuge.mayu00_winkl_cl_0",
+      "open": "mayuge.mayu00_winkl_op_0",
+      "sourceRange": "B17:G17"
+    },
+    {
+      "kind": "Eyebrow",
+      "index": 16,
+      "description": "眼色R",
+      "close": "mayuge.mayu00_winkr_cl_0",
+      "open": "mayuge.mayu00_winkr_op_0",
+      "sourceRange": "B18:G18"
+    },
+    {
+      "kind": "Eye",
+      "index": 0,
+      "description": "默认",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_def_op_0",
+      "sourceRange": "B20:G20"
+    },
+    {
+      "kind": "Eye",
+      "index": 1,
+      "description": "闭上双眼",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_def_cl_0",
+      "sourceRange": "B21:G21"
+    },
+    {
+      "kind": "Eye",
+      "index": 2,
+      "description": "笑脸",
+      "close": "eye_face.f00_egao_cl_0",
+      "open": "eye_face.f00_egao_op_0",
+      "sourceRange": "B22:G22"
+    },
+    {
+      "kind": "Eye",
+      "index": 3,
+      "description": "笑脸_闭上双眼",
+      "close": "eye_face.f00_egao_cl_0",
+      "open": "eye_face.f00_egao_cl_0",
+      "sourceRange": "B23:G23"
+    },
+    {
+      "kind": "Eye",
+      "index": 4,
+      "description": "微笑",
+      "close": "eye_face.f00_egao_cl_0",
+      "open": "eye_face.f00_bisyou_op_0",
+      "sourceRange": "B24:G24"
+    },
+    {
+      "kind": "Eye",
+      "index": 5,
+      "description": "眼色左",
+      "close": "eye_face.f00_winkl_op_0",
+      "open": "eye_face.f00_winkl_op_0",
+      "sourceRange": "B25:G25"
+    },
+    {
+      "kind": "Eye",
+      "index": 6,
+      "description": "眼色右",
+      "close": "eye_face.f00_winkr_op_0",
+      "open": "eye_face.f00_winkr_op_0",
+      "sourceRange": "B26:G26"
+    },
+    {
+      "kind": "Eye",
+      "index": 7,
+      "description": "难过",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_setunai_op_0",
+      "sourceRange": "B27:G27"
+    },
+    {
+      "kind": "Eye",
+      "index": 8,
+      "description": "害羞",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_tere_op_0",
+      "sourceRange": "B28:G28"
+    },
+    {
+      "kind": "Eye",
+      "index": 9,
+      "description": "愤怒",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_ikari_op_0",
+      "sourceRange": "B29:G29"
+    },
+    {
+      "kind": "Eye",
+      "index": 10,
+      "description": "认真",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_sinken_op_0",
+      "sourceRange": "B30:G30"
+    },
+    {
+      "kind": "Eye",
+      "index": 11,
+      "description": "无聊",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_tumara_op_0",
+      "sourceRange": "B31:G31"
+    },
+    {
+      "kind": "Eye",
+      "index": 12,
+      "description": "痛苦",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_kurusi_op_0",
+      "sourceRange": "B32:G32"
+    },
+    {
+      "kind": "Eye",
+      "index": 13,
+      "description": "厌恶",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_keno_op_0",
+      "sourceRange": "B33:G33"
+    },
+    {
+      "kind": "Eye",
+      "index": 14,
+      "description": "思虑",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_sian_op_0",
+      "sourceRange": "B34:G34"
+    },
+    {
+      "kind": "Eye",
+      "index": 15,
+      "description": "悲伤",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_kanasi_op_0",
+      "sourceRange": "B35:G35"
+    },
+    {
+      "kind": "Eye",
+      "index": 16,
+      "description": "哭泣",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_naki_op_0",
+      "sourceRange": "B36:G36"
+    },
+    {
+      "kind": "Eye",
+      "index": 17,
+      "description": "焦躁",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_aseri_op_0",
+      "sourceRange": "B37:G37"
+    },
+    {
+      "kind": "Eye",
+      "index": 18,
+      "description": "沮丧",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_rakutan_op_0",
+      "sourceRange": "B38:G38"
+    },
+    {
+      "kind": "Eye",
+      "index": 19,
+      "description": "为难",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_komaru_op_0",
+      "sourceRange": "B39:G39"
+    },
+    {
+      "kind": "Eye",
+      "index": 20,
+      "description": "得意",
+      "close": "eye_face.f00_def_cl_0",
+      "open": "eye_face.f00_doya_op_0",
+      "sourceRange": "B40:G40"
+    },
+    {
+      "kind": "Eye",
+      "index": 21,
+      "description": "gag（特殊表情）",
+      "close": "eye_face.f00_gag_0",
+      "open": "eye_face.f00_gag_0",
+      "sourceRange": "B41:G41"
+    },
+    {
+      "kind": "Eye",
+      "index": 22,
+      "description": "gyul_op_0",
+      "close": "eye_face.f00_gyul_op_0",
+      "open": "eye_face.f00_gyul_op_0",
+      "sourceRange": "B42:G42"
+    },
+    {
+      "kind": "Eye",
+      "index": 23,
+      "description": "gyur_op_0",
+      "close": "eye_face.f00_gyur_op_0",
+      "open": "eye_face.f00_gyur_op_0",
+      "sourceRange": "B43:G43"
+    },
+    {
+      "kind": "Eye",
+      "index": 24,
+      "description": "gyu_cl_0",
+      "close": "eye_face.f00_gyu_cl_0",
+      "open": "eye_face.f00_gyu_cl_0",
+      "sourceRange": "B44:G44"
+    },
+    {
+      "kind": "Eye",
+      "index": 25,
+      "description": "gyul02_op_0",
+      "close": "eye_face.f00_gyul02_op_0",
+      "open": "eye_face.f00_gyul02_op_0",
+      "sourceRange": "B45:G45"
+    },
+    {
+      "kind": "Eye",
+      "index": 26,
+      "description": "gyur02_op_0",
+      "close": "eye_face.f00_gyur02_op_0",
+      "open": "eye_face.f00_gyur02_op_0",
+      "sourceRange": "B46:G46"
+    },
+    {
+      "kind": "Eye",
+      "index": 27,
+      "description": "gyu02_cl_0",
+      "close": "eye_face.f00_gyu02_cl_0",
+      "open": "eye_face.f00_gyu02_cl_0",
+      "sourceRange": "B47:G47"
+    },
+    {
+      "kind": "Mouth",
+      "index": 0,
+      "description": "默认",
+      "close": "kuti_face.f00_def_cl_0",
+      "open": "kuti_face.f00_def_op_0",
+      "sourceRange": "B49:G49"
+    },
+    {
+      "kind": "Mouth",
+      "index": 1,
+      "description": "笑脸",
+      "close": "kuti_face.f00_bisyou_op_0",
+      "open": "kuti_face.f00_egao_op_0",
+      "sourceRange": "B50:G50"
+    },
+    {
+      "kind": "Mouth",
+      "index": 2,
+      "description": "开心",
+      "close": "kuti_face.f00_uresi_cl_0",
+      "open": "kuti_face.f00_uresi_op_0",
+      "sourceRange": "B51:G51"
+    },
+    {
+      "kind": "Mouth",
+      "index": 3,
+      "description": "开心s",
+      "close": "kuti_face.f00_bisyou_op_0",
+      "open": "kuti_face.f00_uresi_s_op_0",
+      "sourceRange": "B52:G52"
+    },
+    {
+      "kind": "Mouth",
+      "index": 4,
+      "description": "开心ss",
+      "close": "kuti_face.f00_bisyou_op_0",
+      "open": "kuti_face.f00_uresi_ss_op_0",
+      "sourceRange": "B53:G53"
+    },
+    {
+      "kind": "Mouth",
+      "index": 5,
+      "description": "心动",
+      "close": "kuti_face.f00_doki_cl_0",
+      "open": "kuti_face.f00_doki_s_op_0",
+      "sourceRange": "B54:G54"
+    },
+    {
+      "kind": "Mouth",
+      "index": 6,
+      "description": "心动s",
+      "close": "kuti_face.f00_doki_s_cl_0",
+      "open": "kuti_face.f00_doki_s_op_0",
+      "sourceRange": "B55:G55"
+    },
+    {
+      "kind": "Mouth",
+      "index": 7,
+      "description": "心动ss",
+      "close": "kuti_face.f00_doki_ss_cl_0",
+      "open": "kuti_face.f00_doki_ss_op_0",
+      "sourceRange": "B56:G56"
+    },
+    {
+      "kind": "Mouth",
+      "index": 8,
+      "description": "愤怒",
+      "close": "kuti_face.f00_ikari_cl_0",
+      "open": "kuti_face.f00_ikari_op_0",
+      "sourceRange": "B57:G57"
+    },
+    {
+      "kind": "Mouth",
+      "index": 9,
+      "description": "愤怒2",
+      "close": "kuti_face.f00_ikari_cl_0",
+      "open": "kuti_face.f00_ikari02_op_0",
+      "sourceRange": "B58:G58"
+    },
+    {
+      "kind": "Mouth",
+      "index": 10,
+      "description": "认真1",
+      "close": "kuti_face.f00_doki_ss_cl_0",
+      "open": "kuti_face.f00_sinken02_op_0",
+      "sourceRange": "B59:G59"
+    },
+    {
+      "kind": "Mouth",
+      "index": 11,
+      "description": "认真2",
+      "close": "kuti_face.f00_sinken03_cl_0",
+      "open": "kuti_face.f00_sinken03_op_0",
+      "sourceRange": "B60:G60"
+    },
+    {
+      "kind": "Mouth",
+      "index": 12,
+      "description": "厌恶",
+      "close": "kuti_face.f00_sinken03_cl_0",
+      "open": "kuti_face.f00_keno_op_0",
+      "sourceRange": "B61:G61"
+    },
+    {
+      "kind": "Mouth",
+      "index": 13,
+      "description": "寂寞",
+      "close": "kuti_face.f00_doki_ss_cl_0",
+      "open": "kuti_face.f00_sabisi_op_0",
+      "sourceRange": "B62:G62"
+    },
+    {
+      "kind": "Mouth",
+      "index": 14,
+      "description": "焦躁",
+      "close": "kuti_face.f00_sinken03_cl_0",
+      "open": "kuti_face.f00_aseri_op_0",
+      "sourceRange": "B63:G63"
+    },
+    {
+      "kind": "Mouth",
+      "index": 15,
+      "description": "不满",
+      "close": "kuti_face.f00_human_cl_0",
+      "open": "kuti_face.f00_o_l_op_0",
+      "sourceRange": "B64:G64"
+    },
+    {
+      "kind": "Mouth",
+      "index": 16,
+      "description": "吃惊",
+      "close": "kuti_face.f00_doki_ss_cl_0",
+      "open": "kuti_face.f00_akire_op_0",
+      "sourceRange": "B65:G65"
+    },
+    {
+      "kind": "Mouth",
+      "index": 17,
+      "description": "惊讶",
+      "close": "kuti_face.f00_def_cl_0",
+      "open": "kuti_face.f00_odoro_op_0",
+      "sourceRange": "B66:G66"
+    },
+    {
+      "kind": "Mouth",
+      "index": 18,
+      "description": "惊讶s",
+      "close": "kuti_face.f00_def_cl_0",
+      "open": "kuti_face.f00_odoro_s_op_0",
+      "sourceRange": "B67:G67"
+    },
+    {
+      "kind": "Mouth",
+      "index": 19,
+      "description": "得意",
+      "close": "kuti_face.f00_doya_cl_0",
+      "open": "kuti_face.f00_doya_op_0",
+      "sourceRange": "B68:G68"
+    },
+    {
+      "kind": "Mouth",
+      "index": 20,
+      "description": "吐舌",
+      "close": "kuti_face.f00_pero_cl_0",
+      "open": "kuti_face.f00_pero_cl_0",
+      "sourceRange": "B69:G69"
+    },
+    {
+      "kind": "Mouth",
+      "index": 21,
+      "description": "舔舐",
+      "close": "kuti_face.f00_def_cl_0",
+      "open": "kuti_face.f00_name_op_0",
+      "sourceRange": "B70:G70"
+    },
+    {
+      "kind": "Mouth",
+      "index": 22,
+      "description": "吸吮",
+      "close": "kuti_face.f00_def_cl_0",
+      "open": "kuti_face.f00_kuwae_op_0",
+      "sourceRange": "B71:G71"
+    },
+    {
+      "kind": "Mouth",
+      "index": 23,
+      "description": "亲吻",
+      "close": "kuti_face.f00_kisu_op_0",
+      "open": "kuti_face.f00_kisu_op_0",
+      "sourceRange": "B72:G72"
+    },
+    {
+      "kind": "Mouth",
+      "index": 24,
+      "description": "张嘴吐舌",
+      "close": "kuti_face.f00_name02_op_0",
+      "open": "kuti_face.f00_name02_op_0",
+      "sourceRange": "B73:G73"
+    },
+    {
+      "kind": "Mouth",
+      "index": 25,
+      "description": "あ小",
+      "close": "kuti_face.f00_n_s_cl_0",
+      "open": "kuti_face.f00_a_s_op_0",
+      "sourceRange": "B74:G74"
+    },
+    {
+      "kind": "Mouth",
+      "index": 26,
+      "description": "あ大",
+      "close": "kuti_face.f00_n_l_cl_0",
+      "open": "kuti_face.f00_a_l_op_0",
+      "sourceRange": "B75:G75"
+    },
+    {
+      "kind": "Mouth",
+      "index": 27,
+      "description": "い小",
+      "close": "kuti_face.f00_n_s_cl_0",
+      "open": "kuti_face.f00_i_s_op_0",
+      "sourceRange": "B76:G76"
+    },
+    {
+      "kind": "Mouth",
+      "index": 28,
+      "description": "い大",
+      "close": "kuti_face.f00_n_l_cl_0",
+      "open": "kuti_face.f00_i_l_op_0",
+      "sourceRange": "B77:G77"
+    },
+    {
+      "kind": "Mouth",
+      "index": 29,
+      "description": "う小",
+      "close": "kuti_face.f00_n_s_cl_0",
+      "open": "kuti_face.f00_u_s_op_0",
+      "sourceRange": "B78:G78"
+    },
+    {
+      "kind": "Mouth",
+      "index": 30,
+      "description": "う大",
+      "close": "kuti_face.f00_n_l_cl_0",
+      "open": "kuti_face.f00_u_l_op_0",
+      "sourceRange": "B79:G79"
+    },
+    {
+      "kind": "Mouth",
+      "index": 31,
+      "description": "え小",
+      "close": "kuti_face.f00_n_s_cl_0",
+      "open": "kuti_face.f00_e_s_op_0",
+      "sourceRange": "B80:G80"
+    },
+    {
+      "kind": "Mouth",
+      "index": 32,
+      "description": "え大",
+      "close": "kuti_face.f00_n_l_cl_0",
+      "open": "kuti_face.f00_e_l_op_0",
+      "sourceRange": "B81:G81"
+    },
+    {
+      "kind": "Mouth",
+      "index": 33,
+      "description": "お小",
+      "close": "kuti_face.f00_n_s_cl_0",
+      "open": "kuti_face.f00_o_s_op_0",
+      "sourceRange": "B82:G82"
+    },
+    {
+      "kind": "Mouth",
+      "index": 34,
+      "description": "お大",
+      "close": "kuti_face.f00_n_l_cl_0",
+      "open": "kuti_face.f00_o_l_op_0",
+      "sourceRange": "B83:G83"
+    },
+    {
+      "kind": "Mouth",
+      "index": 35,
+      "description": "ん小",
+      "close": "kuti_face.f00_n_s_cl_0",
+      "open": "kuti_face.f00_n_s_cl_0",
+      "sourceRange": "B84:G84"
+    },
+    {
+      "kind": "Mouth",
+      "index": 36,
+      "description": "ん大",
+      "close": "kuti_face.f00_n_l_cl_0",
+      "open": "kuti_face.f00_n_l_cl_0",
+      "sourceRange": "B85:G85"
+    },
+    {
+      "kind": "Mouth",
+      "index": 37,
+      "description": "猫口",
+      "close": "kuti_face.f00_neko_cl_0",
+      "open": "kuti_face.f00_neko_op_0",
+      "sourceRange": "B86:G86"
+    },
+    {
+      "kind": "Mouth",
+      "index": 38,
+      "description": "倒三角",
+      "close": "kuti_face.f00_san_op_0",
+      "open": "kuti_face.f00_san_op_0",
+      "sourceRange": "B87:G87"
+    },
+    {
+      "kind": "Mouth",
+      "index": 39,
+      "description": "变形微笑",
+      "close": "kuti_face.f00_niko_cl_0",
+      "open": "kuti_face.f00_niko_op_0",
+      "sourceRange": "B88:G88"
+    },
+    {
+      "kind": "Mouth",
+      "index": 40,
+      "description": "mogu_op",
+      "close": "kuti_face.f00_mogu_op_0",
+      "open": "kuti_face.f00_tabe_op_0",
+      "sourceRange": "B89:G89"
+    },
+    {
+      "kind": "Mouth",
+      "index": 41,
+      "description": "mogu_cl",
+      "close": "kuti_face.f00_mogu_cl_0",
+      "open": "kuti_face.f00_mogu_op_0",
+      "sourceRange": "B90:G90"
+    },
+    {
+      "kind": "Mouth",
+      "index": 42,
+      "description": "tabe_op",
+      "close": "kuti_face.f00_human_cl_0",
+      "open": "kuti_face.f00_human_cl_0",
+      "sourceRange": "B91:G91"
+    }
+  ],
+  "values": {
+    "savedValue": 0,
+    "previewValue": 1,
+    "sliderMin": 0,
+    "sliderMax": 1,
+    "runtimeOpenWeight": 0.84,
+    "runtimeCloseWeight": 0.16
+  },
+  "scope": "Blender construction naming; FBX/SB3/game acceptance remains separate."
+}

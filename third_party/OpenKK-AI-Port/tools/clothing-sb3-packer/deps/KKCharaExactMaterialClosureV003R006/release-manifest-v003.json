@@ -1,0 +1,165 @@
+{
+  "schema": "kkchara.exact-material-closure-tool-release-manifest.v1",
+  "tool": "KKCharaExactMaterialClosureV003R006",
+  "release": "R006R003",
+  "pluginRevision": "R006R002_SHARED_SHADER_SAME_INVOCATION_COMMIT_PATCH",
+  "status": "READY_SHADER_COMMIT_FIX_FOR_VERSIONED_PROJECT_REGRESSION_NOT_PRODUCTION",
+  "productionAuthority": false,
+  "defaultForNewProjectTasks": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r003.py",
+  "predecessorEntryUnchanged": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r002.py",
+  "jobSchema": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+  "fixContract": {
+    "defect": "R004 treated a marker Shader created earlier in the same batch invocation as a failed fresh-reopen marker because its PathID remains zero until the stage SaveUnity3d",
+    "allowedPendingReuse": "Only the exact Shader object created during the current method invocation while it remains a member of the current target AssetCabinet",
+    "preExistingMarkerRequirement": "A marker present before the invocation must remain local and have a nonzero committed PathID",
+    "freshReopenFinalizer": "UNCHANGED_R004_REQUIRES_NONZERO_LOCAL_PATHID",
+    "shaderClosureFingerprint": "UNCHANGED_FULL_R004_ALGORITHM",
+    "cullAudit": "UNCHANGED_FAIL_CLOSED",
+    "receiptCompatibility": "UNCHANGED_R006R002_SCALAR_AND_V014_NESTED"
+  },
+  "files": [
+    {
+      "role": "compatibilityAndShaderCommitRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r003.py",
+      "bytes": 6280,
+      "sha256": "141B1C06117D48E041A653E488EF46C05FDAE6AECA8CC2C8ECBE6F619A5B475B"
+    },
+    {
+      "role": "pinnedR006R002PredecessorRunner",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\apply_material_appearance_closure_v003_r006_r002.py",
+      "bytes": 6761,
+      "sha256": "7D5AF28F9269A6218486E743A8C5FB1E8B0795C5DD154B51183CF03758DEAD6C"
+    },
+    {
+      "role": "shaderBatchCommitPatchSource",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R006.cs",
+      "bytes": 13117,
+      "sha256": "5EC85D6944EE75C87F063F73D277D61CE4AB5C5601CC76DA574554438D136B4D"
+    },
+    {
+      "role": "shaderBatchCommitPatchPlugin",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R006R002.dll",
+      "bytes": 12288,
+      "sha256": "114371608D496E3B43CEF208A5910BF4FE06A117846326B3936A441FC29A1BEC"
+    },
+    {
+      "role": "pluginBuildScript",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\build_plugin_v003_r006_r006_r002.ps1",
+      "bytes": 1683,
+      "sha256": "3470404C3489CCBBDDE157A18A4FACEF1F43258CA75BE378D29A320C77CB251A"
+    },
+    {
+      "role": "pluginLoadProbe",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\load-probe-v003-r006-r006.sb3.txt",
+      "bytes": 364,
+      "sha256": "78946AAC1B8A116C2E52DBD14A525E4F43316A0AD38BBC76F76D74685D8F9104"
+    },
+    {
+      "role": "readme",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\README_R006_R003.md",
+      "bytes": 1604,
+      "sha256": "36106D432026FABD1B0CB40EA473E49A9E859F4A1B2C6C09A513B7D3EC7B3606"
+    },
+    {
+      "role": "realHairRegressionPreparer",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\prepare_real_hair_shared_shader_regression_r003_v001.py",
+      "bytes": 1556,
+      "sha256": "135AA6FA114C548512002D639606CF22676CCDB2219750DDAABE4F438A92304A"
+    },
+    {
+      "role": "tests",
+      "path": "<OPENKK_ROOT>\\tests\\test_kklive_exact_material_v003_r006_r003.py",
+      "bytes": 4504,
+      "sha256": "FA9B545DB6EDB87409EF28A215A43FAB88DDA0EA222623DDC401D83E6DDA1821"
+    }
+  ],
+  "dependencies": [
+    {
+      "role": "previousReleaseManifestUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\release-manifest-v002.json",
+      "bytes": 5439,
+      "sha256": "02B760BBCC03FAC27064DB08E0E541273BDE91AB7719B8E8C4C012C529104B5B"
+    },
+    {
+      "role": "releasedR004BasePluginUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\KKLiveMaterialAppearanceClosureV003R006R004.dll",
+      "sha256": "93BE7C795E0265425154E5D245E68412219C782746E05B894F51CB9680F6918B"
+    },
+    {
+      "role": "jobSchemaUnchanged",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\material-appearance-closure-job.schema.v3.json",
+      "sha256": "9EA3F41C48A4E3A4EC54A416E7EA9755EFD0BBD22B30934A717869C36EB001A5"
+    },
+    {
+      "role": "sb3UtilityScript",
+      "path": "<OPENKK_ROOT>\\toolchain\\portable-tools\\SB3UGS\\SB3UtilityScript.exe",
+      "sha256": "7733566778E3DF773F6A3A894BAD2B5C0EF38E9D6F0099F1A1B45A2BF5F887D1"
+    },
+    {
+      "role": "tutorialCompatibleExactCopyPrimitive",
+      "path": "tools/p0-kklive-blender-addon\\sb3_plugins\\KKLiveP4MaterialPasteV002.dll",
+      "sha256": "86079D77015B07FBB6FFAEB9F1BC8B4B9E2676524B97983FAE70CAA781AC4D2E"
+    }
+  ],
+  "realHairRegression": {
+    "job": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-hair-shared-shader-regression-r003-v008\\exact-material-job-r003-v008.json",
+      "bytes": 17935,
+      "sha256": "2B2D65ABF7F90D924B64B562A6B466DA31C62C2E73E6977B5341D77668E65341"
+    },
+    "sharedShaderReport": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-hair-shared-shader-regression-r003-v008\\evidence\\02-shader-rehydrate-hair_translucent_profile_v011r001-v003-r006-r006.tsv",
+      "bytes": 6254,
+      "sha256": "5ACA491ED88D1FEC56CB8625B80FEF40C6EA402CBBB411D997EA06FF675470E2"
+    },
+    "freshReopenMarkerFinalizerReport": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-hair-shared-shader-regression-r003-v008\\evidence\\05-finalize-shader-markers-v003-r006-r004.tsv",
+      "bytes": 391,
+      "sha256": "388E0D16718106E8C6E1025AA62519A7F71140ACF90727B04327DBD584F794D3"
+    },
+    "sourceCullAuditReport": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaExactMaterialClosureV003R006\\real-hair-shared-shader-regression-r003-v008\\evidence\\06-audit-source-hair_translucent_profile_v011r001-v003.tsv",
+      "bytes": 9465,
+      "sha256": "94AA67B3503DF9C1D8C21195EAC4DA159935BDC34CE5716CC4FD927B6365331D"
+    },
+    "materialCount": 11,
+    "uniqueShaderClosureCount": 1,
+    "sharedShaderBatchStage": "PASS",
+    "freshReopenCommittedLocalShaderPathId": 124,
+    "unchangedFreshReopenMarkerFinalizer": "PASS",
+    "fullExactMaterialResult": "BLOCKED_BY_SEPARATE_SOURCE_PROFILE_CULL_AUTHORITY",
+    "sourceAndTargetMaterialFingerprintsExactCount": 11,
+    "sourceCullPassCount": 0,
+    "sourceShaderPassCountPerMaterial": 3,
+    "sourceCullPropertyPassEvidenceCountPerMaterial": 0
+  },
+  "verification": {
+    "pythonCompile": "PASS",
+    "pluginCompile": "PASS",
+    "pluginLoadProbe": "READY_KKLIVE_MATERIAL_APPEARANCE_CLOSURE_V003_R006_R006",
+    "combinedFocusedAndPredecessorTests": "24 passed",
+    "realHairSharedShaderBatch": "PASS_11_OF_11",
+    "realHairFreshReopenCommit": "PASS_PATHID_124",
+    "realHairFullClosure": "FAIL_CLOSED_AT_SEPARATE_SOURCE_CULL_AUTHORITY",
+    "projectFilesModified": false,
+    "projectOutputProduced": false,
+    "p5Executed": false,
+    "packageExecuted": false,
+    "deploymentExecuted": false
+  },
+  "resultContract": {
+    "successStatusUnchanged": "PASS_KKCHARA_MATERIAL_APPEARANCE_CLOSURE_BUILT_V003",
+    "p5Allowed": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  },
+  "boundaries": [
+    "R006R003 fixes only same-invocation shared-shader marker reuse; it does not change material fingerprints, texture mapping, Cull evidence, renderer binding, cleanup, or fresh audits.",
+    "The R004 base plugin, R006R002 runner, V014 receipt, project jobs, project model, weights, project bundles, and source appearance profile were not modified.",
+    "The R005 source/binary attempt, the pre-freeze R006 binary, and v001-v007 qualification outputs are quarantined historical candidates and are not release inputs.",
+    "The Hair profile currently declares _Cull=0 as double-sided authority while none of its three serialized shader passes references _Cull; that independent source-profile defect must be repaired without weakening ExactMaterial.",
+    "This release is not production authority and does not authorize P5, packaging, deployment, or game acceptance."
+  ]
+}

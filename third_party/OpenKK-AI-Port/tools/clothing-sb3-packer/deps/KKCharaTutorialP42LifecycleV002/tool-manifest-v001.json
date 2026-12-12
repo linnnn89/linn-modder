@@ -1,0 +1,40 @@
+{
+  "schema": "kkchara.sb3-plugin-authority.v1",
+  "name": "KKCharaTutorialP42LifecycleV002",
+  "version": "V002",
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002",
+  "source": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002\\KKCharaTutorialP42LifecycleV002.cs",
+    "sha256": "D359456A0FA38AA9CE3894E452E9E6B4C2100A9335EDD9E90B2475CC9A85F45F"
+  },
+  "binary": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002\\KKCharaTutorialP42LifecycleV002.dll",
+    "sha256": "75C64DF7FDF7E2F83EE66CFD176685BE011D9A59DB2A5CF0DA78BCBE30B25320"
+  },
+  "requiredExports": [
+    "BindTutorialP42LifecycleByRootNameV002",
+    "AuditTutorialP42LifecycleByRootNameV002"
+  ],
+  "buildScript": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002\\build_plugin_v002.ps1",
+    "sha256": "5708194676AAF76E908ACD076CC2093A4848332BB7CE89C62D95FFC60563C0EE"
+  },
+  "planSchema": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002\\p42-lifecycle-plan.schema.v2.tsv",
+    "sha256": "2AE8FAC7D85B9EB874F33DDD2A659F955AA436638A6B237A8F15ACC32E478568"
+  },
+  "loadProbe": {
+    "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialP42LifecycleV002\\load-probe-v001.sb3.txt",
+    "sha256": "ABEE7381870E51A7CE1865451786B988B454F1081D2E4DF0A044060BEE7994D6",
+    "sb3UtilityScriptExitCode": 0,
+    "exactMarker": "PASS_P42_LIFECYCLE_PLUGIN_LOAD_V002"
+  },
+  "historicalFreshReopenEvidence": {
+    "path": "<USER_HOME>\\Documents\\KKchara\\p42_lifecycle_automation_v002\\p42-lifecycle-evidence-v002.json",
+    "sha256": "D37DDD9C1641788D2C78F8C0469D05105E282DF9CB16E54A3D2B57B5AE08D756",
+    "freshAuditSha256": "401B496536FE1D5DA008D20EF912B4119B7AC6A178179140E56FF65E6AE7B319",
+    "scope": "historical implementation proof; the next current P4 candidate still requires its own stage-7 bind and stage-8 fresh-reopen audit"
+  },
+  "projectPayloadIncluded": false,
+  "status": "READY_FOR_CONTROLLED_P4_STAGE7_STAGE8_REGRESSION"
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "kkchara.p4-clothing-atomic-adapter-release-manifest.v1",
+  "tool": "KKCharaTutorialClothingBuilderV010",
+  "release": "R002",
+  "status": "READY_NON_PRODUCTION_P4_CLOTHING_ATOMIC_ADAPTER_V010_R002",
+  "productionAuthority": false,
+  "authorityRoot": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010",
+  "entry": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\run_p4_tutorial_v010_r002.py",
+  "entrySha256": "E6AC772AF9A71FCA0E230FEAF7641ED689D7BC5FA34153DE0557A018C1047A2C",
+  "entryBytes": 20555,
+  "commands": [
+    "validate --job <job.json>",
+    "build --job <job.json>",
+    "audit-existing --job <job.json>"
+  ],
+  "files": [
+    {
+      "role": "atomicAdapterR002",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\run_p4_tutorial_v010_r002.py",
+      "bytes": 20555,
+      "sha256": "E6AC772AF9A71FCA0E230FEAF7641ED689D7BC5FA34153DE0557A018C1047A2C"
+    },
+    {
+      "role": "immutableCoreReleaseManifestR001",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\release-manifest-v001.json",
+      "bytes": 4757,
+      "sha256": "D8404A01AD83E2A4418C643867B3D8902BD5F367D1D9365298273BC1F14A6385"
+    },
+    {
+      "role": "immutableCoreEntryR001",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\run_p4_tutorial_v010.py",
+      "bytes": 2265,
+      "sha256": "AF02C1E8539BE3E1E88C0CA88D3BDBAF5B9F671DC6C21D9629320E0D2C00ECCF"
+    },
+    {
+      "role": "immutableCoreBuilderV010",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\tutorial_clothing_v010.py",
+      "bytes": 116637,
+      "sha256": "91FEBA28B6A74D117235376938FEF401C3D4110F97442A172DFF4144F7B53F4E"
+    },
+    {
+      "role": "immutableCoreReleaseIdentityV010",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\release_identity_v010.py",
+      "bytes": 8396,
+      "sha256": "22F0CF90A4689BE9ECBCAAAA8A707A7E25612E7795BD87D960A5991B4932BC62"
+    },
+    {
+      "role": "focusedCoreApiRegressionR002",
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\test_run_p4_tutorial_v010_r002.py",
+      "bytes": 6949,
+      "sha256": "A2F18329076FBBF742B965785FC9C345BD225677D305AF41BB72FB8A1A4FCE4C"
+    }
+  ],
+  "underlyingAuthority": {
+    "toolRelease": "KKCharaTutorialClothingBuilderV010_R001",
+    "releaseManifest": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\release-manifest-v001.json",
+      "bytes": 4757,
+      "sha256": "D8404A01AD83E2A4418C643867B3D8902BD5F367D1D9365298273BC1F14A6385"
+    },
+    "entry": {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaTutorialClothingBuilderV010\\run_p4_tutorial_v010.py",
+      "bytes": 2265,
+      "sha256": "AF02C1E8539BE3E1E88C0CA88D3BDBAF5B9F671DC6C21D9629320E0D2C00ECCF"
+    }
+  },
+  "boundaries": {
+    "coreAlgorithmModified": false,
+    "terminalMarkerChanged": false,
+    "productionAuthority": false,
+    "p5Allowed": false,
+    "packageAllowed": false,
+    "deployAllowed": false
+  }
+}

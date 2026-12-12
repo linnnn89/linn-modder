@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kkchara.material-appearance-closure-job.v3.r006r005-extension",
+  "title": "ExactMaterial V003 R006R005 MonoBehaviour hydration authority extension",
+  "type": "object",
+  "required": ["schema", "expectedDiagnostics", "monoBehaviourHydrationAuthority"],
+  "properties": {
+    "schema": {"const": "kkchara.material-appearance-closure-job.v3"},
+    "expectedDiagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["copy", "stage", "bind", "cleanup", "audit"],
+      "properties": {
+        "copy": {"const": []},
+        "stage": {"const": []},
+        "bind": {"const": []},
+        "cleanup": {"const": []},
+        "audit": {"const": []}
+      }
+    },
+    "monoBehaviourHydrationAuthority": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode"],
+          "properties": {"mode": {"const": "NONE"}}
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mode", "pluginDll", "pluginDllSha256", "method"],
+          "properties": {
+            "mode": {"const": "ACCESSORY_V014_PREHYDRATE_V004"},
+            "pluginDll": {"type": "string", "minLength": 3},
+            "pluginDllSha256": {"const": "9319E28A63A73A896B4C46B1BC1B770F01BBB90561006DA316EE6988D0039A21"},
+            "method": {"const": "PrehydrateAccessoryMonoBehavioursV004"}
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": true
+}

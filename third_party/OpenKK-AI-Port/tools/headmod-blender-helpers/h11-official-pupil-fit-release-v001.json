@@ -1,0 +1,86 @@
+{
+  "schema": "kkchara.headmod.official-pupil-fit-release.v1",
+  "timestamp": "2026-09-10T04:34:05.466746+08:00",
+  "scope": "Qualified on YYB Miku H10 v003 -> H11 v004 with explicit iris indices and fixed rigid transforms; partial coverage, user positioning acceptance pending.",
+  "files": [
+    {
+      "role": "builder",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h11_official_pupil_fit_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "1bafc56e4020ba2a246a3468a3dc03ffa6a6bb6179be14cf9798ae6c4926c39d"
+    },
+    {
+      "role": "audit",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h11_official_pupil_fit_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "761baa40f24900b2892a095a2c8b8f07e379fcdf68bd0a386839751965768c82"
+    },
+    {
+      "role": "surface-sampling",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\h11_surface_sampling_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "33ac9e0af69435bc35fc6370f06e67937457d6f2bf17bd225bd04920b860d191"
+    },
+    {
+      "role": "component-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "828b9f47e2440a0aba910be7aaae52a1e6b376e77bc7227159cc4e093e5ba33e"
+    },
+    {
+      "role": "material-audit-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h09_component_material_parts_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "d91173609254c34e026a7fcfa2dca9c7455b260dc9a856e04ab579ce4427c1a3"
+    },
+    {
+      "role": "capture-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h07_mapped_join_weld_v001.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "c75f63122013c427440711053ef36b3ef995372ffd3936917084f8b12750d1e8"
+    },
+    {
+      "role": "snapshot-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h04_seam_finish_v020.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "66348b8583a40f0cbbcb17ab1e1e9514e7c27a4edf5f8ee478652f7a5aeac117"
+    },
+    {
+      "role": "evaluation-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\build_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "4c8b2bb2ee1def01f205395202c82128daf73d1fb0f5501bdb066b27e86710bc"
+    },
+    {
+      "role": "evaluation-audit-helper",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\scripts\\audit_h05_standard_uv_bind_v002.py",
+      "kind": "file",
+      "required": true,
+      "sha256": "98c934c8c35b09a6683be41eb2803c221d1328702a3ebeb5080413e7a287d12b"
+    },
+    {
+      "role": "instructions",
+      "path": "tools/headmod-sb3-packer/KKCharaHeadmodStages\\H11-ALGORITHMS.md",
+      "kind": "file",
+      "required": true,
+      "sha256": "078d4c4fb1f795c6e418dd443a459cb5860fe9abe09d70842ddcaced1303c8a0"
+    }
+  ],
+  "qualification": {
+    "role": "fresh-open-audit",
+    "path": "<OPENKK_ROOT>\\projects\\yyb-miku-overtime-maid-headmod\\30-headmod\\H11-official-pupil-fit-v004\\fresh-open-audit-v004.json",
+    "kind": "file",
+    "required": true,
+    "sha256": "06e78f1f1ff5818781db47af2602f256f1b283866b4a12f332e163a62ec67806"
+  },
+  "userAccepted": false,
+  "runtimeTested": false
+}

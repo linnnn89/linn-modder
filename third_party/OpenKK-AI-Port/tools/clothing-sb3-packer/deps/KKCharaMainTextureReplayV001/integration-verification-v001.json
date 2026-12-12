@@ -1,0 +1,63 @@
+{
+  "schema": "kkchara.fast-post-material-integration-verification.v1",
+  "status": "OFFLINE_INTEGRATION_VERIFIED_PENDING_RUNTIME_VISUAL_TEST",
+  "date": "2026-09-05",
+  "files": [
+    {
+      "path": "tools/clothing-sb3-packer/fast_pipeline_r048\\run_candidate_iteration_v001.py",
+      "sha256": "1373E01B9A8F3FFBB85E7F5421ED141FEBEF2C74749A12378897C37658ECBAB2"
+    },
+    {
+      "path": "tools/clothing-sb3-packer/fast_pipeline_r048\\fast_pipeline_v001\\candidate_iteration_v001.py",
+      "sha256": "5010A64A47D14D412B8D8BEFF70DF750CD6A52F87509E861F2953AB4F3FE23C5"
+    },
+    {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaMainTextureReplayV001\\pipeline_stage_v001.py",
+      "sha256": "9E4C923A81F24F582E74D2D7B2122F1C4CCB2D37940C87E9BDC398615A486754"
+    },
+    {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaMainTextureReplayV001\\conversion_v001.py",
+      "sha256": "0A5D4DE2251B5D27BE3828825C0DC9AFD9E6FEB8C04F9136933B7EF2ACF0D3AC"
+    },
+    {
+      "path": "tools/clothing-sb3-packer/deps/KKCharaMainTextureReplayV001\\replay_v001.py",
+      "sha256": "AB1228C88955D3A48CEF54F51490AF4D630A94857EB5CF37C3E3C25D3CCC7E3D"
+    },
+    {
+      "path": "<OPENKK_ROOT>\\Standard_process\\身体或其他模型制作方法\\极速构建器_后置材质颜色转换与ME回放_V001.md",
+      "sha256": "74A42269B59AC0D3D403CDC5D6BE3C5E9529B920DA62961DB165C2FB8E7AF5FA"
+    },
+    {
+      "path": "<OPENKK_ROOT>\\skills\\build-koikatu-model-port-pipeline\\SKILL.md",
+      "sha256": "34A08650171BA57C742F895D11C549FA711EE37347D82300AF732F37C50C1A60"
+    }
+  ],
+  "tests": {
+    "passed": 126,
+    "seconds": 7.37,
+    "paths": [
+      "toolchain/KKCharaMainTextureReplayV001/tests",
+      "toolchain/KKCharaP3ToZipmodFastPipelineV001/tests/test_candidate_iteration_v001.py",
+      "toolchain/KKCharaP3ToZipmodFastPipelineV001/tests/test_candidate_post_material_v001.py",
+      "toolchain/KKCharaP3ToZipmodFastPipelineV001/tests/test_candidate_deploy_v001.py",
+      "toolchain/KKCharaP3ToZipmodFastPipelineV001/tests/test_candidate_recipe_v001.py"
+    ]
+  },
+  "skillValidation": "PASS_UTF8_QUICK_VALIDATE",
+  "installedSkill": "skills/kk-clothing-port-legacy",
+  "installedSkillLink": "Junction to <OPENKK_ROOT>/skills/build-koikatu-model-port-pipeline; matching 4 changed skill files",
+  "newSocksMaterialPreflight": {
+    "status": "POST_MATERIAL_PREFLIGHT_READY",
+    "path": "<OPENKK_ROOT>/artifacts/sakuraba-ema-koikatu-port/28-clothing-p3-socks-physical-fusion-20260905-v001/material-parameters-single-socks-v002.json",
+    "sha256": "4CF66E6E35C207E21C72F3D046015C01663A7FC509B762F179BB0775A91B64EC",
+    "conversionCacheHit": true,
+    "textureCount": 5,
+    "materialNameCount": 8,
+    "runtimeRequestsSent": false,
+    "seconds": 0.015
+  },
+  "runtimeRequestsSentThisIntegrationTurn": false,
+  "deployedThisIntegrationTurn": false,
+  "gameVisibleProven": false,
+  "productionAuthority": false
+}
